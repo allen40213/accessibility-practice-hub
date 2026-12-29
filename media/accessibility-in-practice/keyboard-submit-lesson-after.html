@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Practice (after): Sign up for the newsletter</title>
+<style>
+  body { font-family: system-ui, sans-serif; max-width: 34rem; margin: 3rem auto; padding: 0 1rem; line-height: 1.5; }
+  label { display: block; margin-top: 1rem; font-weight: 600; }
+  input { width: 100%; padding: .5rem; font-size: 1rem; border: 1px solid #555; border-radius: 4px; }
+  /* Fixed: a visible focus indicator for keyboard users (3:1 or better against white) */
+  :focus-visible { outline: 3px solid #b45309; outline-offset: 2px; }
+  .toggle { background: none; border: none; padding: 0; color: #1d4ed8; text-decoration: underline; cursor: pointer; font: inherit; font-size: .95rem; }
+  .btn { margin-top: 1.5rem; padding: .7rem 1.6rem; background: #1d4ed8; color: #fff; border: none; border-radius: 6px; cursor: pointer; font: inherit; font-weight: 600; }
+  footer { margin-top: 3rem; border-top: 1px solid #ccc; padding-top: 1rem; }
+  #msg { margin-top: 1rem; font-weight: 600; color: #166534; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Sign up for the newsletter</h1>
+  <p>Practice page, repaired. Compare it with the before version.</p>
+  <form id="f" onsubmit="document.getElementById('msg').textContent='Thanks! You are signed up.'; return false">
+    <label for="name">Name</label>
+    <input id="name" autocomplete="name">
+    <label for="email">Email</label>
+    <input id="email" type="email" autocomplete="email">
+    <label for="pw">Password</label>
+    <input id="pw" type="password" autocomplete="new-password">
+    <!-- Fixed: a real button that says whether the password is shown -->
+    <button type="button" class="toggle" aria-pressed="false"
+      onclick="var p=document.getElementById('pw'),on=p.type==='password';p.type=on?'text':'password';this.setAttribute('aria-pressed',on)">Show password</button>
+    <br>
+    <!-- Fixed: a real submit button -->
+    <button type="submit" class="btn">Sign up</button>
+    <p id="msg" role="status"></p>
+  </form>
+</main>
+<footer><a href="#privacy">Privacy</a> · <a href="#contact">Contact</a></footer>
+</body>
+</html>

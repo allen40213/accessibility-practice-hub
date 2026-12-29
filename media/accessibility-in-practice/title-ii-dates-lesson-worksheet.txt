@@ -1,0 +1,18 @@
+When Does Your Agency's Website Have to Be Accessible?
+Practice worksheet
+
+THE SAMPLE: Maple County
+- Population in the most recent census: 48,300 (the county government itself).
+- Maple County Water District is a separate special district run by its own board.
+- Websites: mapleco.example (main site) and parks.mapleco.example.
+- Mobile app: Maple311, for reporting potholes and streetlights.
+- Documents: about 400 PDFs, including 12 current application forms.
+- Vendor platforms: property tax payments (run by a vendor), job applications (run by a vendor),
+  and council meeting video (hosted by a vendor).
+- Most-used tasks: pay property tax, apply for a job, register for parks programs, report a problem.
+
+YOUR TASKS
+1. Find the compliance date for Maple County, and for the Water District.
+2. Build the inventory: every site, app, document set and vendor platform, with an owner.
+3. Pick the first three tasks to test and fix, and say why.
+4. Write the memo to leadership: Our date / Standard / Covered / First fixes / Next check.

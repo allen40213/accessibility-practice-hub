@@ -1,0 +1,376 @@
+WEBVTT
+
+00:00:00.250 --> 00:00:01.990
+I try to apply for benefits on a
+
+00:00:02.010 --> 00:00:03.990
+government site, and the application
+
+00:00:04.010 --> 00:00:05.940
+doesn't work with my screen reader.
+
+00:00:06.170 --> 00:00:08.470
+When I ask, I'm told it falls under an
+
+00:00:08.490 --> 00:00:09.540
+exception.
+
+00:00:09.770 --> 00:00:11.620
+Most of the time, it doesn't.
+
+00:00:11.930 --> 00:00:14.270
+In this lesson: the five exceptions in
+
+00:00:14.290 --> 00:00:17.270
+the ADA Title Two web rule, how to test a
+
+00:00:17.290 --> 00:00:20.100
+claim, and what I'd write down.
+
+00:00:20.420 --> 00:00:21.870
+Here's what's at stake.
+
+00:00:22.100 --> 00:00:24.960
+Exceptions exist, but they're narrow, and
+
+00:00:24.980 --> 00:00:26.800
+they get stretched to cover things people
+
+00:00:26.820 --> 00:00:27.870
+need today.
+
+00:00:28.180 --> 00:00:30.240
+When an application form or a vendor
+
+00:00:30.260 --> 00:00:32.800
+portal gets labeled an exception, a
+
+00:00:32.820 --> 00:00:35.160
+person with a disability loses access to
+
+00:00:35.180 --> 00:00:36.990
+a service they're entitled to.
+
+00:00:37.300 --> 00:00:39.920
+That label is a decision, and it can be
+
+00:00:39.940 --> 00:00:40.990
+reversed.
+
+00:00:41.310 --> 00:00:43.050
+Here's what the rule says.
+
+00:00:43.070 --> 00:00:45.930
+The ADA Title Two web rule lists five
+
+00:00:45.950 --> 00:00:49.010
+exceptions, and each one has conditions.
+
+00:00:49.030 --> 00:00:50.490
+And they're narrow.
+
+00:00:50.510 --> 00:00:52.330
+An old document that's still used to
+
+00:00:52.350 --> 00:00:55.050
+apply for or take part in a service isn't
+
+00:00:55.070 --> 00:00:56.200
+excepted.
+
+00:00:56.520 --> 00:00:58.850
+Here's how I test a claim of exception.
+
+00:00:59.080 --> 00:01:00.820
+For each item someone wants to leave
+
+00:01:00.840 --> 00:01:03.140
+unfixed, I ask them to name the
+
+00:01:03.160 --> 00:01:04.060
+exception.
+
+00:01:04.280 --> 00:01:06.660
+Then I check every condition of it.
+
+00:01:06.680 --> 00:01:09.420
+If any one condition fails, it isn't
+
+00:01:09.440 --> 00:01:10.370
+excepted.
+
+00:01:10.690 --> 00:01:13.390
+Use this exception only for archived web
+
+00:01:13.410 --> 00:01:14.310
+content.
+
+00:01:14.450 --> 00:01:16.030
+Four conditions must be met
+
+00:01:16.050 --> 00:01:17.340
+simultaneously.
+
+00:01:17.490 --> 00:01:19.670
+The content must have been created before
+
+00:01:19.690 --> 00:01:20.940
+the compliance date.
+
+00:01:21.090 --> 00:01:23.310
+It must be kept only for reference,
+
+00:01:23.330 --> 00:01:24.940
+research, or recordkeeping.
+
+00:01:25.090 --> 00:01:27.310
+It must live in a dedicated, clearly
+
+00:01:27.330 --> 00:01:29.550
+identified archive area and remain
+
+00:01:29.570 --> 00:01:30.750
+unchanged.
+
+00:01:30.770 --> 00:01:32.830
+If you edit the content, the exception
+
+00:01:32.850 --> 00:01:34.540
+ends immediately.
+
+00:01:34.860 --> 00:01:37.000
+This covers preexisting conventional
+
+00:01:37.020 --> 00:01:39.640
+electronic documents like PDFs or
+
+00:01:39.660 --> 00:01:40.910
+spreadsheets.
+
+00:01:40.940 --> 00:01:43.000
+This applies only to files available
+
+00:01:43.020 --> 00:01:44.960
+before the compliance date.
+
+00:01:44.980 --> 00:01:47.000
+It does not cover documents currently
+
+00:01:47.020 --> 00:01:50.280
+used to apply for or access services.
+
+00:01:50.300 --> 00:01:52.520
+A current application form is never an
+
+00:01:52.540 --> 00:01:53.613
+exception.
+
+00:01:53.633 --> 00:01:56.040
+If it is used for active participation,
+
+00:01:56.060 --> 00:01:57.510
+you must fix it.
+
+00:01:57.830 --> 00:02:00.050
+This exception applies to content posted
+
+00:02:00.070 --> 00:02:02.370
+by members of the public, such as message
+
+00:02:02.390 --> 00:02:03.440
+board comments.
+
+00:02:03.670 --> 00:02:05.890
+It does not cover content provided by a
+
+00:02:05.910 --> 00:02:08.050
+vendor or contractor acting for the
+
+00:02:08.070 --> 00:02:09.080
+entity.
+
+00:02:09.110 --> 00:02:11.840
+The platform itself must be accessible.
+
+00:02:12.070 --> 00:02:13.770
+If the entity chose the platform through
+
+00:02:13.790 --> 00:02:16.610
+a contract, the entity is responsible for
+
+00:02:16.630 --> 00:02:18.080
+its accessibility.
+
+00:02:18.400 --> 00:02:20.460
+This covers individualized,
+
+00:02:20.480 --> 00:02:22.380
+password-protected documents like a
+
+00:02:22.400 --> 00:02:24.650
+personal bill or account statement.
+
+00:02:24.880 --> 00:02:26.940
+These documents exist behind a secure
+
+00:02:26.960 --> 00:02:27.860
+login.
+
+00:02:28.000 --> 00:02:30.060
+Even if they are excepted, you must
+
+00:02:30.080 --> 00:02:31.820
+provide an accessible version when a
+
+00:02:31.840 --> 00:02:32.970
+person asks.
+
+00:02:33.120 --> 00:02:35.900
+Do not use privacy as a reason to deny
+
+00:02:35.920 --> 00:02:37.530
+effective communication.
+
+00:02:37.850 --> 00:02:40.070
+This applies to social media posts made
+
+00:02:40.090 --> 00:02:42.190
+before the compliance date.
+
+00:02:42.210 --> 00:02:44.110
+All posts made from the compliance date
+
+00:02:44.130 --> 00:02:46.430
+onward must be accessible.
+
+00:02:46.450 --> 00:02:48.630
+This means you must include alt text on
+
+00:02:48.650 --> 00:02:51.110
+images and captions on video.
+
+00:02:51.130 --> 00:02:52.980
+Make sure every post meets these
+
+00:02:53.090 --> 00:02:55.060
+requirements by your compliance date.
+
+00:02:55.380 --> 00:02:57.470
+Now let's test some claims together.
+
+00:02:57.700 --> 00:03:00.800
+A benefits application from 2021: still
+
+00:03:00.820 --> 00:03:03.230
+used to apply, so no exception.
+
+00:03:03.380 --> 00:03:05.440
+The vendor's permit portal, called
+
+00:03:05.460 --> 00:03:08.240
+third-party content: the city chose and
+
+00:03:08.260 --> 00:03:10.960
+pays the vendor, so no exception.
+
+00:03:10.980 --> 00:03:13.760
+Council meeting videos from 2019, in a
+
+00:03:13.780 --> 00:03:17.160
+labeled archive, never changed: archived,
+
+00:03:17.180 --> 00:03:18.560
+so excepted.
+
+00:03:18.580 --> 00:03:20.960
+Social media posts from last year:
+
+00:03:20.980 --> 00:03:22.800
+excepted, but every post from the
+
+00:03:22.820 --> 00:03:25.200
+compliance date on needs alt text and
+
+00:03:25.220 --> 00:03:26.350
+captions.
+
+00:03:26.670 --> 00:03:28.330
+If you're reviewing claims for someone
+
+00:03:28.350 --> 00:03:30.570
+else, here's what I'd write down for each
+
+00:03:30.590 --> 00:03:31.450
+one.
+
+00:03:31.470 --> 00:03:33.930
+The item: the permit portal run by a
+
+00:03:33.950 --> 00:03:34.810
+vendor.
+
+00:03:34.830 --> 00:03:37.490
+The exception claimed: content posted by
+
+00:03:37.510 --> 00:03:38.600
+a third party.
+
+00:03:38.750 --> 00:03:41.530
+The decision: not excepted, so it gets
+
+00:03:41.550 --> 00:03:42.410
+fixed.
+
+00:03:42.430 --> 00:03:45.090
+Why: the city contracts the vendor to run
+
+00:03:45.110 --> 00:03:46.250
+the service.
+
+00:03:46.270 --> 00:03:48.570
+And when to review it: when the contract
+
+00:03:48.590 --> 00:03:49.640
+renews.
+
+00:03:49.960 --> 00:03:51.460
+Now it's your turn.
+
+00:03:51.480 --> 00:03:53.620
+The practice worksheet is on my website,
+
+00:03:53.640 --> 00:03:55.410
+and the link is in the description.
+
+00:03:55.640 --> 00:03:58.060
+It lists eight items a sample city wants
+
+00:03:58.080 --> 00:04:00.580
+to leave unfixed, each with the exception
+
+00:04:00.600 --> 00:04:01.500
+it claims.
+
+00:04:01.720 --> 00:04:03.090
+Test each claim.
+
+00:04:03.320 --> 00:04:05.410
+Write a decision record for each one.
+
+00:04:05.640 --> 00:04:07.620
+Then compare your answers with the answer
+
+00:04:07.640 --> 00:04:09.620
+key, and tell me in the comments which
+
+00:04:09.640 --> 00:04:11.250
+claim fooled you.
+
+00:04:12.220 --> 00:04:14.790
+An exception is not a loophole.
+
+00:04:15.020 --> 00:04:16.150
+Read the five.
+
+00:04:16.220 --> 00:04:17.740
+Fix the rest.

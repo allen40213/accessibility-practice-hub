@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Draft: Can I Still Use This Page at 400% Zoom? | Accessibility in Practice</title>
+<link rel="stylesheet" href="theme.css">
+</head>
+<body class="t-web">
+<header class="site-head"><div class="site-head-inner">
+<a class="brand" href="index.html"><b>Beyond the Visible</b><span>ALLEN HORN</span></a>
+<a class="back" href="index.html">All 14 lessons</a>
+</div></header>
+<div class="wrap">
+<p class="draft-banner" role="note"><strong>Draft preview, not published.</strong> The video stays hidden until you release this lesson.</p>
+<main id="reflow-lesson">
+<header class="lesson-hero">
+<p class="eyebrow">WEBSITES / LESSON / 3 MIN 56 SEC</p>
+<h1>Can I Still Use This Page at 400% Zoom?</h1>
+<p class="summary">I zoom in to read a page, and the layout breaks. The text runs off the right edge, and I have to scroll sideways for every single line.</p>
+<ul class="steps" aria-label="Lesson structure">
+<li><b>Teach one</b>: the barrier, the standard, how to find it, the fixes</li>
+<li><b>Learn one</b>: retest it together, then the handoff</li>
+<li><b>Do one</b>: your turn, with the practice files</li>
+</ul>
+</header>
+<div class="lesson-grid">
+<div>
+<section class="panel" aria-labelledby="reflow-lesson-watch">
+<h2 id="reflow-lesson-watch">Watch</h2>
+<!-- <div class="video-embed"><iframe src="https://www.youtube-nocookie.com/embed/pyfd6mspa2o" title="Can I Still Use This Page at 400% Zoom? (video, 3 min 56 sec, captions available)" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div> -->
+<div class="video-embed video-placeholder"><p>Video coming soon. In the meantime, you can read the descriptive transcript, listen to the narration, or try the practice files.</p></div>
+</section>
+<section class="panel" aria-labelledby="reflow-lesson-read">
+<h2 id="reflow-lesson-read">Read</h2>
+<details class="practice-details">
+<summary>Read the descriptive transcript for Can I Still Use This Page at 400% Zoom?</summary>
+<div class="practice-transcript">
+<h3>0:00 · Opening</h3>
+<p><strong>Visual:</strong> Title card: Can I Still Use This Page at 400% Zoom? Criteria: 1.4.10 Reflow, 1.4.4 Resize Text.</p>
+<p><strong>Allen:</strong> I zoom in to read a page, and the layout breaks. The text runs off the right edge, and I have to scroll sideways for every single line. In this lesson: why that happens, how I&#x27;d fix it, and what I&#x27;d hand off so someone else can verify the repair.</p>
+<h3>0:16 · The barrier</h3>
+<p><strong>Visual:</strong> The heading &quot;The barrier&quot;, then these lines, one at a time: Container fixed at 1200 pixels; Columns never stack; Pinch zoom blocked on phones.</p>
+<p><strong>Allen:</strong> Here&#x27;s what&#x27;s going on. The main container is a fixed width in pixels, so it can&#x27;t shrink. The columns are floated side by side, so they never stack. And on a phone, the page blocks pinch zoom entirely. For people with low vision who read at high magnification, every line becomes a trip right and back left. Those are layout choices, and they can be changed.</p>
+<h3>0:40 · What the standard requires</h3>
+<p><strong>Visual:</strong> A card for each success criterion: 1.4.10 Reflow; 1.4.4 Resize Text.</p>
+<p><strong>Allen:</strong> Two WCAG success criteria apply. One point four point ten, Reflow: content fits a width of three hundred and twenty CSS pixels without scrolling in two directions. And one point four point four, Resize Text: text can be zoomed to two hundred percent without losing content or function.</p>
+<h3>1:01 · How to find it</h3>
+<p><strong>Visual:</strong> The heading &quot;How to find it&quot;, then these lines, one at a time: Window 1280 pixels wide; Zoom to 400 percent; Scroll down: no sideways scrolling; On a phone: pinch to zoom.</p>
+<p><strong>Allen:</strong> Here&#x27;s how I find it. I set the browser window to twelve hundred and eighty pixels wide and zoom to four hundred percent. Then I scroll down the whole page. If anything makes the page scroll sideways, it fails. On a phone, I try to pinch zoom.</p>
+<h3>1:18 · Fix 1: Replace fixed widths with a maximum width</h3>
+<p><strong>Visual:</strong> The heading &quot;Fix 1: Replace fixed widths with a maximum width&quot;, then a code panel marked BEFORE, which changes to AFTER as the fix is described. Before: .container { width: 1200px; } After: .container { width: 100%; max-width: 1200px; }</p>
+<p><strong>Allen:</strong> Use this fix when your layout containers are stuck at a specific size. The problem is a fixed width defined in pixels, which cannot shrink. Replace that fixed width with a width of 100 percent. Then, add a maximum width in pixels to stop the container from getting too large. This allows the container to fit any screen while maintaining your design limit.</p>
+<h3>1:41 · Fix 2: Let columns stack</h3>
+<p><strong>Visual:</strong> The heading &quot;Fix 2: Let columns stack&quot;, then a code panel marked BEFORE, which changes to AFTER as the fix is described. Before: .sidebar { float: left; width: 300px; } .main { margin-left: 320px; } After: .layout { display: flex; flex-wrap: wrap; gap: 1rem; } .sidebar { flex: 1 1 300px; } .main { flex: 3 1 480px; }</p>
+<p><strong>Allen:</strong> Apply this when your columns refuse to stack on narrow screens. Floated columns with pixel widths stay side by side even when the screen is too small. Switch to Flexbox and use the flex wrap property to let columns stack naturally. Set the flex properties so they can grow and shrink as needed. Also, ensure all images and videos have a maximum width of 100 percent so they stay inside their containers.</p>
+<h3>2:06 · Fix 3: Stop blocking zoom</h3>
+<p><strong>Visual:</strong> The heading &quot;Fix 3: Stop blocking zoom&quot;, then a code panel marked BEFORE, which changes to AFTER as the fix is described. Before: &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no&quot;&gt; After: &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;</p>
+<p><strong>Allen:</strong> Check your viewport meta tag if your site refuses to zoom on a phone. Some developers include a maximum scale of 1 or user scalable no. This explicitly takes the zoom tool away from the person who needs it. Remove those restrictions so the scale is set to 1. This restores the fundamental right to resize content.</p>
+<h3>2:28 · Retest it together</h3>
+<p><strong>Visual:</strong> The heading &quot;Retest it together&quot;, then these lines, one at a time: 400 percent: vertical scrolling only; Columns stack, images fit; 200 percent: nothing cut off; Pinch zoom works on the phone.</p>
+<p><strong>Allen:</strong> Now let&#x27;s retest it together. Twelve hundred and eighty pixels wide, four hundred percent zoom. I scroll down the page, and it only scrolls up and down. The columns stack, and the images fit. At two hundred percent, nothing is cut off or overlapping. On the phone, pinch zoom works again. That&#x27;s a pass. One warning: hiding content to make it fit isn&#x27;t reflow. Reflow rearranges content. It doesn&#x27;t remove it.</p>
+<h3>2:55 · What I&#x27;d hand off</h3>
+<p><strong>Visual:</strong> A card headed &quot;DEFECT · Page scrolls sideways at 400% zoom · WCAG 1.4.10, 1.4.4&quot; fills in one line at a time: Page: Article page, window 1280 pixels wide; Steps: Zoom to 400 percent, scroll down; What happened: Text runs off the right edge; columns stay side by side; Should happen: One column, vertical scrolling only; Close it when: No sideways scrolling at 400%; pinch zoom works.</p>
+<p><strong>Allen:</strong> If you&#x27;re the tester and not the developer, here&#x27;s what I&#x27;d hand off. The page: the article page, in a window twelve hundred and eighty pixels wide. The steps: zoom to four hundred percent, and scroll down. What happened: the text runs off the right edge, and the columns stay side by side. What should happen: one column, with vertical scrolling only. And when to close it: when there&#x27;s no sideways scrolling at four hundred percent, and pinch zoom works.</p>
+<h3>3:24 · Try it yourself</h3>
+<p><strong>Visual:</strong> A &quot;Your turn&quot; card: a yellow button reading &quot;Practice files: link in the description&quot;, then the steps: At 400% zoom: find the 3 barriers; Fix the CSS and the viewport tag; Retest, then write your handoff.</p>
+<p><strong>Allen:</strong> Now it&#x27;s your turn. The practice page is on my website, and the link is in the description. It&#x27;s a short article page with three reflow barriers like the ones in this lesson. Find them with browser zoom. Fix them. Retest them the way we just did, and write your own handoff. Then compare your work with the fixed version, and tell me in the comments what you found.</p>
+<h3>3:46 · Closing</h3>
+<p><strong>Visual:</strong> The closing line in large type, with the signature &quot;Accessibility in Practice with Allen Horn&quot;.</p>
+<p><strong>Allen:</strong> Zoom is how millions of us read. Your layout broke, not our eyes. Let it reflow.</p>
+</div>
+</details>
+</section>
+<section class="panel" aria-labelledby="reflow-lesson-handoff">
+<h2 id="reflow-lesson-handoff">What I&#x27;d hand off</h2>
+<p class="handoff-title">DEFECT · Page scrolls sideways at 400% zoom · WCAG 1.4.10, 1.4.4</p>
+<dl class="handoff">
+<dt>Page</dt><dd>Article page, window 1280 pixels wide</dd>
+<dt>Steps</dt><dd>Zoom to 400 percent, scroll down</dd>
+<dt>What happened</dt><dd>Text runs off the right edge; columns stay side by side</dd>
+<dt>Should happen</dt><dd>One column, vertical scrolling only</dd>
+<dt>Close it when</dt><dd>No sideways scrolling at 400%; pinch zoom works</dd>
+</dl>
+</section>
+</div>
+<div>
+<section class="panel" aria-labelledby="reflow-lesson-listen">
+<h2 id="reflow-lesson-listen">Listen</h2>
+<audio controls preload="none" src="media/accessibility-in-practice/reflow-lesson.mp3"><a href="media/accessibility-in-practice/reflow-lesson.mp3">Listen to the narration (MP3)</a></audio>
+<ul class="practice-links"><li><a href="media/accessibility-in-practice/reflow-lesson.mp3" download>Download the narration (MP3)</a></li></ul>
+</section>
+<section class="panel" aria-labelledby="reflow-lesson-try">
+<h2 id="reflow-lesson-try">Try it</h2>
+<p>Your turn: At 400% zoom: find the 3 barriers; Fix the CSS and the viewport tag; Retest, then write your handoff.</p>
+<ul class="practice-links">
+<li><a href="media/accessibility-in-practice/reflow-lesson-before.html">Open the practice page (before)</a></li>
+<li><a href="media/accessibility-in-practice/reflow-lesson-before.html" download>Download the practice page (before, HTML)</a></li>
+<li><a href="media/accessibility-in-practice/reflow-lesson-after.html">Open the fixed page (after)</a></li>
+<li><a href="media/accessibility-in-practice/reflow-lesson-after.html" download>Download the fixed page (after, HTML)</a></li>
+<li><a href="media/accessibility-in-practice/reflow-lesson-practice-and-handoff.txt" download>Download the practice instructions, answer key and sample handoff (TXT)</a></li>
+<li><a href="media/accessibility-in-practice/reflow-lesson-en.vtt" download>Download the captions (VTT)</a></li>
+</ul>
+</section>
+<section class="panel" aria-labelledby="reflow-lesson-sources">
+<h2 id="reflow-lesson-sources">Sources</h2>
+<ul class="practice-links sources">
+<li><a href="https://www.w3.org/WAI/WCAG21/Understanding/reflow.html">WCAG 2.1: Understanding 1.4.10 Reflow</a></li>
+<li><a href="https://www.w3.org/WAI/WCAG21/Understanding/resize-text.html">WCAG 2.1: Understanding 1.4.4 Resize Text</a></li>
+</ul>
+</section>
+</div>
+</div>
+</main>
+</div>
+</body>
+</html>

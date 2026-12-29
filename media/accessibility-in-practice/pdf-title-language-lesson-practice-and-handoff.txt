@@ -1,0 +1,23 @@
+Fix a PDF's Title and Language in 2 Minutes
+Practice instructions and answer key
+
+YOUR TURN
+1. Open before.pdf in Acrobat Pro.
+2. File, Properties: check the Description, Initial View and Advanced tabs.
+3. Find the three missing settings and fix them.
+4. Save, close and reopen. Check the title bar, then listen with a screen reader.
+5. Write your handoff, then compare with after-reference.pdf.
+
+THE THREE MISSING SETTINGS (answer key)
+1. Description tab: Title is just a file name (WQR_final_v3.html). Set it to "2026 Annual Water Quality Report". WCAG 2.4.2.
+2. Initial View tab: Show is set to File Name. Set it to Document Title. WCAG 2.4.2.
+3. Advanced tab: Reading Options, Language is empty. Set it to English. WCAG 3.1.1.
+Note: after-reference.pdf has the title and language set. Set Initial View yourself in Acrobat.
+
+HANDOFF EXAMPLE
+Document:       Water quality report (before.pdf)
+Tools:          Acrobat Pro, File, Properties
+What happened:  The file name is read; no title; no language set
+Should happen:  Title "2026 Annual Water Quality Report" shown; language English
+Close it when:  The title bar and the screen reader both give the title
+WCAG:           2.4.2 Page Titled, 3.1.1 Language of Page

@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Draft: Can You Read This Gray Text? | Accessibility in Practice</title>
+<link rel="stylesheet" href="theme.css">
+</head>
+<body class="t-web">
+<header class="site-head"><div class="site-head-inner">
+<a class="brand" href="index.html"><b>Beyond the Visible</b><span>ALLEN HORN</span></a>
+<a class="back" href="index.html">All 14 lessons</a>
+</div></header>
+<div class="wrap">
+<p class="draft-banner" role="note"><strong>Draft preview, not published.</strong> The video stays hidden until you release this lesson.</p>
+<main id="contrast-lesson">
+<header class="lesson-hero">
+<p class="eyebrow">WEBSITES / LESSON / 4 MIN 23 SEC</p>
+<h1>Can You Read This Gray Text?</h1>
+<p class="summary">I open a sign-up page. The instructions are light gray on white, and the email field has no border I can see. I have to lean in to read it, and I still can&#x27;t tell where to type.</p>
+<ul class="steps" aria-label="Lesson structure">
+<li><b>Teach one</b>: the barrier, the standard, how to find it, the fixes</li>
+<li><b>Learn one</b>: retest it together, then the handoff</li>
+<li><b>Do one</b>: your turn, with the practice files</li>
+</ul>
+</header>
+<div class="lesson-grid">
+<div>
+<section class="panel" aria-labelledby="contrast-lesson-watch">
+<h2 id="contrast-lesson-watch">Watch</h2>
+<!-- <div class="video-embed"><iframe src="https://www.youtube-nocookie.com/embed/vtMst_p9lH4" title="Can You Read This Gray Text? (video, 4 min 23 sec, captions available)" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div> -->
+<div class="video-embed video-placeholder"><p>Video coming soon. In the meantime, you can read the descriptive transcript, listen to the narration, or try the practice files.</p></div>
+</section>
+<section class="panel" aria-labelledby="contrast-lesson-read">
+<h2 id="contrast-lesson-read">Read</h2>
+<details class="practice-details">
+<summary>Read the descriptive transcript for Can You Read This Gray Text?</summary>
+<div class="practice-transcript">
+<h3>0:00 · Opening</h3>
+<p><strong>Visual:</strong> Title card: Can You Read This Gray Text? Criteria: 1.4.3 Contrast, 1.4.11 Non-text Contrast.</p>
+<p><strong>Allen:</strong> I open a sign-up page. The instructions are light gray on white, and the email field has no border I can see. I have to lean in to read it, and I still can&#x27;t tell where to type. In this lesson: why that happens, how I&#x27;d fix it, and what I&#x27;d hand off so someone else can verify the repair.</p>
+<h3>0:19 · The barrier</h3>
+<p><strong>Visual:</strong> The heading &quot;The barrier&quot;, then these lines, one at a time: Body text #999 on white: 2.85 to 1; Placeholder used as the only label; Field border #ddd: almost invisible.</p>
+<p><strong>Allen:</strong> Here&#x27;s what&#x27;s going on. The body text is gray, nine nine nine on white. That&#x27;s a contrast of about two point eight five to one. The placeholder is even paler, and it disappears when you start typing. The field border is a pale gray line. For people with low vision, color vision differences, or a phone in bright sun, the words fade into the page. That&#x27;s a color choice, and it can be changed.</p>
+<h3>0:44 · What the standard requires</h3>
+<p><strong>Visual:</strong> A card for each success criterion: 1.4.3 Contrast; 1.4.11 Non-text Contrast.</p>
+<p><strong>Allen:</strong> Two WCAG success criteria apply. One point four point three, Contrast Minimum: normal text needs at least four point five to one. And one point four point eleven, Non-text Contrast: field borders, icons and focus outlines need at least three to one.</p>
+<h3>1:04 · How to find it</h3>
+<p><strong>Visual:</strong> The heading &quot;How to find it&quot;, then these lines, one at a time: Inspect the lightest text; Click the color swatch for the ratio; Check placeholders, borders and buttons too.</p>
+<p><strong>Allen:</strong> Here&#x27;s how I find it. I open the developer tools and inspect the lightest text on the page. Next to the color value there&#x27;s a small swatch. I click it, and the tools show the contrast ratio, with a check or a cross. I do the same for the placeholder, the field borders and the buttons, not just the body text.</p>
+<h3>1:24 · Fix 1: Darken the text until it passes</h3>
+<p><strong>Visual:</strong> The heading &quot;Fix 1: Darken the text until it passes&quot;, then a code panel marked BEFORE, which changes to AFTER as the fix is described. Before: p { color: #999999; /* 2.85 to 1 on white: fails */ } After: p { color: #595959; /* 7 to 1 on white: passes */ }</p>
+<p><strong>Allen:</strong> Darken your body text until it passes the required ratio. The before code uses a light grey hex code of 999999, which only provides a 2.85 to 1 ratio on white. The after code switches to a dark grey hex code of 595959, which provides a 7 to 1 ratio. This ensures the text is legible for everyone. Do not fix this page by page. Update the colour in your design tokens or variables so the fix applies everywhere.</p>
+<h3>1:55 · Fix 2: Stop using the placeholder as the label</h3>
+<p><strong>Visual:</strong> The heading &quot;Fix 2: Stop using the placeholder as the label&quot;, then a code panel marked BEFORE, which changes to AFTER as the fix is described. Before: &lt;input type=&quot;email&quot; placeholder=&quot;Email address&quot;&gt; After: &lt;label for=&quot;email&quot;&gt;Email address&lt;/label&gt; &lt;input type=&quot;email&quot; id=&quot;email&quot; autocomplete=&quot;email&quot;&gt;</p>
+<p><strong>Allen:</strong> Stop using the placeholder as your only label. The before code uses a placeholder attribute that is pale by default and disappears when a person types. The after code adds a proper label element and links it to the input using the for and id attributes. This keeps the instruction visible and accessible at all times. If you must use a placeholder as a hint, use the double colon placeholder selector to ensure it meets a 4.5 to 1 ratio.</p>
+<h3>2:24 · Fix 3: Give field borders 3 to 1</h3>
+<p><strong>Visual:</strong> The heading &quot;Fix 3: Give field borders 3 to 1&quot;, then a code panel marked BEFORE, which changes to AFTER as the fix is described. Before: input { border: 1px solid #dddddd; /* about 1.4 to 1: fails */ } After: input { border: 1px solid #767676; /* 4.5 to 1: passes */ }</p>
+<p><strong>Allen:</strong> Give your field borders a contrast ratio of at least 3 to 1. The before code uses a pale border hex code of dddddd, which fails the requirement. The after code uses a darker hex code of 767676 to reach a 4.5 to 1 ratio. This allows users to clearly see the boundary of the control. This same 3 to 1 rule applies to your icons and focus outlines.</p>
+<h3>2:51 · Retest it together</h3>
+<p><strong>Visual:</strong> The heading &quot;Retest it together&quot;, then these lines, one at a time: Body text #595959: 7 to 1, passes; Label stays visible while typing; Border #767676: 4.5 to 1, passes; Turn brightness down and read again.</p>
+<p><strong>Allen:</strong> Now let&#x27;s retest it together. I reload the page and inspect the same text. Five nine five nine five nine on white: seven to one. That passes. The label above the field stays put when I type. The border is now seven six seven six seven six, four and a half to one. Then I turn the screen brightness down and read it again. One warning: change the color variable, not one page, or the next page still fails.</p>
+<h3>3:19 · What I&#x27;d hand off</h3>
+<p><strong>Visual:</strong> A card headed &quot;DEFECT · Text and field borders below minimum contrast · WCAG 1.4.3, 1.4.11&quot; fills in one line at a time: Page: Sign-up form; Where: Body text, placeholder, email field border; What happened: Text 2.85 to 1; border about 1.4 to 1; Should happen: Text 4.5 to 1 or more; borders 3 to 1; Close it when: Every color pair passes the checker.</p>
+<p><strong>Allen:</strong> If you&#x27;re the tester and not the developer, here&#x27;s what I&#x27;d hand off. The page: the sign-up form. Where: the body text, the placeholder, and the email field border. What happened: the text is two point eight five to one, and the border is about one point four to one. What should happen: text at four and a half to one or more, and borders at three to one. And when to close it: when every color pair passes in the contrast checker, and the label stays visible while you type.</p>
+<h3>3:51 · Try it yourself</h3>
+<p><strong>Visual:</strong> A &quot;Your turn&quot; card: a yellow button reading &quot;Practice files: link in the description&quot;, then the steps: Find the 3 contrast failures; Fix the colors and the label; Retest, then write your handoff.</p>
+<p><strong>Allen:</strong> Now it&#x27;s your turn. The practice page is on my website, and the link is in the description. It&#x27;s a short contact form with three contrast barriers like the ones in this lesson. Find them with the developer tools. Fix them. Retest them the way we just did, and write your own handoff. Then compare your work with the fixed version, and tell me in the comments what you found.</p>
+<h3>4:13 · Closing</h3>
+<p><strong>Visual:</strong> The closing line in large type, with the signature &quot;Accessibility in Practice with Allen Horn&quot;.</p>
+<p><strong>Allen:</strong> If I can&#x27;t see it, you didn&#x27;t say it. Contrast is not a style choice. Turn it up.</p>
+</div>
+</details>
+</section>
+<section class="panel" aria-labelledby="contrast-lesson-handoff">
+<h2 id="contrast-lesson-handoff">What I&#x27;d hand off</h2>
+<p class="handoff-title">DEFECT · Text and field borders below minimum contrast · WCAG 1.4.3, 1.4.11</p>
+<dl class="handoff">
+<dt>Page</dt><dd>Sign-up form</dd>
+<dt>Where</dt><dd>Body text, placeholder, email field border</dd>
+<dt>What happened</dt><dd>Text 2.85 to 1; border about 1.4 to 1</dd>
+<dt>Should happen</dt><dd>Text 4.5 to 1 or more; borders 3 to 1</dd>
+<dt>Close it when</dt><dd>Every color pair passes the checker</dd>
+</dl>
+</section>
+</div>
+<div>
+<section class="panel" aria-labelledby="contrast-lesson-listen">
+<h2 id="contrast-lesson-listen">Listen</h2>
+<audio controls preload="none" src="media/accessibility-in-practice/contrast-lesson.mp3"><a href="media/accessibility-in-practice/contrast-lesson.mp3">Listen to the narration (MP3)</a></audio>
+<ul class="practice-links"><li><a href="media/accessibility-in-practice/contrast-lesson.mp3" download>Download the narration (MP3)</a></li></ul>
+</section>
+<section class="panel" aria-labelledby="contrast-lesson-try">
+<h2 id="contrast-lesson-try">Try it</h2>
+<p>Your turn: Find the 3 contrast failures; Fix the colors and the label; Retest, then write your handoff.</p>
+<ul class="practice-links">
+<li><a href="media/accessibility-in-practice/contrast-lesson-before.html">Open the practice page (before)</a></li>
+<li><a href="media/accessibility-in-practice/contrast-lesson-before.html" download>Download the practice page (before, HTML)</a></li>
+<li><a href="media/accessibility-in-practice/contrast-lesson-after.html">Open the fixed page (after)</a></li>
+<li><a href="media/accessibility-in-practice/contrast-lesson-after.html" download>Download the fixed page (after, HTML)</a></li>
+<li><a href="media/accessibility-in-practice/contrast-lesson-practice-and-handoff.txt" download>Download the practice instructions, answer key and sample handoff (TXT)</a></li>
+<li><a href="media/accessibility-in-practice/contrast-lesson-en.vtt" download>Download the captions (VTT)</a></li>
+</ul>
+</section>
+<section class="panel" aria-labelledby="contrast-lesson-sources">
+<h2 id="contrast-lesson-sources">Sources</h2>
+<ul class="practice-links sources">
+<li><a href="https://www.w3.org/WAI/WCAG21/Understanding/contrast-minimum.html">WCAG 2.1: Understanding 1.4.3 Contrast (Minimum)</a></li>
+<li><a href="https://www.w3.org/WAI/WCAG21/Understanding/non-text-contrast.html">WCAG 2.1: Understanding 1.4.11 Non-text Contrast</a></li>
+</ul>
+</section>
+</div>
+</div>
+</main>
+</div>
+</body>
+</html>

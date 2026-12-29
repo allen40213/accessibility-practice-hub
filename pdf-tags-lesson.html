@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Draft: Is This PDF Silent to a Screen Reader? | Accessibility in Practice</title>
+<link rel="stylesheet" href="theme.css">
+</head>
+<body class="t-pdf">
+<header class="site-head"><div class="site-head-inner">
+<a class="brand" href="index.html"><b>Beyond the Visible</b><span>ALLEN HORN</span></a>
+<a class="back" href="index.html">All 14 lessons</a>
+</div></header>
+<div class="wrap">
+<p class="draft-banner" role="note"><strong>Draft preview, not published.</strong> The video stays hidden until you release this lesson.</p>
+<main id="pdf-tags-lesson">
+<header class="lesson-hero">
+<p class="eyebrow">PDFS / LESSON / 4 MIN 47 SEC</p>
+<h1>Is This PDF Silent to a Screen Reader?</h1>
+<p class="summary">I open a PDF report with my screen reader. There are no headings to jump to, and the table is just a stream of numbers. Forty pages, and the only way through is from the first word to the last.</p>
+<ul class="steps" aria-label="Lesson structure">
+<li><b>Teach one</b>: the barrier, the standard, how to find it, the fixes</li>
+<li><b>Learn one</b>: retest it together, then the handoff</li>
+<li><b>Do one</b>: your turn, with the practice files</li>
+</ul>
+</header>
+<div class="lesson-grid">
+<div>
+<section class="panel" aria-labelledby="pdf-tags-lesson-watch">
+<h2 id="pdf-tags-lesson-watch">Watch</h2>
+<!-- <div class="video-embed"><iframe src="https://www.youtube-nocookie.com/embed/lJXz4BIzmAA" title="Is This PDF Silent to a Screen Reader? (video, 4 min 47 sec, captions available)" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div> -->
+<div class="video-embed video-placeholder"><p>Video coming soon. In the meantime, you can read the descriptive transcript, listen to the narration, or try the practice files.</p></div>
+</section>
+<section class="panel" aria-labelledby="pdf-tags-lesson-read">
+<h2 id="pdf-tags-lesson-read">Read</h2>
+<details class="practice-details">
+<summary>Read the descriptive transcript for Is This PDF Silent to a Screen Reader?</summary>
+<div class="practice-transcript">
+<h3>0:00 · Opening</h3>
+<p><strong>Visual:</strong> Title card: Is This PDF Silent to a Screen Reader? Criteria: 1.3.1 Info and Relationships, 1.1.1 Non-text Content.</p>
+<p><strong>Allen:</strong> I open a PDF report with my screen reader. There are no headings to jump to, and the table is just a stream of numbers. Forty pages, and the only way through is from the first word to the last. In this lesson: why that happens, how I&#x27;d fix it, and what I&#x27;d hand off so someone else can verify the repair.</p>
+<h3>0:19 · The barrier</h3>
+<p><strong>Visual:</strong> The heading &quot;The barrier&quot;, then these lines, one at a time: &quot;No Tags available&quot;; No headings to move between; Tables read as loose numbers; Charts skipped.</p>
+<p><strong>Allen:</strong> Here&#x27;s what&#x27;s going on. The PDF has no tags. Tags are the structure a screen reader uses: headings, lists, tables and image descriptions. Without them, the document is one long run of text. Table numbers lose their column names, and charts are skipped. That happened when the file was exported, and it can be fixed.</p>
+<h3>0:41 · What the standard requires</h3>
+<p><strong>Visual:</strong> A card for each success criterion: 1.3.1 Info and Relationships; 1.1.1 Non-text Content.</p>
+<p><strong>Allen:</strong> Two WCAG success criteria apply. One point three point one, Info and Relationships: the headings, lists and tables you can see are also in the tags. And one point one point one, Non-text Content: every meaningful image has a text alternative.</p>
+<h3>1:01 · How to find it</h3>
+<p><strong>Visual:</strong> The heading &quot;How to find it&quot;, then these lines, one at a time: File, Properties: Tagged PDF?; Tags panel: &quot;No Tags available&quot;; Run the Accessibility Check.</p>
+<p><strong>Allen:</strong> Here&#x27;s how I find it. In Acrobat Pro, I open File, then Properties, and look at Tagged PDF on the Description tab. I open the Tags panel. If it says No Tags available, that&#x27;s the answer. Then I run the Accessibility Check and read the failures under Page Content, Tables and Alternate Text.</p>
+<h3>1:22 · Fix 1: Fix it in the source file and export again</h3>
+<p><strong>Visual:</strong> The heading &quot;Fix 1: Fix it in the source file and export again&quot;, then these lines, one at a time: In Word: use the built-in Heading 1, Heading 2 styles, real lists, and tables with a header row; Add alternative text to each image; File, Save As, PDF, Options; Tick: Document structure tags for accessibility</p>
+<p><strong>Allen:</strong> The most efficient way to fix this is at the source. In Word or InDesign, use built-in Heading styles, real lists, and tables with a header row. Add alternative text to every image before you export. When saving, go to File, then Save As, then PDF, then Options, and tick the box for Document structure tags for accessibility. Never use Print to PDF, because that process throws the tags away.</p>
+<h3>1:49 · Fix 2: If you only have the PDF, autotag it, then correct it</h3>
+<p><strong>Visual:</strong> The heading &quot;Fix 2: If you only have the PDF, autotag it, then correct it&quot;, then these lines, one at a time: All tools, Prepare for accessibility; Automatically tag PDF (older Acrobat: Autotag Document); Open the Tags panel; Read the tree from the top and correct each tag</p>
+<p><strong>Allen:</strong> If you only have the PDF, you must autotag it to create a starting point. Open All tools, then Prepare for accessibility, then Automatically tag PDF. In older versions of Acrobat, it&#x27;s called Autotag Document. This creates a first draft of the structure, but it will make mistakes. Save a copy of your file before you begin. You must then open the Tags panel and read the tree from the top to correct every error.</p>
+<h3>2:17 · Fix 3: Make every tag say what the content is</h3>
+<p><strong>Visual:</strong> The heading &quot;Fix 3: Make every tag say what the content is&quot;, then these lines, one at a time: Headings: H1, H2, H3, in order; Paragraphs: P; Lists: L, containing LI, each with Lbl and LBody; Data tables: Table, TR, TH for header cells, TD for data cells; Right-click a tag, Properties, Type, to change it</p>
+<p><strong>Allen:</strong> Every tag must accurately describe the content it represents. A heading tagged as a paragraph is useless to a screen reader user. Use the Properties menu to change the Type to H1, H2, or H3 for headings, or P for paragraphs. For lists, ensure you have an L tag containing LI tags, each with an Lbl and LBody. For data tables, use the Table tag with TR, TH for header cells, and TD for data cells. Remember to set the Scope of each TH to Column or Row in the properties.</p>
+<h3>2:53 · Fix 4: Describe images, and hide decoration</h3>
+<p><strong>Visual:</strong> The heading &quot;Fix 4: Describe images, and hide decoration&quot;, then these lines, one at a time: Meaningful image: Figure tag, right-click, Properties, Alternate Text; Write what the image tells the reader, not what it looks like; Decorative image, page header, footer: right-click the content, Change Tag to Artifact</p>
+<p><strong>Allen:</strong> Meaningful images require a Figure tag and descriptive alternative text. Right-click the tag, select Properties, and write what the image tells the reader rather than just what it looks like. If a chart is used, state the finding in the text and provide the data in a nearby table. For decorative items like page headers or footers, right-click the content and select Change Tag to Artifact. This ensures the screen reader skips the noise and focuses on the content.</p>
+<h3>3:21 · Retest it together</h3>
+<p><strong>Visual:</strong> The heading &quot;Retest it together&quot;, then these lines, one at a time: Accessibility Check: failures cleared; Tags tree matches the page; NVDA: H moves between headings; Table cells read with their headers.</p>
+<p><strong>Allen:</strong> Now let&#x27;s retest it together. I run the Accessibility Check again, and the failures are cleared. I walk down the Tags tree with the arrow keys and watch the highlight match each tag. Then I open the PDF with NVDA. I press H, and it moves from heading to heading. In the table, each number comes with its column name. That&#x27;s a pass. One warning: autotagging is a first draft, not a fix.</p>
+<h3>3:47 · What I&#x27;d hand off</h3>
+<p><strong>Visual:</strong> A card headed &quot;DEFECT · Report PDF has no tags · WCAG 1.3.1, 1.1.1&quot; fills in one line at a time: Document: 2026 annual report, all pages; Tools: Acrobat Pro, then NVDA; What happened: No tags: headings, table and chart not exposed; Should happen: Headings, table headers and alt text in the tags; Close it when: NVDA moves by heading and reads table headers.</p>
+<p><strong>Allen:</strong> If you&#x27;re the tester and not the developer, here&#x27;s what I&#x27;d hand off. The document: the 2026 annual report, all pages. The tools: Acrobat Pro, then NVDA. What happened: there are no tags, so the headings, the table and the chart aren&#x27;t exposed. What should happen: headings, table headers and alternative text in the tags. And when to close it: when NVDA moves by heading and reads the table headers.</p>
+<h3>4:17 · Try it yourself</h3>
+<p><strong>Visual:</strong> A &quot;Your turn&quot; card: a yellow button reading &quot;Practice files: link in the description&quot;, then the steps: Find what&#x27;s missing in Acrobat Pro; Tag it; Retest, then write your handoff.</p>
+<p><strong>Allen:</strong> Now it&#x27;s your turn. The practice PDF is on my website, and the link is in the description. It&#x27;s a two-page report with no tags at all. Find what&#x27;s missing in Acrobat Pro. Tag it. Retest them the way we just did, and write your own handoff. Then compare your work with the fixed version, and tell me in the comments what you found.</p>
+<h3>4:38 · Closing</h3>
+<p><strong>Visual:</strong> The closing line in large type, with the signature &quot;Accessibility in Practice with Allen Horn&quot;.</p>
+<p><strong>Allen:</strong> An untagged PDF is a locked door. The tags are the key. Hand it over.</p>
+</div>
+</details>
+</section>
+<section class="panel" aria-labelledby="pdf-tags-lesson-handoff">
+<h2 id="pdf-tags-lesson-handoff">What I&#x27;d hand off</h2>
+<p class="handoff-title">DEFECT · Report PDF has no tags · WCAG 1.3.1, 1.1.1</p>
+<dl class="handoff">
+<dt>Document</dt><dd>2026 annual report, all pages</dd>
+<dt>Tools</dt><dd>Acrobat Pro, then NVDA</dd>
+<dt>What happened</dt><dd>No tags: headings, table and chart not exposed</dd>
+<dt>Should happen</dt><dd>Headings, table headers and alt text in the tags</dd>
+<dt>Close it when</dt><dd>NVDA moves by heading and reads table headers</dd>
+</dl>
+</section>
+</div>
+<div>
+<section class="panel" aria-labelledby="pdf-tags-lesson-listen">
+<h2 id="pdf-tags-lesson-listen">Listen</h2>
+<audio controls preload="none" src="media/accessibility-in-practice/pdf-tags-lesson.mp3"><a href="media/accessibility-in-practice/pdf-tags-lesson.mp3">Listen to the narration (MP3)</a></audio>
+<ul class="practice-links"><li><a href="media/accessibility-in-practice/pdf-tags-lesson.mp3" download>Download the narration (MP3)</a></li></ul>
+</section>
+<section class="panel" aria-labelledby="pdf-tags-lesson-try">
+<h2 id="pdf-tags-lesson-try">Try it</h2>
+<p>Your turn: Find what&#x27;s missing in Acrobat Pro; Tag it; Retest, then write your handoff.</p>
+<ul class="practice-links">
+<li><a href="media/accessibility-in-practice/pdf-tags-lesson-before.pdf" download>Download the practice PDF (before)</a></li>
+<li><a href="media/accessibility-in-practice/pdf-tags-lesson-after-reference.pdf" download>Download the reference PDF (after)</a></li>
+<li><a href="media/accessibility-in-practice/pdf-tags-lesson-practice-and-handoff.txt" download>Download the practice instructions, answer key and sample handoff (TXT)</a></li>
+<li><a href="media/accessibility-in-practice/pdf-tags-lesson-en.vtt" download>Download the captions (VTT)</a></li>
+</ul>
+</section>
+<section class="panel" aria-labelledby="pdf-tags-lesson-sources">
+<h2 id="pdf-tags-lesson-sources">Sources</h2>
+<ul class="practice-links sources">
+<li><a href="https://www.w3.org/WAI/WCAG21/Understanding/info-and-relationships.html">WCAG 2.1: Understanding 1.3.1 Info and Relationships</a></li>
+<li><a href="https://www.w3.org/WAI/WCAG21/Understanding/non-text-content.html">WCAG 2.1: Understanding 1.1.1 Non-text Content</a></li>
+<li><a href="https://www.w3.org/WAI/WCAG21/Techniques/pdf/PDF9">W3C technique PDF9: Headings in PDF</a></li>
+<li><a href="https://helpx.adobe.com/acrobat/using/create-verify-pdf-accessibility.html">Adobe: Create and verify PDF accessibility</a></li>
+</ul>
+</section>
+</div>
+</div>
+</main>
+</div>
+</body>
+</html>

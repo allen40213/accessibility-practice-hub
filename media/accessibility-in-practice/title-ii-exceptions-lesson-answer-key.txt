@@ -1,0 +1,11 @@
+The 5 Exceptions in the ADA Title II Web Rule
+Answer key (not legal advice)
+
+1. NOT EXCEPTED. Preexisting documents used to apply for a service are not covered.
+2. NOT EXCEPTED. Content from a vendor acting for the city isn't third-party content.
+3. EXCEPTED. Archived: before the compliance date, for reference, labeled archive, unchanged.
+4. EXCEPTED for the comments themselves. The discussion board platform must be accessible.
+5. EXCEPTED, but provide an accessible version when the resident asks.
+6. EXCEPTED. Posts made before the compliance date.
+7. NOT EXCEPTED. It was changed after archiving, so it isn't archived content.
+8. NOT EXCEPTED. Posts from the compliance date on need alt text and captions.

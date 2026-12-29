@@ -1,0 +1,370 @@
+WEBVTT
+
+00:00:00.250 --> 00:00:02.870
+I get to the checkout of an online store.
+
+00:00:02.890 --> 00:00:04.710
+The buttons have no names, and the
+
+00:00:04.730 --> 00:00:06.950
+keyboard can't reach Place order.
+
+00:00:06.970 --> 00:00:08.790
+I can't finish the purchase.
+
+00:00:08.810 --> 00:00:10.830
+And the business thinks it has time,
+
+00:00:10.850 --> 00:00:12.870
+because it's waiting for a deadline.
+
+00:00:12.890 --> 00:00:15.230
+In this lesson: why there's no deadline
+
+00:00:15.250 --> 00:00:18.190
+to wait for, what to fix first, and what
+
+00:00:18.210 --> 00:00:19.540
+I'd hand off.
+
+00:00:19.860 --> 00:00:21.310
+Here's what's at stake.
+
+00:00:21.460 --> 00:00:23.480
+A customer is shut out of a purchase
+
+00:00:23.500 --> 00:00:24.910
+they're entitled to make.
+
+00:00:25.140 --> 00:00:27.840
+Unnamed buttons and unreachable controls
+
+00:00:27.860 --> 00:00:30.400
+are decisions made in development, and so
+
+00:00:30.420 --> 00:00:31.640
+is waiting.
+
+00:00:31.660 --> 00:00:33.920
+The ADA already applies to businesses
+
+00:00:33.940 --> 00:00:36.000
+open to the public, and complaints and
+
+00:00:36.020 --> 00:00:38.190
+lawsuits are being filed now.
+
+00:00:38.590 --> 00:00:40.330
+Here's what the rule says.
+
+00:00:40.350 --> 00:00:43.290
+ADA Title Three covers businesses open to
+
+00:00:43.310 --> 00:00:45.960
+the public, and it applies today.
+
+00:00:46.270 --> 00:00:48.490
+No federal regulation sets a technical
+
+00:00:48.510 --> 00:00:50.890
+web standard for private businesses.
+
+00:00:50.910 --> 00:00:53.850
+In lawsuits and settlements, WCAG 2.1
+
+00:00:53.870 --> 00:00:57.210
+Level AA is the standard most often used
+
+00:00:57.230 --> 00:00:59.730
+to measure a website, so make it your
+
+00:00:59.750 --> 00:01:00.650
+target.
+
+00:01:00.840 --> 00:01:02.770
+Here's how I find out where a site
+
+00:01:02.800 --> 00:01:03.540
+stands.
+
+00:01:03.560 --> 00:01:05.940
+I take the main customer task, like
+
+00:01:05.960 --> 00:01:07.730
+buying a product or booking an
+
+00:01:07.760 --> 00:01:10.020
+appointment, and do it with the keyboard
+
+00:01:10.040 --> 00:01:10.900
+only.
+
+00:01:10.920 --> 00:01:13.460
+Then I do it again with a screen reader.
+
+00:01:13.480 --> 00:01:15.540
+If I can't finish, the site isn't
+
+00:01:15.560 --> 00:01:18.690
+accessible, whatever any widget claims.
+
+00:01:19.010 --> 00:01:21.110
+Do not wait for a government deadline
+
+00:01:21.130 --> 00:01:22.990
+that does not exist.
+
+00:01:23.010 --> 00:01:25.150
+Title II deadlines apply to state and
+
+00:01:25.170 --> 00:01:27.710
+local governments, but Title III covers
+
+00:01:27.730 --> 00:01:29.900
+private businesses open to the public.
+
+00:01:30.050 --> 00:01:32.110
+The Justice Department says the ADA
+
+00:01:32.130 --> 00:01:34.550
+already covers business websites, and
+
+00:01:34.570 --> 00:01:36.910
+most courts agree, although some require
+
+00:01:36.930 --> 00:01:38.860
+a link to a physical location.
+
+00:01:39.010 --> 00:01:41.110
+Lawsuits are being filed today because
+
+00:01:41.130 --> 00:01:43.310
+the law is already in effect.
+
+00:01:43.330 --> 00:01:45.390
+Stop waiting for a compliance date and
+
+00:01:45.410 --> 00:01:47.500
+start remediating your code.
+
+00:01:47.820 --> 00:01:52.470
+Set your target to WCAG 2.1 Level AA.
+
+00:01:52.700 --> 00:01:54.680
+No regulation requires it for private
+
+00:01:54.700 --> 00:01:57.560
+businesses, but it is the benchmark most
+
+00:01:57.580 --> 00:01:59.480
+often used in Title Three lawsuits and
+
+00:01:59.500 --> 00:02:00.520
+settlements.
+
+00:02:00.540 --> 00:02:02.280
+It is also the standard the government
+
+00:02:02.300 --> 00:02:04.440
+rules use for public entities.
+
+00:02:04.460 --> 00:02:06.280
+It gives your team a clear technical
+
+00:02:06.300 --> 00:02:08.600
+target to build and test against.
+
+00:02:08.620 --> 00:02:10.710
+Do not settle for less.
+
+00:02:11.030 --> 00:02:13.090
+Prioritize the path to purchase to
+
+00:02:13.110 --> 00:02:14.720
+prevent the most harm.
+
+00:02:14.950 --> 00:02:17.410
+Ensure every control is reachable and
+
+00:02:17.430 --> 00:02:19.490
+usable by keyboard alone.
+
+00:02:19.510 --> 00:02:22.450
+Every button, link, and form field must
+
+00:02:22.470 --> 00:02:24.000
+have a programmatic name.
+
+00:02:24.230 --> 00:02:26.570
+Maintain a text contrast ratio of at
+
+00:02:26.590 --> 00:02:28.840
+least 4.5 to 1.
+
+00:02:28.870 --> 00:02:31.330
+If a form error occurs, the screen reader
+
+00:02:31.350 --> 00:02:33.200
+must announce it immediately.
+
+00:02:33.350 --> 00:02:36.290
+Do not rely on an overlay widget; fix the
+
+00:02:36.310 --> 00:02:37.840
+underlying code.
+
+00:02:38.160 --> 00:02:40.620
+Build a documented accessibility program
+
+00:02:40.640 --> 00:02:42.380
+to keep your site functional as it
+
+00:02:42.400 --> 00:02:43.420
+changes.
+
+00:02:43.440 --> 00:02:45.460
+Publish an accessibility statement that
+
+00:02:45.480 --> 00:02:47.610
+includes a clear contact method.
+
+00:02:47.760 --> 00:02:49.900
+Conduct regular testing and record the
+
+00:02:49.920 --> 00:02:51.740
+dates of every session.
+
+00:02:51.760 --> 00:02:53.980
+Assign a named owner to oversee these
+
+00:02:54.000 --> 00:02:54.900
+efforts.
+
+00:02:54.960 --> 00:02:57.180
+Ensure there is a way to report barriers
+
+00:02:57.200 --> 00:02:59.610
+and that your team answers them quickly.
+
+00:02:59.930 --> 00:03:02.070
+Now let's check the checkout together,
+
+00:03:02.090 --> 00:03:03.300
+after the fixes.
+
+00:03:03.450 --> 00:03:06.510
+Keyboard only: every control gets focus,
+
+00:03:06.530 --> 00:03:08.020
+and I can see where I am.
+
+00:03:08.090 --> 00:03:10.550
+Place order is reachable, and Enter
+
+00:03:10.570 --> 00:03:11.780
+places the order.
+
+00:03:11.850 --> 00:03:15.150
+With NVDA, every button has a name:
+
+00:03:15.170 --> 00:03:18.100
+Remove item, Apply coupon, Place order.
+
+00:03:18.170 --> 00:03:20.070
+I leave the card number blank, and the
+
+00:03:20.090 --> 00:03:21.430
+error is announced.
+
+00:03:21.450 --> 00:03:22.740
+That's a pass.
+
+00:03:23.060 --> 00:03:24.720
+If you're the tester and not the
+
+00:03:24.740 --> 00:03:27.150
+developer, here's what I'd hand off.
+
+00:03:27.300 --> 00:03:30.830
+The page: checkout, step three, payment.
+
+00:03:30.980 --> 00:03:34.800
+The keys: Tab and Enter, and NVDA in
+
+00:03:34.820 --> 00:03:35.790
+browse mode.
+
+00:03:35.940 --> 00:03:38.240
+What happened: Place order can't be
+
+00:03:38.260 --> 00:03:40.800
+reached, and the icon buttons are read as
+
+00:03:40.820 --> 00:03:41.870
+just button.
+
+00:03:42.100 --> 00:03:44.560
+What should happen: every control is
+
+00:03:44.580 --> 00:03:45.950
+named and reachable.
+
+00:03:46.100 --> 00:03:48.120
+And when to close it: when an order can
+
+00:03:48.140 --> 00:03:50.720
+be placed with the keyboard and NVDA
+
+00:03:50.740 --> 00:03:51.790
+alone.
+
+00:03:52.110 --> 00:03:53.400
+Now it's your turn.
+
+00:03:53.550 --> 00:03:55.610
+The practice page is on my website, and
+
+00:03:55.630 --> 00:03:57.240
+the link is in the description.
+
+00:03:57.390 --> 00:03:59.210
+It's a short checkout page with three
+
+00:03:59.230 --> 00:04:01.450
+barriers like the ones in this lesson.
+
+00:04:01.470 --> 00:04:03.210
+Find them with the keyboard and a screen
+
+00:04:03.230 --> 00:04:03.850
+reader.
+
+00:04:03.870 --> 00:04:04.770
+Fix them.
+
+00:04:04.830 --> 00:04:06.890
+Retest them the way we just did, and
+
+00:04:06.910 --> 00:04:08.730
+write your own handoff.
+
+00:04:08.750 --> 00:04:10.490
+Then compare your work with the fixed
+
+00:04:10.510 --> 00:04:12.170
+version, and tell me in the comments what
+
+00:04:12.190 --> 00:04:13.160
+you found.
+
+00:04:14.130 --> 00:04:16.780
+No deadline is not no duty.
+
+00:04:17.010 --> 00:04:19.150
+Every day it's broken, someone is locked
+
+00:04:19.170 --> 00:04:19.870
+out.
+
+00:04:19.890 --> 00:04:21.410
+Fix it today.

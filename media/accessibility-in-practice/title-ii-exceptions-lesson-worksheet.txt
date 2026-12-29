@@ -1,0 +1,15 @@
+The 5 Exceptions in the ADA Title II Web Rule
+Practice worksheet
+
+A sample city wants to leave these eight items unfixed. For each one: name the exception claimed,
+check every condition, and decide EXCEPTED or NOT EXCEPTED. Then write a decision record:
+Item / Exception claimed / Decision / Why / Review it when.
+
+1. Benefits application PDF from 2021, still used to apply. Claim: preexisting document.
+2. Permit portal run by a vendor under contract. Claim: third-party content.
+3. Council meeting videos from 2019, in a labeled archive, never changed. Claim: archived.
+4. Comments residents posted on the city's discussion board. Claim: third-party content.
+5. A resident's own 2023 tax statement behind a login. Claim: individualized document.
+6. Social media posts from 2023, before the compliance date. Claim: preexisting social media.
+7. A 2022 road study moved into an "Archive" folder and updated last week. Claim: archived.
+8. The city's new Instagram posts this month, images with no alt text. Claim: social media.

@@ -1,0 +1,16 @@
+When Does Your Agency's Website Have to Be Accessible?
+Answer key (check current DOJ guidance for your own dates; not legal advice)
+
+1. Maple County: population under 50,000, so April 26, 2028.
+   Maple County Water District: a special district, so April 26, 2028.
+2. Inventory: mapleco.example; parks.mapleco.example; the Maple311 app; about 400 PDFs
+   (12 current forms first); vendor platforms for tax payments, job applications and meeting video.
+   Each needs a named owner. Vendor platforms count: the county is responsible for them.
+3. First three: pay property tax, apply for a job, register for parks programs.
+   They're the most-used tasks, they involve forms, and two run on vendor platforms.
+4. Sample memo:
+   Our date:     April 26, 2028 (population 48,300)
+   Standard:     WCAG 2.1 Level AA
+   Covered:      Two websites, the Maple311 app, PDFs, three vendor platforms
+   First fixes:  Tax payment, job applications, parks registration
+   Next check:   Retest those tasks every quarter until the date

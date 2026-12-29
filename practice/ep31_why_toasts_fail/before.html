@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Before: Timed Toast (Barrier)</title>
+  <style>
+    body { font-family: system-ui, sans-serif; padding: 2rem; background: #0f172a; color: #f8fafc; }
+    button { padding: 0.75rem 1.25rem; font-size: 1rem; border-radius: 8px; cursor: pointer; }
+    .toast { position: fixed; bottom: 1.5rem; right: 1.5rem; background: #e11d48; color: #fff; padding: 1rem 1.25rem; border-radius: 8px; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Before: Timed Toast Notification (Barrier)</h1>
+    <p>Press Save, then try to Tab to the Undo button before the 2-second timer disappears.</p>
+    <button id="saveBtn" type="button">Save Changes</button>
+    <div id="toastArea"></div>
+  </main>
+  <script>
+    document.getElementById("saveBtn").addEventListener("click", () => {
+      const area = document.getElementById("toastArea");
+      area.innerHTML = '<div class="toast" role="alert">Saved! <button type="button">Undo</button></div>';
+      setTimeout(() => { area.innerHTML = ""; }, 2000);
+    });
+  </script>
+</body>
+</html>

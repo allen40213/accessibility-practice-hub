@@ -1,0 +1,15 @@
+6 Accessibility Clauses to Put in Every Vendor Contract
+Practice worksheet: a sample contract excerpt
+
+SECTION 14. ACCESSIBILITY
+14.1  Vendor will use commercially reasonable efforts to make the Service accessible.
+14.2  Vendor warrants that the Service conforms to WCAG 2.1 Level AA on the Effective Date.
+14.3  Vendor will provide an Accessibility Conformance Report upon request.
+14.4  Vendor will address reported accessibility issues in a future release.
+14.5  Customer may review Vendor's accessibility documentation.
+
+YOUR TASKS
+1. For each of the six clauses (warranty, remediation timeline, updated reports, right to test,
+   roadmap for known gaps, remedies), say whether it's present, weak, or missing.
+2. Mark the weak language.
+3. Write your review note: Contract / Present / Missing / Rewrite / Sign when.

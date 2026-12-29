@@ -1,0 +1,367 @@
+WEBVTT
+
+00:00:00.250 --> 00:00:01.940
+I open a sign-up page.
+
+00:00:02.090 --> 00:00:04.670
+The instructions are light gray on white,
+
+00:00:04.690 --> 00:00:06.870
+and the email field has no border I can
+
+00:00:06.890 --> 00:00:07.750
+see.
+
+00:00:07.770 --> 00:00:09.990
+I have to lean in to read it, and I still
+
+00:00:10.010 --> 00:00:11.460
+can't tell where to type.
+
+00:00:11.770 --> 00:00:14.550
+In this lesson: why that happens, how I'd
+
+00:00:14.570 --> 00:00:17.110
+fix it, and what I'd hand off so someone
+
+00:00:17.130 --> 00:00:19.140
+else can verify the repair.
+
+00:00:19.460 --> 00:00:20.750
+Here's what's going on.
+
+00:00:20.900 --> 00:00:24.000
+The body text is gray, nine nine nine on
+
+00:00:24.020 --> 00:00:24.880
+white.
+
+00:00:24.900 --> 00:00:26.720
+That's a contrast of about two point
+
+00:00:26.740 --> 00:00:28.310
+eight five to one.
+
+00:00:28.340 --> 00:00:30.560
+The placeholder is even paler, and it
+
+00:00:30.580 --> 00:00:32.560
+disappears when you start typing.
+
+00:00:32.580 --> 00:00:35.280
+The field border is a pale gray line.
+
+00:00:35.300 --> 00:00:37.200
+For people with low vision, color vision
+
+00:00:37.220 --> 00:00:39.760
+differences, or a phone in bright sun,
+
+00:00:39.780 --> 00:00:41.920
+the words fade into the page.
+
+00:00:41.940 --> 00:00:43.760
+That's a color choice, and it can be
+
+00:00:43.780 --> 00:00:44.750
+changed.
+
+00:00:45.070 --> 00:00:48.520
+Two WCAG success criteria apply.
+
+00:00:48.750 --> 00:00:51.210
+One point four point three, Contrast
+
+00:00:51.230 --> 00:00:54.010
+Minimum: normal text needs at least four
+
+00:00:54.030 --> 00:00:55.610
+point five to one.
+
+00:00:55.630 --> 00:00:58.650
+And one point four point eleven, Non-text
+
+00:00:58.670 --> 00:01:02.010
+Contrast: field borders, icons and focus
+
+00:01:02.030 --> 00:01:04.600
+outlines need at least three to one.
+
+00:01:04.920 --> 00:01:06.420
+Here's how I find it.
+
+00:01:06.440 --> 00:01:08.660
+I open the developer tools and inspect
+
+00:01:08.680 --> 00:01:10.940
+the lightest text on the page.
+
+00:01:10.960 --> 00:01:12.820
+Next to the color value there's a small
+
+00:01:12.840 --> 00:01:13.780
+swatch.
+
+00:01:13.800 --> 00:01:15.540
+I click it, and the tools show the
+
+00:01:15.560 --> 00:01:18.740
+contrast ratio, with a check or a cross.
+
+00:01:18.760 --> 00:01:20.580
+I do the same for the placeholder, the
+
+00:01:20.600 --> 00:01:23.100
+field borders and the buttons, not just
+
+00:01:23.120 --> 00:01:24.370
+the body text.
+
+00:01:24.690 --> 00:01:26.910
+Darken your body text until it passes the
+
+00:01:26.930 --> 00:01:28.300
+required ratio.
+
+00:01:28.530 --> 00:01:30.750
+The before code uses a light grey hex
+
+00:01:30.770 --> 00:01:34.750
+code of 999999, which only provides a
+
+00:01:34.770 --> 00:01:37.710
+2.85 to 1 ratio on white.
+
+00:01:37.730 --> 00:01:39.790
+The after code switches to a dark grey
+
+00:01:39.810 --> 00:01:44.350
+hex code of 595959, which provides a 7 to
+
+00:01:44.370 --> 00:01:45.550
+1 ratio.
+
+00:01:45.570 --> 00:01:47.470
+This ensures the text is legible for
+
+00:01:47.490 --> 00:01:48.630
+everyone.
+
+00:01:48.650 --> 00:01:51.070
+Do not fix this page by page.
+
+00:01:51.090 --> 00:01:52.830
+Update the colour in your design tokens
+
+00:01:52.850 --> 00:01:54.750
+or variables so the fix applies
+
+00:01:54.770 --> 00:01:55.670
+everywhere.
+
+00:01:55.980 --> 00:01:58.280
+Stop using the placeholder as your only
+
+00:01:58.300 --> 00:01:59.200
+label.
+
+00:01:59.260 --> 00:02:01.080
+The before code uses a placeholder
+
+00:02:01.100 --> 00:02:03.400
+attribute that is pale by default and
+
+00:02:03.420 --> 00:02:05.520
+disappears when a person types.
+
+00:02:05.540 --> 00:02:07.480
+The after code adds a proper label
+
+00:02:07.500 --> 00:02:09.600
+element and links it to the input using
+
+00:02:09.620 --> 00:02:12.040
+the for and id attributes.
+
+00:02:12.060 --> 00:02:14.150
+This keeps the instruction visible and
+
+00:02:14.220 --> 00:02:16.040
+accessible at all times.
+
+00:02:16.060 --> 00:02:18.520
+If you must use a placeholder as a hint,
+
+00:02:18.540 --> 00:02:20.720
+use the double colon placeholder selector
+
+00:02:20.740 --> 00:02:23.990
+to ensure it meets a 4.5 to 1 ratio.
+
+00:02:24.310 --> 00:02:26.730
+Give your field borders a contrast ratio
+
+00:02:26.750 --> 00:02:28.760
+of at least 3 to 1.
+
+00:02:28.790 --> 00:02:31.090
+The before code uses a pale border hex
+
+00:02:31.110 --> 00:02:34.890
+code of dddddd, which fails the
+
+00:02:34.910 --> 00:02:35.810
+requirement.
+
+00:02:35.910 --> 00:02:38.530
+The after code uses a darker hex code of
+
+00:02:38.550 --> 00:02:43.600
+767676 to reach a 4.5 to 1 ratio.
+
+00:02:43.830 --> 00:02:45.810
+This allows users to clearly see the
+
+00:02:45.830 --> 00:02:47.400
+boundary of the control.
+
+00:02:47.430 --> 00:02:49.570
+This same 3 to 1 rule applies to your
+
+00:02:49.590 --> 00:02:51.840
+icons and focus outlines.
+
+00:02:52.160 --> 00:02:54.170
+Now let's retest it together.
+
+00:02:54.320 --> 00:02:56.540
+I reload the page and inspect the same
+
+00:02:56.560 --> 00:02:57.420
+text.
+
+00:02:57.440 --> 00:03:00.660
+Five nine five nine five nine on white:
+
+00:03:00.680 --> 00:03:01.690
+seven to one.
+
+00:03:01.760 --> 00:03:02.730
+That passes.
+
+00:03:02.800 --> 00:03:04.860
+The label above the field stays put when
+
+00:03:04.880 --> 00:03:05.740
+I type.
+
+00:03:05.760 --> 00:03:08.260
+The border is now seven six seven six
+
+00:03:08.280 --> 00:03:10.650
+seven six, four and a half to one.
+
+00:03:10.800 --> 00:03:12.460
+Then I turn the screen brightness down
+
+00:03:12.480 --> 00:03:13.610
+and read it again.
+
+00:03:13.840 --> 00:03:16.380
+One warning: change the color variable,
+
+00:03:16.400 --> 00:03:18.540
+not one page, or the next page still
+
+00:03:18.560 --> 00:03:19.610
+fails.
+
+00:03:19.930 --> 00:03:21.590
+If you're the tester and not the
+
+00:03:21.610 --> 00:03:24.020
+developer, here's what I'd hand off.
+
+00:03:24.250 --> 00:03:26.500
+The page: the sign-up form.
+
+00:03:26.730 --> 00:03:29.590
+Where: the body text, the placeholder,
+
+00:03:29.610 --> 00:03:31.300
+and the email field border.
+
+00:03:31.530 --> 00:03:33.870
+What happened: the text is two point
+
+00:03:33.890 --> 00:03:35.990
+eight five to one, and the border is
+
+00:03:36.010 --> 00:03:38.150
+about one point four to one.
+
+00:03:38.170 --> 00:03:40.550
+What should happen: text at four and a
+
+00:03:40.570 --> 00:03:43.190
+half to one or more, and borders at three
+
+00:03:43.210 --> 00:03:44.150
+to one.
+
+00:03:44.170 --> 00:03:46.470
+And when to close it: when every color
+
+00:03:46.490 --> 00:03:48.630
+pair passes in the contrast checker, and
+
+00:03:48.650 --> 00:03:51.220
+the label stays visible while you type.
+
+00:03:51.540 --> 00:03:52.910
+Now it's your turn.
+
+00:03:53.060 --> 00:03:55.240
+The practice page is on my website, and
+
+00:03:55.260 --> 00:03:56.830
+the link is in the description.
+
+00:03:57.060 --> 00:03:59.040
+It's a short contact form with three
+
+00:03:59.060 --> 00:04:00.960
+contrast barriers like the ones in this
+
+00:04:00.980 --> 00:04:01.880
+lesson.
+
+00:04:01.940 --> 00:04:04.000
+Find them with the developer tools.
+
+00:04:04.020 --> 00:04:04.920
+Fix them.
+
+00:04:04.980 --> 00:04:07.080
+Retest them the way we just did, and
+
+00:04:07.100 --> 00:04:08.510
+write your own handoff.
+
+00:04:08.820 --> 00:04:10.760
+Then compare your work with the fixed
+
+00:04:10.780 --> 00:04:12.320
+version, and tell me in the comments what
+
+00:04:12.340 --> 00:04:13.390
+you found.
+
+00:04:14.360 --> 00:04:17.060
+If I can't see it, you didn't say it.
+
+00:04:17.080 --> 00:04:19.620
+Contrast is not a style choice.
+
+00:04:19.640 --> 00:04:21.000
+Turn it up.

@@ -1,0 +1,20 @@
+Is This VPAT Telling the Truth?
+Answer key
+
+THE FIVE PROBLEMS
+1. Out of date: 14 months old. Ask for one from the last 12 months.
+2. Wrong version: 3.2, but you're buying 4.0.
+3. Automated scan only: no keyboard or screen reader testing, no browsers named.
+4. Level A only: there's no Table 2 for Level AA. You need both.
+5. Useless remark: "Some issues may exist" says nothing. And "Not Applicable" for Focus Order
+   is very unlikely for a web application with forms.
+
+ONE TEST TO RUN YOURSELF
+Submit a permit application with the keyboard only, then again with NVDA or VoiceOver.
+
+SAMPLE FINDINGS
+Product:        PermitPro, version 4.0
+Report issues:  14 months old, version 3.2, scan only, Level A only, vague remarks
+Our test:       (what you found in the demo)
+We need:        A current ACR for 4.0 covering A and AA, and a dated fix plan
+Decide when:    We have both, before we sign

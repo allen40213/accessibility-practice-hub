@@ -1,0 +1,346 @@
+WEBVTT
+
+00:00:00.250 --> 00:00:02.500
+I fill in my name and my email.
+
+00:00:02.570 --> 00:00:05.190
+I press Tab to get to Submit, and focus
+
+00:00:05.210 --> 00:00:07.190
+jumps straight to the Privacy link in the
+
+00:00:07.210 --> 00:00:07.990
+footer.
+
+00:00:08.010 --> 00:00:10.390
+I can complete the whole form, and I
+
+00:00:10.410 --> 00:00:11.700
+still can't send it.
+
+00:00:12.010 --> 00:00:14.750
+In this lesson: why that happens, how I'd
+
+00:00:14.770 --> 00:00:16.950
+fix it, and what I'd hand off so someone
+
+00:00:16.970 --> 00:00:18.980
+else can verify the repair.
+
+00:00:19.300 --> 00:00:20.590
+Here's what's going on.
+
+00:00:20.820 --> 00:00:23.120
+Submit looks like a button, but in the
+
+00:00:23.140 --> 00:00:25.790
+code it's a div with a click handler.
+
+00:00:26.020 --> 00:00:27.790
+A mouse can click a div.
+
+00:00:27.860 --> 00:00:30.320
+A keyboard can't reach one, because a div
+
+00:00:30.340 --> 00:00:31.790
+isn't in the tab order.
+
+00:00:32.020 --> 00:00:34.320
+So if you get around by keyboard, with a
+
+00:00:34.340 --> 00:00:36.080
+screen reader, a switch, or voice
+
+00:00:36.100 --> 00:00:39.430
+control, the form ends at the last field.
+
+00:00:39.460 --> 00:00:41.200
+That wasn't a technical limit.
+
+00:00:41.220 --> 00:00:43.870
+It was a choice, and it can be changed.
+
+00:00:44.190 --> 00:00:47.640
+Two WCAG success criteria apply.
+
+00:00:47.870 --> 00:00:50.770
+Two point one point one, Keyboard:
+
+00:00:50.790 --> 00:00:52.650
+anything you can do with a mouse, you can
+
+00:00:52.670 --> 00:00:54.330
+do with a keyboard alone.
+
+00:00:54.350 --> 00:00:57.290
+And two point four point seven, Focus
+
+00:00:57.310 --> 00:00:59.730
+Visible: when you're using a keyboard,
+
+00:00:59.750 --> 00:01:02.200
+you can always see where focus is.
+
+00:01:02.520 --> 00:01:03.970
+Here's how I find it.
+
+00:01:04.120 --> 00:01:06.220
+I put the mouse aside, click in the
+
+00:01:06.240 --> 00:01:08.210
+address bar, and press Tab.
+
+00:01:08.440 --> 00:01:10.980
+Every link, field and button should get
+
+00:01:11.000 --> 00:01:13.580
+focus, in reading order, and I should
+
+00:01:13.600 --> 00:01:15.410
+always be able to see where I am.
+
+00:01:15.720 --> 00:01:18.020
+On each control I press Enter, and on
+
+00:01:18.040 --> 00:01:19.570
+buttons, Space.
+
+00:01:19.800 --> 00:01:21.900
+If something gets skipped, I inspect it
+
+00:01:21.920 --> 00:01:23.330
+in the developer tools.
+
+00:01:23.480 --> 00:01:25.940
+A div or a span with a click handler is
+
+00:01:25.960 --> 00:01:27.490
+usually the cause.
+
+00:01:27.810 --> 00:01:30.060
+The best fix is the simplest.
+
+00:01:30.210 --> 00:01:32.190
+Replace the div with a real button
+
+00:01:32.210 --> 00:01:33.070
+element.
+
+00:01:33.090 --> 00:01:35.337
+A button is focusable, it's announced as
+
+00:01:35.357 --> 00:01:37.710
+a button, and Enter and Space work with
+
+00:01:37.730 --> 00:01:38.940
+no extra code.
+
+00:01:39.170 --> 00:01:40.990
+If the design has to look the same,
+
+00:01:41.010 --> 00:01:42.700
+restyle it in CSS.
+
+00:01:42.930 --> 00:01:45.070
+And if it submits the form, use type
+
+00:01:45.090 --> 00:01:46.380
+equals submit.
+
+00:01:46.700 --> 00:01:48.680
+Sometimes a framework won't let you
+
+00:01:48.700 --> 00:01:49.910
+change the element.
+
+00:01:50.140 --> 00:01:53.070
+Then you add what a button has, by hand.
+
+00:01:53.100 --> 00:01:55.480
+Role equals button, so a screen reader
+
+00:01:55.500 --> 00:01:56.400
+announces it.
+
+00:01:56.540 --> 00:01:59.350
+Tabindex zero, so it's in the tab order.
+
+00:01:59.500 --> 00:02:02.440
+And a keydown handler, so Enter and Space
+
+00:02:02.460 --> 00:02:03.360
+both work.
+
+00:02:03.420 --> 00:02:05.720
+Prevent the default on Space, or the page
+
+00:02:05.740 --> 00:02:07.150
+scrolls instead.
+
+00:02:07.180 --> 00:02:09.800
+One warning: never use a positive
+
+00:02:09.820 --> 00:02:11.750
+tabindex to force an order.
+
+00:02:11.980 --> 00:02:13.430
+Zero only.
+
+00:02:13.750 --> 00:02:15.680
+One more problem on this page.
+
+00:02:15.910 --> 00:02:18.850
+The CSS sets outline to none, so a
+
+00:02:18.870 --> 00:02:20.690
+sighted keyboard user can't see where
+
+00:02:20.710 --> 00:02:21.610
+they are.
+
+00:02:21.670 --> 00:02:23.920
+Use the focus-visible pseudo-class
+
+00:02:23.950 --> 00:02:24.610
+instead.
+
+00:02:24.630 --> 00:02:26.770
+A three pixel outline, a two pixel
+
+00:02:26.790 --> 00:02:29.010
+offset, and a color with at least three
+
+00:02:29.030 --> 00:02:31.200
+to one contrast against the background.
+
+00:02:31.350 --> 00:02:33.170
+That number comes from one point four
+
+00:02:33.190 --> 00:02:36.000
+point eleven, Non-text Contrast.
+
+00:02:36.320 --> 00:02:38.620
+Now let's retest it together, the same
+
+00:02:38.640 --> 00:02:39.690
+way we found it.
+
+00:02:39.840 --> 00:02:42.090
+Reload the page and put the mouse aside.
+
+00:02:42.240 --> 00:02:43.900
+Tab from the address bar.
+
+00:02:43.920 --> 00:02:46.860
+Focus lands on Name, then Email, then
+
+00:02:46.880 --> 00:02:49.260
+Submit, before the footer, and I can see
+
+00:02:49.280 --> 00:02:50.180
+the outline.
+
+00:02:50.320 --> 00:02:52.940
+I press Enter, then Space, and each one
+
+00:02:52.960 --> 00:02:53.900
+submits.
+
+00:02:53.920 --> 00:02:56.820
+Then I turn on NVDA or VoiceOver and move
+
+00:02:56.840 --> 00:02:57.500
+to it.
+
+00:02:57.520 --> 00:02:59.930
+I hear: Submit, button.
+
+00:03:00.080 --> 00:03:01.370
+That's a pass.
+
+00:03:01.690 --> 00:03:03.350
+If you're the tester and not the
+
+00:03:03.370 --> 00:03:05.700
+developer, here's what I'd hand off.
+
+00:03:05.930 --> 00:03:08.790
+The page, and where to start: the address
+
+00:03:08.810 --> 00:03:09.510
+bar.
+
+00:03:09.530 --> 00:03:12.980
+The keys: Tab, then Enter and Space.
+
+00:03:13.130 --> 00:03:15.750
+What happened: focus skipped from Email
+
+00:03:15.770 --> 00:03:17.590
+straight to the Privacy link.
+
+00:03:17.610 --> 00:03:20.390
+What should happen: Submit gets focus,
+
+00:03:20.410 --> 00:03:22.470
+with a visible outline, and Enter and
+
+00:03:22.490 --> 00:03:24.150
+Space both submit.
+
+00:03:24.170 --> 00:03:26.270
+And when to close it: when a screen
+
+00:03:26.290 --> 00:03:28.870
+reader announces Submit, button, and the
+
+00:03:28.890 --> 00:03:31.220
+form sends from the keyboard alone.
+
+00:03:31.540 --> 00:03:32.830
+Now it's your turn.
+
+00:03:33.060 --> 00:03:35.160
+The practice page is on my website, and
+
+00:03:35.180 --> 00:03:36.750
+the link is in the description.
+
+00:03:36.980 --> 00:03:38.800
+It's a short sign-up form with three
+
+00:03:38.820 --> 00:03:40.910
+barriers like the ones in this lesson.
+
+00:03:41.220 --> 00:03:43.350
+Find them with the keyboard only.
+
+00:03:43.380 --> 00:03:44.320
+Fix them.
+
+00:03:44.340 --> 00:03:46.400
+Retest them the way we just did, and
+
+00:03:46.420 --> 00:03:47.950
+write your own handoff.
+
+00:03:48.260 --> 00:03:50.000
+Then compare your work with the fixed
+
+00:03:50.020 --> 00:03:51.880
+version, and tell me in the comments what
+
+00:03:51.900 --> 00:03:52.910
+you found.
+
+00:03:53.880 --> 00:03:56.340
+If it only works with a mouse, it doesn't
+
+00:03:56.360 --> 00:03:57.140
+work.
+
+00:03:57.160 --> 00:03:58.340
+Fix the button.
+
+00:03:58.360 --> 00:04:00.040
+Ship the access.

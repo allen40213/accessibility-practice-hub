@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Practice (after): Contact the library</title>
+<style>body{font-family:system-ui,sans-serif;max-width:40rem;margin:2.5rem auto;padding:0 1rem;line-height:1.5}label{display:block;margin-top:1rem;font-weight:600}input{width:100%;padding:.5rem;font-size:1rem;border-radius:4px;box-sizing:border-box}footer{margin-top:3rem;border-top:1px solid #ccc;padding-top:1rem} input{border:1px solid #555}.toggle{background:none;border:none;padding:0;color:#1d4ed8;text-decoration:underline;font:inherit;cursor:pointer}button{margin-top:1rem;padding:.6rem 1.4rem}:focus-visible{outline:3px solid #b45309;outline-offset:2px}</style>
+</head>
+<body>
+<main>
+<h1>Contact the library</h1>
+<h2>Send a message</h2>
+<form onsubmit="return false">
+  <label for="name">Name</label>
+  <input id="name" autocomplete="name">
+  <label for="email">Email</label>
+  <input id="email" type="email" autocomplete="email">
+  <button type="submit">Send</button>
+</form>
+<h2>Opening hours</h2>
+<button type="button" class="toggle" aria-expanded="false" aria-controls="d"
+  onclick="var d=document.getElementById('d'),o=d.hidden;d.hidden=!o;this.setAttribute('aria-expanded',o)">Show details</button>
+<div id="d" hidden><p>Monday to Friday, 9 to 6. Saturday, 10 to 2.</p></div>
+</main>
+</body>
+</html>

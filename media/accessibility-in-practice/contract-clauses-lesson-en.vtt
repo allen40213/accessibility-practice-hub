@@ -1,0 +1,448 @@
+WEBVTT
+
+00:00:00.250 --> 00:00:03.030
+A city buys a new platform, and it's a
+
+00:00:03.050 --> 00:00:05.030
+wall for screen reader users.
+
+00:00:05.050 --> 00:00:06.950
+When they ask the vendor to fix it, the
+
+00:00:06.970 --> 00:00:09.670
+answer is: that's on our roadmap, for a
+
+00:00:09.690 --> 00:00:10.550
+fee.
+
+00:00:10.570 --> 00:00:12.950
+Nothing in the contract says otherwise.
+
+00:00:12.970 --> 00:00:15.620
+In this lesson: six clauses that make
+
+00:00:15.650 --> 00:00:18.030
+access part of the deal, and what I'd
+
+00:00:18.050 --> 00:00:20.260
+check before anyone signs.
+
+00:00:20.580 --> 00:00:22.030
+Here's what's at stake.
+
+00:00:22.260 --> 00:00:24.040
+When software is bought without
+
+00:00:24.060 --> 00:00:26.120
+accessibility in the contract, the
+
+00:00:26.140 --> 00:00:28.240
+barrier comes with it, and fixing it
+
+00:00:28.260 --> 00:00:31.800
+later costs more, or never happens.
+
+00:00:31.820 --> 00:00:34.560
+Under the ADA Title Two web rule, a
+
+00:00:34.580 --> 00:00:36.640
+public entity stays responsible for the
+
+00:00:36.660 --> 00:00:38.320
+platforms it buys.
+
+00:00:38.340 --> 00:00:40.280
+That responsibility can't be handed to
+
+00:00:40.300 --> 00:00:42.720
+the vendor, but the work can be required
+
+00:00:42.740 --> 00:00:43.640
+of them.
+
+00:00:43.950 --> 00:00:46.280
+Here's what good procurement looks like.
+
+00:00:46.430 --> 00:00:49.210
+Accessibility is a binding requirement,
+
+00:00:49.230 --> 00:00:51.530
+not an optional feature, with a named
+
+00:00:51.550 --> 00:00:56.410
+standard, WCAG 2.1 Level AA, in clear and
+
+00:00:56.430 --> 00:00:58.200
+enforceable language.
+
+00:00:58.520 --> 00:01:00.450
+Here's how I check a contract.
+
+00:01:00.600 --> 00:01:02.900
+I search it for the words accessibility
+
+00:01:02.920 --> 00:01:04.850
+and WCAG.
+
+00:01:05.080 --> 00:01:07.220
+If they're missing, or they only appear
+
+00:01:07.240 --> 00:01:09.890
+as reasonable efforts, I note the
+
+00:01:09.920 --> 00:01:11.650
+contract and its renewal date.
+
+00:01:11.880 --> 00:01:13.810
+That's where the clauses go in.
+
+00:01:14.130 --> 00:01:16.550
+Start with a Conformance Warranty to make
+
+00:01:16.570 --> 00:01:18.670
+accessibility a promise for the life of
+
+00:01:18.690 --> 00:01:19.940
+the contract.
+
+00:01:19.970 --> 00:01:22.350
+The vendor must warrant that the product,
+
+00:01:22.370 --> 00:01:24.830
+including all future updates, conforms to
+
+00:01:24.850 --> 00:01:29.300
+WCAG 2.1 Level AA throughout the term.
+
+00:01:29.330 --> 00:01:31.230
+This ensures that a patch or a new
+
+00:01:31.250 --> 00:01:33.150
+feature does not break the access you
+
+00:01:33.170 --> 00:01:34.830
+have already secured.
+
+00:01:34.850 --> 00:01:37.110
+It moves accessibility from a request to
+
+00:01:37.130 --> 00:01:39.390
+a contractual obligation.
+
+00:01:39.410 --> 00:01:41.660
+This is your baseline protection.
+
+00:01:41.980 --> 00:01:45.000
+Next, implement a Remediation Timeline to
+
+00:01:45.020 --> 00:01:47.800
+turn reported barriers into deadlines.
+
+00:01:47.820 --> 00:01:49.640
+The vendor must correct reported
+
+00:01:49.660 --> 00:01:52.040
+accessibility defects within thirty days
+
+00:01:52.060 --> 00:01:53.350
+at no charge.
+
+00:01:53.500 --> 00:01:55.720
+For defects that block a core task, you
+
+00:01:55.740 --> 00:01:57.590
+should set even shorter periods.
+
+00:01:57.820 --> 00:01:59.880
+This prevents vendors from quoting fees
+
+00:01:59.900 --> 00:02:02.080
+or eighteen-month wait times to fix their
+
+00:02:02.100 --> 00:02:03.000
+mistakes.
+
+00:02:03.100 --> 00:02:04.840
+It puts the cost of their error on the
+
+00:02:04.860 --> 00:02:06.950
+vendor, where it belongs.
+
+00:02:07.270 --> 00:02:09.490
+You need Updated Conformance Reports to
+
+00:02:09.510 --> 00:02:11.330
+keep the evidence current as the product
+
+00:02:11.350 --> 00:02:12.370
+changes.
+
+00:02:12.390 --> 00:02:14.480
+The vendor must provide an updated
+
+00:02:14.590 --> 00:02:16.370
+Accessibility Conformance Report with
+
+00:02:16.390 --> 00:02:18.610
+each major release and at least once a
+
+00:02:18.630 --> 00:02:19.650
+year.
+
+00:02:19.670 --> 00:02:21.970
+Software is not static, and neither is
+
+00:02:21.990 --> 00:02:23.290
+accessibility.
+
+00:02:23.310 --> 00:02:25.610
+Without this, you are relying on outdated
+
+00:02:25.630 --> 00:02:27.890
+claims that may no longer be true.
+
+00:02:27.910 --> 00:02:29.810
+This keeps the vendor accountable for
+
+00:02:29.830 --> 00:02:31.600
+every update they push.
+
+00:02:31.920 --> 00:02:34.620
+Include a Right to Test so you can verify
+
+00:02:34.640 --> 00:02:37.530
+claims before and after acceptance.
+
+00:02:37.760 --> 00:02:39.340
+The customer may test the product for
+
+00:02:39.360 --> 00:02:41.820
+accessibility, either by themselves or
+
+00:02:41.840 --> 00:02:44.330
+through a third party, at any time.
+
+00:02:44.560 --> 00:02:46.780
+Do not take a vendor's word for it;
+
+00:02:46.800 --> 00:02:48.650
+verify the code yourself.
+
+00:02:48.960 --> 00:02:50.900
+You should tie your final acceptance and
+
+00:02:50.920 --> 00:02:52.700
+your payments to the product passing
+
+00:02:52.720 --> 00:02:53.690
+these tests.
+
+00:02:53.840 --> 00:02:55.980
+If it is not accessible, it is not
+
+00:02:56.000 --> 00:02:56.970
+finished.
+
+00:02:57.290 --> 00:02:59.510
+Demand a Roadmap for known gaps to
+
+00:02:59.530 --> 00:03:01.140
+eliminate uncertainty.
+
+00:03:01.450 --> 00:03:03.750
+If a vendor admits to a failure, they
+
+00:03:03.770 --> 00:03:05.990
+must provide a dated plan to correct
+
+00:03:06.010 --> 00:03:08.070
+every known non-conformance listed in
+
+00:03:08.090 --> 00:03:09.350
+their report.
+
+00:03:09.370 --> 00:03:11.070
+This prevents vendors from hiding behind
+
+00:03:11.090 --> 00:03:13.190
+a list of known issues without a path to
+
+00:03:13.210 --> 00:03:14.430
+resolution.
+
+00:03:14.450 --> 00:03:16.310
+You deserve to know exactly when a
+
+00:03:16.330 --> 00:03:17.990
+barrier will be removed.
+
+00:03:18.010 --> 00:03:20.270
+A known bug without a date is just a
+
+00:03:20.290 --> 00:03:21.540
+permanent barrier.
+
+00:03:21.860 --> 00:03:24.400
+Finally, include Remedies to give your
+
+00:03:24.420 --> 00:03:26.430
+other clauses actual force.
+
+00:03:26.740 --> 00:03:28.880
+Failure to correct defects must be
+
+00:03:28.900 --> 00:03:30.960
+defined as a material breach that allows
+
+00:03:30.980 --> 00:03:33.480
+the customer to terminate the contract.
+
+00:03:33.500 --> 00:03:35.520
+The vendor must also indemnify the
+
+00:03:35.540 --> 00:03:37.520
+customer against accessibility claims
+
+00:03:37.540 --> 00:03:39.240
+caused by the product.
+
+00:03:39.260 --> 00:03:40.990
+These lines are an outline for your
+
+00:03:41.100 --> 00:03:43.120
+requirements, so have your counsel write
+
+00:03:43.140 --> 00:03:44.960
+the final legal language.
+
+00:03:44.980 --> 00:03:47.227
+Without these, your requirements are just
+
+00:03:47.247 --> 00:03:48.350
+suggestions.
+
+00:03:48.670 --> 00:03:50.290
+Now let's check a draft contract
+
+00:03:50.310 --> 00:03:51.210
+together.
+
+00:03:51.230 --> 00:03:56.410
+The warranty says WCAG 2.1 Level AA,
+
+00:03:56.430 --> 00:03:58.600
+through the term, including updates.
+
+00:03:58.670 --> 00:03:59.450
+Yes.
+
+00:03:59.470 --> 00:04:01.850
+The remediation clause says commercially
+
+00:04:01.870 --> 00:04:04.360
+reasonable efforts, with no timeline.
+
+00:04:04.510 --> 00:04:05.480
+That fails.
+
+00:04:05.630 --> 00:04:08.490
+Updated reports: yes, every year.
+
+00:04:08.510 --> 00:04:10.520
+The right to test is missing.
+
+00:04:10.670 --> 00:04:12.010
+The roadmap is there.
+
+00:04:12.030 --> 00:04:13.880
+And there's no breach language.
+
+00:04:14.030 --> 00:04:16.650
+So three of six are in, and three go back
+
+00:04:16.670 --> 00:04:17.800
+for revision.
+
+00:04:18.120 --> 00:04:20.180
+If you're the one reviewing, here's the
+
+00:04:20.200 --> 00:04:21.810
+note I'd send to counsel.
+
+00:04:22.040 --> 00:04:24.580
+The contract: the permit platform,
+
+00:04:24.600 --> 00:04:25.730
+renewal draft.
+
+00:04:25.880 --> 00:04:28.770
+What's present: the warranty, updated
+
+00:04:28.800 --> 00:04:30.580
+reports, and the roadmap.
+
+00:04:30.600 --> 00:04:33.220
+What's missing: the right to test, and
+
+00:04:33.240 --> 00:04:34.140
+remedies.
+
+00:04:34.280 --> 00:04:36.980
+What needs rewriting: remediation within
+
+00:04:37.000 --> 00:04:40.020
+thirty days, not reasonable efforts.
+
+00:04:40.040 --> 00:04:42.980
+And when to sign: once all six clauses
+
+00:04:43.000 --> 00:04:43.900
+are in.
+
+00:04:44.210 --> 00:04:45.580
+Now it's your turn.
+
+00:04:45.730 --> 00:04:47.950
+The practice worksheet is on my website,
+
+00:04:47.970 --> 00:04:49.740
+and the link is in the description.
+
+00:04:49.970 --> 00:04:51.910
+It's a sample contract excerpt with
+
+00:04:51.930 --> 00:04:54.190
+accessibility language in it, and some of
+
+00:04:54.210 --> 00:04:55.580
+that language is weak.
+
+00:04:55.890 --> 00:04:58.220
+Find which of the six clauses are there.
+
+00:04:58.370 --> 00:04:59.790
+Mark the weak language.
+
+00:04:59.810 --> 00:05:01.100
+Write your review note.
+
+00:05:01.250 --> 00:05:03.150
+Then compare your work with the answer
+
+00:05:03.170 --> 00:05:05.070
+key, and tell me in the comments which
+
+00:05:05.090 --> 00:05:07.340
+clause your contracts are missing.
+
+00:05:08.310 --> 00:05:10.570
+If it's not in the contract, it's not in
+
+00:05:10.590 --> 00:05:11.650
+the product.
+
+00:05:11.670 --> 00:05:13.280
+Write access in.
+
+00:05:13.350 --> 00:05:14.950
+Hold them to it.

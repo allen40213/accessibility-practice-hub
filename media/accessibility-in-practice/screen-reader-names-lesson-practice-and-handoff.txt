@@ -1,0 +1,24 @@
+Why Does My Screen Reader Say "Button, Button, Button"?
+Practice instructions and answer key
+
+YOUR TURN
+1. Open before.html with a screen reader on (NVDA on Windows, VoiceOver on Mac).
+2. Open the headings list (NVDA: Insert+F7; VoiceOver: the rotor, VO+U).
+3. Tab through the form and listen for each field's name.
+4. Find the three barriers, fix them, and retest with the screen reader.
+5. Write your handoff, then compare your work with after.html.
+
+THE THREE BARRIERS (answer key)
+1. The headings are styled divs, so the headings list is empty. Fix: h1 and h2 elements. WCAG 1.3.1.
+2. The fields have placeholders but no labels, so they're read as "edit text".
+   Fix: label elements tied to each field with for and id. WCAG 1.3.1, 4.1.2.
+3. "Show details" is a clickable div: not reachable by keyboard, no role, no state.
+   Fix: a button with aria-expanded that updates when it's pressed. WCAG 4.1.2, 2.1.1.
+
+HANDOFF EXAMPLE
+Page:           Contact the library, with NVDA or VoiceOver
+Steps:          Open the headings list; Tab through the form; Tab to Show details
+What happened:  No headings listed; fields read as "edit text"; toggle not reachable
+Should happen:  Real headings, named fields, a toggle button that says its state
+Close it when:  The screen reader reads every heading, name and state correctly
+WCAG:           1.3.1 Info and Relationships, 4.1.2 Name, Role, Value

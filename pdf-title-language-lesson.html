@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Draft: Fix a PDF&#x27;s Title and Language in 2 Minutes | Accessibility in Practice</title>
+<link rel="stylesheet" href="theme.css">
+</head>
+<body class="t-pdf">
+<header class="site-head"><div class="site-head-inner">
+<a class="brand" href="index.html"><b>Beyond the Visible</b><span>ALLEN HORN</span></a>
+<a class="back" href="index.html">All 14 lessons</a>
+</div></header>
+<div class="wrap">
+<p class="draft-banner" role="note"><strong>Draft preview, not published.</strong> The video stays hidden until you release this lesson.</p>
+<main id="pdf-title-language-lesson">
+<header class="lesson-hero">
+<p class="eyebrow">PDFS / LESSON / 4 MIN 25 SEC</p>
+<h1>Fix a PDF&#x27;s Title and Language in 2 Minutes</h1>
+<p class="summary">I have five PDFs open, and my screen reader announces them as file names: final underscore v three underscore revised dot pdf. Then a Spanish one is read with an English accent, and I can&#x27;t follow it.</p>
+<ul class="steps" aria-label="Lesson structure">
+<li><b>Teach one</b>: the barrier, the standard, how to find it, the fixes</li>
+<li><b>Learn one</b>: retest it together, then the handoff</li>
+<li><b>Do one</b>: your turn, with the practice files</li>
+</ul>
+</header>
+<div class="lesson-grid">
+<div>
+<section class="panel" aria-labelledby="pdf-title-language-lesson-watch">
+<h2 id="pdf-title-language-lesson-watch">Watch</h2>
+<!-- <div class="video-embed"><iframe src="https://www.youtube-nocookie.com/embed/fjYgKs0aiJY" title="Fix a PDF&#x27;s Title and Language in 2 Minutes (video, 4 min 25 sec, captions available)" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div> -->
+<div class="video-embed video-placeholder"><p>Video coming soon. In the meantime, you can read the descriptive transcript, listen to the narration, or try the practice files.</p></div>
+</section>
+<section class="panel" aria-labelledby="pdf-title-language-lesson-read">
+<h2 id="pdf-title-language-lesson-read">Read</h2>
+<details class="practice-details">
+<summary>Read the descriptive transcript for Fix a PDF&#x27;s Title and Language in 2 Minutes</summary>
+<div class="practice-transcript">
+<h3>0:00 · Opening</h3>
+<p><strong>Visual:</strong> Title card: Fix a PDF&#x27;s Title and Language in 2 Minutes. Criteria: 2.4.2 Page Titled, 3.1.1 Language of Page.</p>
+<p><strong>Allen:</strong> I have five PDFs open, and my screen reader announces them as file names: final underscore v three underscore revised dot pdf. Then a Spanish one is read with an English accent, and I can&#x27;t follow it. In this lesson: why that happens, how I&#x27;d fix it, and what I&#x27;d hand off so someone else can verify the repair.</p>
+<h3>0:20 · The barrier</h3>
+<p><strong>Visual:</strong> The heading &quot;The barrier&quot;, then these lines, one at a time: No title: the file name is read; No language: pronunciation is guessed; Tab order not set.</p>
+<p><strong>Allen:</strong> Here&#x27;s what&#x27;s going on. When a PDF has no title, a screen reader announces the file name instead. When it has no language set, the screen reader guesses, and it often guesses wrong. People who use screen readers can&#x27;t tell documents apart, and a document in another language becomes noise. These settings take about two minutes to fix.</p>
+<h3>0:42 · What the standard requires</h3>
+<p><strong>Visual:</strong> A card for each success criterion: 2.4.2 Page Titled; 3.1.1 Language of Page.</p>
+<p><strong>Allen:</strong> Two WCAG success criteria apply. Two point four point two, Page Titled: the document has a title that describes it. And three point one point one, Language of Page: the main language is set in the file.</p>
+<h3>0:58 · How to find it</h3>
+<p><strong>Visual:</strong> The heading &quot;How to find it&quot;, then these lines, one at a time: Description tab: the Title; Initial View tab: Show Document Title?; Advanced tab: Reading Options, Language.</p>
+<p><strong>Allen:</strong> Here&#x27;s how I find it. In Acrobat Pro, I open File, then Properties. On the Description tab, I check the Title. If it&#x27;s empty or just the file name, it fails. On the Initial View tab, I check what the window shows. On the Advanced tab, under Reading Options, I check the Language.</p>
+<h3>1:19 · Fix 1: Give the document a real title</h3>
+<p><strong>Visual:</strong> The heading &quot;Fix 1: Give the document a real title&quot;, then these lines, one at a time: File, Properties, Description tab; Title: 2026 Annual Water Quality Report; Not: WQR_final_v3.pdf</p>
+<p><strong>Allen:</strong> Give the document a real title to meet Success Criterion 2.4.2. Go to File, then Properties, then the Description tab. Replace the file name with a title a person would use to ask for the document. For example, use 2026 Annual Water Quality Report instead of WQR underscore final underscore v3 dot pdf. This ensures the screen reader announces the document&#x27;s purpose immediately.</p>
+<h3>1:47 · Fix 2: Show the title instead of the file name</h3>
+<p><strong>Visual:</strong> The heading &quot;Fix 2: Show the title instead of the file name&quot;, then these lines, one at a time: File, Properties, Initial View tab; Window Options, Show: Document Title</p>
+<p><strong>Allen:</strong> A title you write stays hidden if you do not change the display settings. Go to File, then Properties, then the Initial View tab. Under Window Options, change the Show setting to Document Title. If it stays set to File Name, the title you wrote will not be displayed. This step is required for the Accessibility Check to pass.</p>
+<h3>2:08 · Fix 3: Set the language</h3>
+<p><strong>Visual:</strong> The heading &quot;Fix 3: Set the language&quot;, then these lines, one at a time: File, Properties, Advanced tab; Reading Options, Language: English; Another language in a passage (3.1.2): select its tag, Properties, Language</p>
+<p><strong>Allen:</strong> Set the language so the screen reader loads the correct pronunciation. Go to File, then Properties, then the Advanced tab. Under Reading Options, set the Language to English or the appropriate language. This fulfills Success Criterion 3.1.1. If you have a passage in another language, select its tag and use Properties to set its Language. That one is Success Criterion 3.1.2, Language of Parts.</p>
+<h3>2:36 · Fix 4: Set the tab order to follow the structure</h3>
+<p><strong>Visual:</strong> The heading &quot;Fix 4: Set the tab order to follow the structure&quot;, then these lines, one at a time: Page Thumbnails panel, select all pages; Right-click, Page Properties, Tab Order; Use Document Structure</p>
+<p><strong>Allen:</strong> Ensure the Tab key follows the logical structure of your document. Open the Page Thumbnails panel and select all pages. Right-click and choose Page Properties, then select Tab Order. Select Use Document Structure to ensure links and fields are reachable. This fixes the Tab order error in the Accessibility Check.</p>
+<h3>2:57 · Retest it together</h3>
+<p><strong>Visual:</strong> The heading &quot;Retest it together&quot;, then these lines, one at a time: Title bar: 2026 Annual Water Quality Report; Properties: title, language, Tagged PDF: Yes; NVDA: the title, the right pronunciation.</p>
+<p><strong>Allen:</strong> Now let&#x27;s retest it together. I save the file, close it, and open it again. The title bar shows: 2026 Annual Water Quality Report. In Properties, the title and language are set, and it says Tagged PDF: Yes. Then I open it with NVDA, and I hear the title, with the right pronunciation. That&#x27;s a pass. One warning: a title with Show still set to File Name doesn&#x27;t count.</p>
+<h3>3:24 · What I&#x27;d hand off</h3>
+<p><strong>Visual:</strong> A card headed &quot;DEFECT · PDF has no title or language · WCAG 2.4.2, 3.1.1&quot; fills in one line at a time: Document: WQR_final_v3.pdf, water quality report; Tools: Acrobat Pro, File, Properties; What happened: The file name is read; no language set; Should happen: Title shown; language set to English; Close it when: The title bar and NVDA both give the title.</p>
+<p><strong>Allen:</strong> If you&#x27;re the tester and not the developer, here&#x27;s what I&#x27;d hand off. The document: the water quality report, WQR final v3 dot pdf. The tools: Acrobat Pro, File, Properties. What happened: the screen reader reads the file name, and no language is set. What should happen: the title is shown, and the language is set to English. And when to close it: when the title bar and NVDA both give the title.</p>
+<h3>3:54 · Try it yourself</h3>
+<p><strong>Visual:</strong> A &quot;Your turn&quot; card: a yellow button reading &quot;Practice files: link in the description&quot;, then the steps: Find the 3 missing settings; Fix them in Properties; Retest, then write your handoff.</p>
+<p><strong>Allen:</strong> Now it&#x27;s your turn. The practice PDF is on my website, and the link is in the description. It&#x27;s a report with three settings missing, like the ones in this lesson. Find them in Acrobat Pro. Fix them. Retest them the way we just did, and write your own handoff. Then compare your work with the fixed version, and tell me in the comments what you found.</p>
+<h3>4:15 · Closing</h3>
+<p><strong>Visual:</strong> The closing line in large type, with the signature &quot;Accessibility in Practice with Allen Horn&quot;.</p>
+<p><strong>Allen:</strong> Two minutes of metadata. A lifetime of being found. Title it, and set the language.</p>
+</div>
+</details>
+</section>
+<section class="panel" aria-labelledby="pdf-title-language-lesson-handoff">
+<h2 id="pdf-title-language-lesson-handoff">What I&#x27;d hand off</h2>
+<p class="handoff-title">DEFECT · PDF has no title or language · WCAG 2.4.2, 3.1.1</p>
+<dl class="handoff">
+<dt>Document</dt><dd>WQR_final_v3.pdf, water quality report</dd>
+<dt>Tools</dt><dd>Acrobat Pro, File, Properties</dd>
+<dt>What happened</dt><dd>The file name is read; no language set</dd>
+<dt>Should happen</dt><dd>Title shown; language set to English</dd>
+<dt>Close it when</dt><dd>The title bar and NVDA both give the title</dd>
+</dl>
+</section>
+</div>
+<div>
+<section class="panel" aria-labelledby="pdf-title-language-lesson-listen">
+<h2 id="pdf-title-language-lesson-listen">Listen</h2>
+<audio controls preload="none" src="media/accessibility-in-practice/pdf-title-language-lesson.mp3"><a href="media/accessibility-in-practice/pdf-title-language-lesson.mp3">Listen to the narration (MP3)</a></audio>
+<ul class="practice-links"><li><a href="media/accessibility-in-practice/pdf-title-language-lesson.mp3" download>Download the narration (MP3)</a></li></ul>
+</section>
+<section class="panel" aria-labelledby="pdf-title-language-lesson-try">
+<h2 id="pdf-title-language-lesson-try">Try it</h2>
+<p>Your turn: Find the 3 missing settings; Fix them in Properties; Retest, then write your handoff.</p>
+<ul class="practice-links">
+<li><a href="media/accessibility-in-practice/pdf-title-language-lesson-before.pdf" download>Download the practice PDF (before)</a></li>
+<li><a href="media/accessibility-in-practice/pdf-title-language-lesson-after-reference.pdf" download>Download the reference PDF (after)</a></li>
+<li><a href="media/accessibility-in-practice/pdf-title-language-lesson-practice-and-handoff.txt" download>Download the practice instructions, answer key and sample handoff (TXT)</a></li>
+<li><a href="media/accessibility-in-practice/pdf-title-language-lesson-en.vtt" download>Download the captions (VTT)</a></li>
+</ul>
+</section>
+<section class="panel" aria-labelledby="pdf-title-language-lesson-sources">
+<h2 id="pdf-title-language-lesson-sources">Sources</h2>
+<ul class="practice-links sources">
+<li><a href="https://www.w3.org/WAI/WCAG21/Understanding/page-titled.html">WCAG 2.1: Understanding 2.4.2 Page Titled</a></li>
+<li><a href="https://www.w3.org/WAI/WCAG21/Understanding/language-of-page.html">WCAG 2.1: Understanding 3.1.1 Language of Page</a></li>
+<li><a href="https://www.w3.org/WAI/WCAG21/Understanding/language-of-parts.html">WCAG 2.1: Understanding 3.1.2 Language of Parts</a></li>
+<li><a href="https://www.w3.org/WAI/WCAG21/Techniques/pdf/PDF18">W3C technique PDF18: Document title</a></li>
+<li><a href="https://www.w3.org/WAI/WCAG21/Techniques/pdf/PDF16">W3C technique PDF16: Document language</a></li>
+<li><a href="https://helpx.adobe.com/acrobat/using/create-verify-pdf-accessibility.html">Adobe: Create and verify PDF accessibility</a></li>
+</ul>
+</section>
+</div>
+</div>
+</main>
+</div>
+</body>
+</html>

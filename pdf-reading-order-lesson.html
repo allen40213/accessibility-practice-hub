@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Draft: Why Does This PDF Read Out of Order? | Accessibility in Practice</title>
+<link rel="stylesheet" href="theme.css">
+</head>
+<body class="t-pdf">
+<header class="site-head"><div class="site-head-inner">
+<a class="brand" href="index.html"><b>Beyond the Visible</b><span>ALLEN HORN</span></a>
+<a class="back" href="index.html">All 14 lessons</a>
+</div></header>
+<div class="wrap">
+<p class="draft-banner" role="note"><strong>Draft preview, not published.</strong> The video stays hidden until you release this lesson.</p>
+<main id="pdf-reading-order-lesson">
+<header class="lesson-hero">
+<p class="eyebrow">PDFS / LESSON / 4 MIN 0 SEC</p>
+<h1>Why Does This PDF Read Out of Order?</h1>
+<p class="summary">I open a two-column newsletter PDF with my screen reader. It reads a line from the left column, then a line from the right, then a line from the sidebar. Sentences are cut in half and stitched together.</p>
+<ul class="steps" aria-label="Lesson structure">
+<li><b>Teach one</b>: the barrier, the standard, how to find it, the fixes</li>
+<li><b>Learn one</b>: retest it together, then the handoff</li>
+<li><b>Do one</b>: your turn, with the practice files</li>
+</ul>
+</header>
+<div class="lesson-grid">
+<div>
+<section class="panel" aria-labelledby="pdf-reading-order-lesson-watch">
+<h2 id="pdf-reading-order-lesson-watch">Watch</h2>
+<!-- <div class="video-embed"><iframe src="https://www.youtube-nocookie.com/embed/3dyg0I_x690" title="Why Does This PDF Read Out of Order? (video, 4 min 0 sec, captions available)" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div> -->
+<div class="video-embed video-placeholder"><p>Video coming soon. In the meantime, you can read the descriptive transcript, listen to the narration, or try the practice files.</p></div>
+</section>
+<section class="panel" aria-labelledby="pdf-reading-order-lesson-read">
+<h2 id="pdf-reading-order-lesson-read">Read</h2>
+<details class="practice-details">
+<summary>Read the descriptive transcript for Why Does This PDF Read Out of Order?</summary>
+<div class="practice-transcript">
+<h3>0:00 · Opening</h3>
+<p><strong>Visual:</strong> Title card: Why Does This PDF Read Out of Order? Criteria: 1.3.2 Meaningful Sequence.</p>
+<p><strong>Allen:</strong> I open a two-column newsletter PDF with my screen reader. It reads a line from the left column, then a line from the right, then a line from the sidebar. Sentences are cut in half and stitched together. In this lesson: why that happens, how I&#x27;d fix it, and what I&#x27;d hand off so someone else can verify the repair.</p>
+<h3>0:19 · The barrier</h3>
+<p><strong>Visual:</strong> The heading &quot;The barrier&quot;, then these lines, one at a time: Screen readers follow the Tags tree; Tags out of order; Two columns tagged as one block.</p>
+<p><strong>Allen:</strong> Here&#x27;s what&#x27;s going on. A screen reader doesn&#x27;t follow the page you see. It follows the Tags tree, from top to bottom. When the tags are out of order, or two columns were tagged as one block, the reading jumps around. Steps arrive out of sequence, and you can&#x27;t tell if the document is broken or if you missed something. That&#x27;s a tagging problem, and it can be fixed.</p>
+<h3>0:42 · What the standard requires</h3>
+<p><strong>Visual:</strong> A card for each success criterion: 1.3.2 Meaningful Sequence.</p>
+<p><strong>Allen:</strong> One WCAG success criterion applies. One point three point two, Meaningful Sequence: when the order matters, the reading order in the code matches the order on the page.</p>
+<h3>0:56 · How to find it</h3>
+<p><strong>Visual:</strong> The heading &quot;How to find it&quot;, then these lines, one at a time: Tags panel: expand the whole tree; Options: Highlight Content; Arrow down and watch the highlight.</p>
+<p><strong>Allen:</strong> Here&#x27;s how I find it. In Acrobat Pro, I open the Tags panel and expand the whole tree. I turn on Highlight Content from the panel&#x27;s options menu. Then I walk down the tags with the arrow key and watch the highlight. If it jumps somewhere I wouldn&#x27;t read next, I&#x27;ve found it.</p>
+<h3>1:13 · Fix 1: Reorder the Tags tree</h3>
+<p><strong>Visual:</strong> The heading &quot;Fix 1: Reorder the Tags tree&quot;, then these lines, one at a time: Tags panel: find the tag that is read too early or too late; Drag it up or down to where it belongs; Keep a heading immediately before the content it introduces; Finish one column completely before the next begins</p>
+<p><strong>Allen:</strong> Use this fix when the tags exist but are in the wrong place. A screen reader follows the Tags tree from top to bottom, regardless of where the text sits on the page. Find the tag that is being read too early or too late in the Tags panel. Drag it up or down to its correct position. Keep a heading immediately before the content it introduces and finish one column completely before starting the next. Move the sidebar to follow the main text or the point where it is mentioned.</p>
+<h3>1:44 · Fix 2: Re-tag regions that were grouped wrongly</h3>
+<p><strong>Visual:</strong> The heading &quot;Fix 2: Re-tag regions that were grouped wrongly&quot;, then these lines, one at a time: Prepare for accessibility, Fix reading order; Draw a rectangle around one column; Choose Text/Paragraph, or the correct type; Repeat for the next column</p>
+<p><strong>Allen:</strong> Sometimes autotagging merges two columns into a single incorrect block. When this happens, dragging tags cannot fix the underlying structure. Open All tools, then Prepare for accessibility, then Fix reading order. In older versions of Acrobat, it&#x27;s the Reading Order tool. Draw a rectangle around one column and choose Text or Paragraph. Repeat this for the next column to split the block. Always go back to the Tags tree to confirm the new order is correct.</p>
+<h3>2:15 · Fix 3: Match the Order panel to the Tags tree</h3>
+<p><strong>Visual:</strong> The heading &quot;Fix 3: Match the Order panel to the Tags tree&quot;, then these lines, one at a time: Open the Order panel; Drag the numbered regions into reading order; Check the Tags tree again: changes in Order can move tags</p>
+<p><strong>Allen:</strong> The Order panel controls Reflow and certain read-aloud tools. Open the Order panel and drag the numbered regions into the correct reading order. This ensures that every tool provides the same consistent experience. Note that changes in the Order panel can move tags in the tree. Always use the Tags tree as your final check because that is what the screen reader uses.</p>
+<h3>2:37 · Retest it together</h3>
+<p><strong>Visual:</strong> The heading &quot;Retest it together&quot;, then these lines, one at a time: Highlight follows the page in order; One column finishes before the next; NVDA: every sentence whole; Check every page.</p>
+<p><strong>Allen:</strong> Now let&#x27;s retest it together. I walk the Tags tree one more time, and the highlight moves through the page in order: the heading, the whole left column, the whole right column, then the sidebar. Then I listen to the page with NVDA. Every sentence is whole, and the steps are in order. That&#x27;s a pass. One warning: check every page, especially the ones with columns, tables or call-out boxes.</p>
+<h3>3:03 · What I&#x27;d hand off</h3>
+<p><strong>Visual:</strong> A card headed &quot;DEFECT · Newsletter PDF reads out of order · WCAG 1.3.2&quot; fills in one line at a time: Document: Spring newsletter, page 1; Tools: Acrobat Pro Tags panel, then NVDA; What happened: The two columns are read line by line together; Should happen: Left column, right column, then the sidebar; Close it when: NVDA reads every sentence whole and in order.</p>
+<p><strong>Allen:</strong> If you&#x27;re the tester and not the developer, here&#x27;s what I&#x27;d hand off. The document: the spring newsletter, page one. The tools: the Acrobat Pro Tags panel, then NVDA. What happened: the two columns are read line by line, mixed together. What should happen: the left column, then the right column, then the sidebar. And when to close it: when NVDA reads every sentence whole and in order.</p>
+<h3>3:31 · Try it yourself</h3>
+<p><strong>Visual:</strong> A &quot;Your turn&quot; card: a yellow button reading &quot;Practice files: link in the description&quot;, then the steps: Find where the order breaks; Fix the order; Retest by listening, then write your handoff.</p>
+<p><strong>Allen:</strong> Now it&#x27;s your turn. The practice PDF is on my website, and the link is in the description. It&#x27;s a two-column newsletter that reads out of order. Find where the order breaks. Fix the order. Retest them the way we just did, and write your own handoff. Then compare your work with the fixed version, and tell me in the comments what you found.</p>
+<h3>3:51 · Closing</h3>
+<p><strong>Visual:</strong> The closing line in large type, with the signature &quot;Accessibility in Practice with Allen Horn&quot;.</p>
+<p><strong>Allen:</strong> Out of order is out of reach. Fix the order. Then read it back.</p>
+</div>
+</details>
+</section>
+<section class="panel" aria-labelledby="pdf-reading-order-lesson-handoff">
+<h2 id="pdf-reading-order-lesson-handoff">What I&#x27;d hand off</h2>
+<p class="handoff-title">DEFECT · Newsletter PDF reads out of order · WCAG 1.3.2</p>
+<dl class="handoff">
+<dt>Document</dt><dd>Spring newsletter, page 1</dd>
+<dt>Tools</dt><dd>Acrobat Pro Tags panel, then NVDA</dd>
+<dt>What happened</dt><dd>The two columns are read line by line together</dd>
+<dt>Should happen</dt><dd>Left column, right column, then the sidebar</dd>
+<dt>Close it when</dt><dd>NVDA reads every sentence whole and in order</dd>
+</dl>
+</section>
+</div>
+<div>
+<section class="panel" aria-labelledby="pdf-reading-order-lesson-listen">
+<h2 id="pdf-reading-order-lesson-listen">Listen</h2>
+<audio controls preload="none" src="media/accessibility-in-practice/pdf-reading-order-lesson.mp3"><a href="media/accessibility-in-practice/pdf-reading-order-lesson.mp3">Listen to the narration (MP3)</a></audio>
+<ul class="practice-links"><li><a href="media/accessibility-in-practice/pdf-reading-order-lesson.mp3" download>Download the narration (MP3)</a></li></ul>
+</section>
+<section class="panel" aria-labelledby="pdf-reading-order-lesson-try">
+<h2 id="pdf-reading-order-lesson-try">Try it</h2>
+<p>Your turn: Find where the order breaks; Fix the order; Retest by listening, then write your handoff.</p>
+<ul class="practice-links">
+<li><a href="media/accessibility-in-practice/pdf-reading-order-lesson-before.pdf" download>Download the practice PDF (before)</a></li>
+<li><a href="media/accessibility-in-practice/pdf-reading-order-lesson-after-reference.pdf" download>Download the reference PDF (after)</a></li>
+<li><a href="media/accessibility-in-practice/pdf-reading-order-lesson-practice-and-handoff.txt" download>Download the practice instructions, answer key and sample handoff (TXT)</a></li>
+<li><a href="media/accessibility-in-practice/pdf-reading-order-lesson-en.vtt" download>Download the captions (VTT)</a></li>
+</ul>
+</section>
+<section class="panel" aria-labelledby="pdf-reading-order-lesson-sources">
+<h2 id="pdf-reading-order-lesson-sources">Sources</h2>
+<ul class="practice-links sources">
+<li><a href="https://www.w3.org/WAI/WCAG21/Understanding/meaningful-sequence.html">WCAG 2.1: Understanding 1.3.2 Meaningful Sequence</a></li>
+<li><a href="https://www.w3.org/WAI/WCAG21/Techniques/pdf/PDF3">W3C technique PDF3: Reading order in PDF</a></li>
+<li><a href="https://helpx.adobe.com/acrobat/using/create-verify-pdf-accessibility.html">Adobe: Create and verify PDF accessibility</a></li>
+</ul>
+</section>
+</div>
+</div>
+</main>
+</div>
+</body>
+</html>

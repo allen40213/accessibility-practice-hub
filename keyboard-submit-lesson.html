@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Draft: Can I Submit This Form With Only a Keyboard? | Accessibility in Practice</title>
+<link rel="stylesheet" href="theme.css">
+</head>
+<body class="t-web">
+<header class="site-head"><div class="site-head-inner">
+<a class="brand" href="index.html"><b>Beyond the Visible</b><span>ALLEN HORN</span></a>
+<a class="back" href="index.html">All 14 lessons</a>
+</div></header>
+<div class="wrap">
+<p class="draft-banner" role="note"><strong>Draft preview, not published.</strong> The video stays hidden until you release this lesson.</p>
+<main id="keyboard-submit-lesson">
+<header class="lesson-hero">
+<p class="eyebrow">WEBSITES / LESSON / 4 MIN 2 SEC</p>
+<h1>Can I Submit This Form With Only a Keyboard?</h1>
+<p class="summary">I fill in my name and my email. I press Tab to get to Submit, and focus jumps straight to the Privacy link in the footer. I can complete the whole form, and I still can&#x27;t send it.</p>
+<ul class="steps" aria-label="Lesson structure">
+<li><b>Teach one</b>: the barrier, the standard, how to find it, the fixes</li>
+<li><b>Learn one</b>: retest it together, then the handoff</li>
+<li><b>Do one</b>: your turn, with the practice files</li>
+</ul>
+</header>
+<div class="lesson-grid">
+<div>
+<section class="panel" aria-labelledby="keyboard-submit-lesson-watch">
+<h2 id="keyboard-submit-lesson-watch">Watch</h2>
+<!-- <div class="video-embed"><iframe src="https://www.youtube-nocookie.com/embed/LfWGjvYE8Dg" title="Can I Submit This Form With Only a Keyboard? (video, 4 min 2 sec, captions available)" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div> -->
+<div class="video-embed video-placeholder"><p>Video coming soon. In the meantime, you can read the descriptive transcript, listen to the narration, or try the practice files.</p></div>
+</section>
+<section class="panel" aria-labelledby="keyboard-submit-lesson-read">
+<h2 id="keyboard-submit-lesson-read">Read</h2>
+<details class="practice-details">
+<summary>Read the descriptive transcript for Can I Submit This Form With Only a Keyboard?</summary>
+<div class="practice-transcript">
+<h3>0:00 · Opening</h3>
+<p><strong>Visual:</strong> Title card: Can I Submit This Form With Only a Keyboard? Criteria: 2.1.1 Keyboard, 2.4.7 Focus Visible.</p>
+<p><strong>Allen:</strong> I fill in my name and my email. I press Tab to get to Submit, and focus jumps straight to the Privacy link in the footer. I can complete the whole form, and I still can&#x27;t send it. In this lesson: why that happens, how I&#x27;d fix it, and what I&#x27;d hand off so someone else can verify the repair.</p>
+<h3>0:19 · The barrier</h3>
+<p><strong>Visual:</strong> An illustrated sign-up form with Name, Email, a blue Submit button, and Privacy and Contact links. A yellow focus outline moves from Name to Email, then jumps to the Privacy link. Submit is marked &quot;div, skipped&quot;, and a red box reads &quot;Submit was never reached&quot;.</p>
+<p><strong>Allen:</strong> Here&#x27;s what&#x27;s going on. Submit looks like a button, but in the code it&#x27;s a div with a click handler. A mouse can click a div. A keyboard can&#x27;t reach one, because a div isn&#x27;t in the tab order. So if you get around by keyboard, with a screen reader, a switch, or voice control, the form ends at the last field. That wasn&#x27;t a technical limit. It was a choice, and it can be changed.</p>
+<h3>0:43 · What the standard requires</h3>
+<p><strong>Visual:</strong> A card for each success criterion: 2.1.1 Keyboard; 2.4.7 Focus Visible.</p>
+<p><strong>Allen:</strong> Two WCAG success criteria apply. Two point one point one, Keyboard: anything you can do with a mouse, you can do with a keyboard alone. And two point four point seven, Focus Visible: when you&#x27;re using a keyboard, you can always see where focus is.</p>
+<h3>1:02 · How to find it</h3>
+<p><strong>Visual:</strong> The heading &quot;How to find it&quot;.</p>
+<p><strong>Allen:</strong> Here&#x27;s how I find it. I put the mouse aside, click in the address bar, and press Tab. Every link, field and button should get focus, in reading order, and I should always be able to see where I am. On each control I press Enter, and on buttons, Space. If something gets skipped, I inspect it in the developer tools. A div or a span with a click handler is usually the cause.</p>
+<h3>1:27 · Fix 1: Replace the clickable div with a real button</h3>
+<p><strong>Visual:</strong> The heading &quot;Fix 1: Replace the clickable div with a real button&quot;, then a code panel marked BEFORE, which changes to AFTER as the fix is described. Before: &lt;div class=&quot;btn&quot; onclick=&quot;submitForm()&quot;&gt; Submit &lt;/div&gt; After: &lt;button type=&quot;button&quot; class=&quot;btn&quot; onclick=&quot;submitForm()&quot;&gt; Submit &lt;/button&gt;</p>
+<p><strong>Allen:</strong> The best fix is the simplest. Replace the div with a real button element. A button is focusable, it&#x27;s announced as a button, and Enter and Space work with no extra code. If the design has to look the same, restyle it in CSS. And if it submits the form, use type equals submit.</p>
+<h3>1:46 · Fix 2: If you cannot change the element, add what a button has</h3>
+<p><strong>Visual:</strong> The heading &quot;Fix 2: If you cannot change the element, add what a button has&quot;, then a code panel marked BEFORE, which changes to AFTER as the fix is described. Before: &lt;div class=&quot;btn&quot; onclick=&quot;submitForm()&quot;&gt; Submit &lt;/div&gt; After: &lt;div class=&quot;btn&quot; role=&quot;button&quot; tabindex=&quot;0&quot; onclick=&quot;submitForm()&quot; onkeydown=&quot;if (event.key === &#x27;Enter&#x27; || event.key === &#x27; &#x27;) { event.preventDefault(); submitForm(); }&quot;&gt; Submit &lt;/div&gt;</p>
+<p><strong>Allen:</strong> Sometimes a framework won&#x27;t let you change the element. Then you add what a button has, by hand. Role equals button, so a screen reader announces it. Tabindex zero, so it&#x27;s in the tab order. And a keydown handler, so Enter and Space both work. Prevent the default on Space, or the page scrolls instead. One warning: never use a positive tabindex to force an order. Zero only.</p>
+<h3>2:13 · Fix 3: Put the focus indicator back</h3>
+<p><strong>Visual:</strong> The heading &quot;Fix 3: Put the focus indicator back&quot;, then a code panel marked BEFORE, which changes to AFTER as the fix is described. Before: .btn:focus { outline: none; } After: .btn:focus-visible { outline: 3px solid #0b57d0; outline-offset: 2px; }</p>
+<p><strong>Allen:</strong> One more problem on this page. The CSS sets outline to none, so a sighted keyboard user can&#x27;t see where they are. Use the focus-visible pseudo-class instead. A three pixel outline, a two pixel offset, and a color with at least three to one contrast against the background. That number comes from one point four point eleven, Non-text Contrast.</p>
+<h3>2:36 · Retest it together</h3>
+<p><strong>Visual:</strong> The same form, repaired. The focus outline moves from Name to Email to Submit, which now shows a yellow outline, before the footer links.</p>
+<p><strong>Allen:</strong> Now let&#x27;s retest it together, the same way we found it. Reload the page and put the mouse aside. Tab from the address bar. Focus lands on Name, then Email, then Submit, before the footer, and I can see the outline. I press Enter, then Space, and each one submits. Then I turn on NVDA or VoiceOver and move to it. I hear: Submit, button. That&#x27;s a pass.</p>
+<h3>3:01 · What I&#x27;d hand off</h3>
+<p><strong>Visual:</strong> A card headed &quot;DEFECT · Submit not reachable by keyboard · WCAG 2.1.1, 2.4.7&quot; fills in one line at a time: Page: Contact form, from the address bar; Keys: Tab, then Enter and Space; What happened: Focus skips from Email to the Privacy link; Should happen: Submit gets visible focus and submits; Close it when: A screen reader says &quot;Submit, button&quot;.</p>
+<p><strong>Allen:</strong> If you&#x27;re the tester and not the developer, here&#x27;s what I&#x27;d hand off. The page, and where to start: the address bar. The keys: Tab, then Enter and Space. What happened: focus skipped from Email straight to the Privacy link. What should happen: Submit gets focus, with a visible outline, and Enter and Space both submit. And when to close it: when a screen reader announces Submit, button, and the form sends from the keyboard alone.</p>
+<h3>3:31 · Try it yourself</h3>
+<p><strong>Visual:</strong> A &quot;Your turn&quot; card: a yellow button reading &quot;Practice files: link in the description&quot;, then the steps: Keyboard only: find the 3 barriers; Fix them; Retest, then write your handoff.</p>
+<p><strong>Allen:</strong> Now it&#x27;s your turn. The practice page is on my website, and the link is in the description. It&#x27;s a short sign-up form with three barriers like the ones in this lesson. Find them with the keyboard only. Fix them. Retest them the way we just did, and write your own handoff. Then compare your work with the fixed version, and tell me in the comments what you found.</p>
+<h3>3:52 · Closing</h3>
+<p><strong>Visual:</strong> The closing line in large type, with the signature &quot;Accessibility in Practice with Allen Horn&quot;.</p>
+<p><strong>Allen:</strong> If it only works with a mouse, it doesn&#x27;t work. Fix the button. Ship the access.</p>
+</div>
+</details>
+</section>
+<section class="panel" aria-labelledby="keyboard-submit-lesson-handoff">
+<h2 id="keyboard-submit-lesson-handoff">What I&#x27;d hand off</h2>
+<p class="handoff-title">DEFECT · Submit not reachable by keyboard · WCAG 2.1.1, 2.4.7</p>
+<dl class="handoff">
+<dt>Page</dt><dd>Contact form, from the address bar</dd>
+<dt>Keys</dt><dd>Tab, then Enter and Space</dd>
+<dt>What happened</dt><dd>Focus skips from Email to the Privacy link</dd>
+<dt>Should happen</dt><dd>Submit gets visible focus and submits</dd>
+<dt>Close it when</dt><dd>A screen reader says &quot;Submit, button&quot;</dd>
+</dl>
+</section>
+</div>
+<div>
+<section class="panel" aria-labelledby="keyboard-submit-lesson-listen">
+<h2 id="keyboard-submit-lesson-listen">Listen</h2>
+<audio controls preload="none" src="media/accessibility-in-practice/keyboard-submit-lesson.mp3"><a href="media/accessibility-in-practice/keyboard-submit-lesson.mp3">Listen to the narration (MP3)</a></audio>
+<ul class="practice-links"><li><a href="media/accessibility-in-practice/keyboard-submit-lesson.mp3" download>Download the narration (MP3)</a></li></ul>
+</section>
+<section class="panel" aria-labelledby="keyboard-submit-lesson-try">
+<h2 id="keyboard-submit-lesson-try">Try it</h2>
+<p>Your turn: Keyboard only: find the 3 barriers; Fix them; Retest, then write your handoff.</p>
+<ul class="practice-links">
+<li><a href="media/accessibility-in-practice/keyboard-submit-lesson-before.html">Open the practice page (before)</a></li>
+<li><a href="media/accessibility-in-practice/keyboard-submit-lesson-before.html" download>Download the practice page (before, HTML)</a></li>
+<li><a href="media/accessibility-in-practice/keyboard-submit-lesson-after.html">Open the fixed page (after)</a></li>
+<li><a href="media/accessibility-in-practice/keyboard-submit-lesson-after.html" download>Download the fixed page (after, HTML)</a></li>
+<li><a href="media/accessibility-in-practice/keyboard-submit-lesson-practice-and-handoff.txt" download>Download the practice instructions, answer key and sample handoff (TXT)</a></li>
+<li><a href="media/accessibility-in-practice/keyboard-submit-lesson-en.vtt" download>Download the captions (VTT)</a></li>
+</ul>
+</section>
+<section class="panel" aria-labelledby="keyboard-submit-lesson-sources">
+<h2 id="keyboard-submit-lesson-sources">Sources</h2>
+<ul class="practice-links sources">
+<li><a href="https://www.w3.org/WAI/WCAG21/Understanding/keyboard.html">WCAG 2.1: Understanding 2.1.1 Keyboard</a></li>
+<li><a href="https://www.w3.org/WAI/WCAG21/Understanding/focus-visible.html">WCAG 2.1: Understanding 2.4.7 Focus Visible</a></li>
+<li><a href="https://www.w3.org/WAI/WCAG21/Understanding/non-text-contrast.html">WCAG 2.1: Understanding 1.4.11 Non-text Contrast</a></li>
+</ul>
+</section>
+</div>
+</div>
+</main>
+</div>
+</body>
+</html>

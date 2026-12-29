@@ -1,0 +1,24 @@
+Can You Read This Gray Text?
+Practice instructions and answer key
+
+YOUR TURN
+1. Open before.html in a browser.
+2. Open the developer tools and inspect the text, the field borders, the placeholders and the Send button.
+3. Click each color swatch to see the contrast ratio.
+4. Find the three barriers, fix them, and retest each color pair.
+5. Write your handoff, then compare your work with after.html.
+
+THE THREE BARRIERS (answer key)
+1. Body text is #999 on white: 2.85 to 1. Needs 4.5 to 1. Fix: #595959 (7 to 1). WCAG 1.4.3.
+2. The fields have no labels, only pale placeholders (#c8c8c8, about 1.7 to 1) that vanish
+   when you type. Fix: visible label elements tied to each field with for and id. WCAG 1.4.3, 3.3.2.
+3. Field borders are #ddd: about 1.4 to 1. Needs 3 to 1. Fix: #767676 (4.5 to 1). WCAG 1.4.11.
+   Bonus: white text on the light blue Send button (#7fb2e5) is about 2.4 to 1. Fix: #1d4ed8.
+
+HANDOFF EXAMPLE
+Page:           Contact form
+Where:          Body text, placeholders, field borders, Send button
+What happened:  Text 2.85 to 1; borders about 1.4 to 1; no visible labels
+Should happen:  Text 4.5 to 1 or more; borders 3 to 1; labels always visible
+Close it when:  Every color pair passes the checker, and labels stay visible while typing
+WCAG:           1.4.3 Contrast (Minimum), 1.4.11 Non-text Contrast

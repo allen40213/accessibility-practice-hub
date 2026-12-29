@@ -1,0 +1,25 @@
+Is There an ADA Deadline for Business Websites?
+Practice instructions and answer key
+
+YOUR TURN
+1. Open before.html. Put the mouse aside.
+2. Try to remove the item and place an order using only the keyboard.
+3. Do it again with a screen reader on. Leave the card number blank and try to submit.
+4. Find the three barriers, fix them, and retest.
+5. Write your handoff, then compare your work with after.html.
+
+THE THREE BARRIERS (answer key)
+1. The remove icon is a clickable span: no name, not reachable by keyboard.
+   Fix: a button with aria-label "Remove Trail backpack". WCAG 2.1.1, 4.1.2.
+2. Place order is a clickable div, so the keyboard can't reach it.
+   Fix: a button type="submit". WCAG 2.1.1.
+3. The blank-card error appears on screen but isn't announced or tied to the field.
+   Fix: role="alert", aria-describedby and aria-invalid, and move focus to the field. WCAG 3.3.1, 4.1.3.
+
+HANDOFF EXAMPLE
+Page:           Checkout, step 3: payment
+Keys:           Tab and Enter; NVDA in browse mode
+What happened:  Place order unreachable; remove icon unnamed; error not announced
+Should happen:  Every control named and reachable; errors announced
+Close it when:  An order can be placed, and an error heard, with keyboard and NVDA alone
+WCAG:           2.1.1 Keyboard, 4.1.2 Name, Role, Value, 3.3.1 Error Identification

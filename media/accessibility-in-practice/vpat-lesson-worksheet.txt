@@ -1,0 +1,19 @@
+Is This VPAT Telling the Truth?
+Practice worksheet: a sample Accessibility Conformance Report
+
+PRODUCT: PermitPro          VERSION: 3.2          REPORT DATE: 14 months before today
+YOUR QUOTE: PermitPro version 4.0
+EVALUATION METHODS: "Evaluated with an automated accessibility scanner."
+STANDARD: WCAG 2.1 Level A (Table 1). [There is no Table 2.]
+
+TABLE 1 (excerpt)
+1.1.1 Non-text Content ............ Supports
+1.3.1 Info and Relationships ...... Supports
+2.1.1 Keyboard .................... Supports
+2.4.3 Focus Order ................. Not Applicable
+4.1.2 Name, Role, Value ........... Partially Supports   Remarks: "Some issues may exist."
+
+YOUR TASKS
+1. Find the five problems in this report.
+2. Note one test you'd run yourself in a demo account.
+3. Write your findings to the vendor: Product / Report issues / Our test / We need / Decide when.

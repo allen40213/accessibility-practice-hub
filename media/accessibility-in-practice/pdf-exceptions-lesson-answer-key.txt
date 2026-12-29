@@ -1,0 +1,18 @@
+Which Old PDFs Do You Have to Fix?
+Answer key (based on the ADA Title II web rule's exceptions; not legal advice)
+
+1.  EXCEPTED. Preexisting, not used for any current service.
+2.  FIX. Used today to apply for a service. Age doesn't matter.
+3.  FIX. Needed to work out the fee before applying.
+4.  EXCEPTED. Archived web content: made before the compliance date, kept for reference,
+    in a clearly labeled archive area, and unchanged.
+5.  FIX (or at least, not archived). It was changed after archiving, and a folder name alone
+    doesn't make content archived.
+6.  EXCEPTED as an existing individualized, password-protected document,
+    but provide an accessible copy when the resident asks.
+7.  FIX. Used today to register for a program.
+8.  EXCEPTED. Preexisting, not used for any current service.
+9.  FIX. Used today to apply for a job.
+10. EXCEPTED. Archived web content meeting all four conditions.
+
+For every excepted item: publish how to request an accessible copy, and who handles requests.

@@ -1,0 +1,33 @@
+Can I Submit This Form With Only a Keyboard?
+Practice instructions and handoff example
+
+YOUR TURN
+1. Open before.html in a browser. Put the mouse aside.
+2. Click in the address bar, then press Tab repeatedly. Watch where focus goes.
+3. Find the three barriers. Hint: one is about seeing focus, two are about
+   reaching and using controls.
+4. Fix them in the code.
+5. Retest: Tab from the address bar again. Press Enter and Space on each control.
+   Then check with a screen reader (NVDA on Windows, VoiceOver on Mac).
+6. Write your handoff, using the example below as a model.
+7. Compare your work with after.html.
+
+THE THREE BARRIERS (answer key)
+1. The focus outline is removed for everything (*:focus { outline: none; }).
+   Fix: :focus-visible { outline: 3px solid ...; outline-offset: 2px; }
+   with at least 3:1 contrast against the background. WCAG 2.4.7.
+2. "Show password" is a clickable span. Tab skips it.
+   Fix: a button type="button" with aria-pressed. WCAG 2.1.1, 4.1.2.
+3. "Sign up" is a clickable div. Tab skips it, and the form can't be sent.
+   Fix: a button type="submit". WCAG 2.1.1.
+
+HANDOFF EXAMPLE (for barrier 3)
+Page:           Newsletter sign-up, starting from the address bar
+Keys:           Tab, then Enter and Space
+What happened:  Focus moves from Password straight to the Privacy link.
+                "Sign up" never gets focus. The form can't be sent.
+Should happen:  "Sign up" gets focus, with a visible outline, after Password
+                and before the footer. Enter and Space both submit.
+Close it when:  A screen reader announces "Sign up, button", and the form
+                sends from the keyboard alone.
+WCAG:           2.1.1 Keyboard (A), 2.4.7 Focus Visible (AA)

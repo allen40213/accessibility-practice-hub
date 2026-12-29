@@ -1,0 +1,349 @@
+WEBVTT
+
+00:00:00.250 --> 00:00:02.470
+A resident opens the city website to pay
+
+00:00:02.490 --> 00:00:04.550
+a water bill, and the payment form
+
+00:00:04.570 --> 00:00:06.590
+doesn't work with a screen reader.
+
+00:00:06.610 --> 00:00:09.990
+They have to call, wait, or go in person.
+
+00:00:10.010 --> 00:00:12.017
+State and local governments now have a
+
+00:00:12.037 --> 00:00:14.110
+federal deadline to fix that.
+
+00:00:14.130 --> 00:00:16.910
+In this lesson: which date is yours, what
+
+00:00:16.930 --> 00:00:19.590
+to do first, and what I'd write down so
+
+00:00:19.610 --> 00:00:21.380
+leadership can act on it.
+
+00:00:21.700 --> 00:00:23.150
+Here's what's at stake.
+
+00:00:23.380 --> 00:00:25.680
+Paying a bill, registering a child for
+
+00:00:25.700 --> 00:00:28.800
+school, applying for a permit: more and
+
+00:00:28.820 --> 00:00:31.310
+more, the website is the front door.
+
+00:00:31.540 --> 00:00:33.280
+When it doesn't work with a keyboard or a
+
+00:00:33.300 --> 00:00:35.520
+screen reader, people with disabilities
+
+00:00:35.540 --> 00:00:37.360
+are sent to phone queues and counters
+
+00:00:37.380 --> 00:00:38.280
+instead.
+
+00:00:38.500 --> 00:00:41.240
+The rule exists to end that, and the work
+
+00:00:41.260 --> 00:00:43.550
+takes longer than most people expect.
+
+00:00:43.870 --> 00:00:45.800
+Here's what the rule requires.
+
+00:00:45.950 --> 00:00:49.050
+Under the ADA Title Two web rule, state
+
+00:00:49.070 --> 00:00:50.970
+and local government web content and
+
+00:00:50.990 --> 00:00:55.960
+mobile apps must meet WCAG 2.1 Level AA.
+
+00:00:56.270 --> 00:00:57.850
+That includes documents, and the
+
+00:00:57.870 --> 00:01:00.040
+platforms vendors run for you.
+
+00:01:00.360 --> 00:01:02.130
+Here's how to find your date.
+
+00:01:02.360 --> 00:01:03.940
+Look up your jurisdiction's total
+
+00:01:03.960 --> 00:01:06.100
+population in the most recent census
+
+00:01:06.120 --> 00:01:07.020
+figures.
+
+00:01:07.240 --> 00:01:11.540
+Fifty thousand or more: April 26, 2027.
+
+00:01:11.560 --> 00:01:14.100
+Under fifty thousand, and every special
+
+00:01:14.120 --> 00:01:17.810
+district: April 26, 2028.
+
+00:01:18.130 --> 00:01:20.990
+First, identify your specific compliance
+
+00:01:21.010 --> 00:01:22.510
+date and communicate it to your
+
+00:01:22.530 --> 00:01:24.500
+leadership immediately.
+
+00:01:24.530 --> 00:01:26.670
+For large jurisdictions with 50,000
+
+00:01:26.690 --> 00:01:29.790
+people or more, the date is April 26,
+
+00:01:29.810 --> 00:01:31.350
+2027.
+
+00:01:31.370 --> 00:01:32.990
+All special districts and smaller
+
+00:01:33.010 --> 00:01:36.230
+jurisdictions must comply by April 26,
+
+00:01:36.250 --> 00:01:37.870
+2028.
+
+00:01:37.890 --> 00:01:40.670
+Remember that the standard remains WCAG
+
+00:01:40.690 --> 00:01:43.790
+2.1 Level AA despite the timeline
+
+00:01:43.810 --> 00:01:44.870
+extension.
+
+00:01:44.890 --> 00:01:47.230
+Do not use the extra time as an excuse to
+
+00:01:47.250 --> 00:01:48.540
+delay the work.
+
+00:01:48.860 --> 00:01:52.040
+Next, inventory every digital asset your
+
+00:01:52.060 --> 00:01:53.350
+entity publishes.
+
+00:01:53.580 --> 00:01:56.240
+This includes every website, subdomain,
+
+00:01:56.260 --> 00:01:57.350
+and mobile app.
+
+00:01:57.580 --> 00:01:59.960
+You must also include all documents like
+
+00:01:59.980 --> 00:02:02.630
+PDFs, forms, and spreadsheets.
+
+00:02:02.940 --> 00:02:05.080
+Do not forget vendor-run systems for
+
+00:02:05.100 --> 00:02:07.910
+payments, permits, or job applications.
+
+00:02:08.140 --> 00:02:10.320
+If your agency provides it, you are
+
+00:02:10.340 --> 00:02:12.550
+responsible for its accessibility.
+
+00:02:12.870 --> 00:02:15.330
+Prioritize your remediation work based on
+
+00:02:15.350 --> 00:02:17.240
+the impact on residents.
+
+00:02:17.270 --> 00:02:19.170
+Start with the essential tasks like
+
+00:02:19.190 --> 00:02:21.690
+paying, applying, registering, and
+
+00:02:21.710 --> 00:02:22.680
+reporting.
+
+00:02:22.710 --> 00:02:24.690
+Move to your highest-traffic pages and
+
+00:02:24.710 --> 00:02:26.450
+current documents next.
+
+00:02:26.470 --> 00:02:29.330
+Finally, address all other content.
+
+00:02:29.350 --> 00:02:31.890
+Test everything with a keyboard, a screen
+
+00:02:31.910 --> 00:02:34.160
+reader, and an automated checker.
+
+00:02:34.480 --> 00:02:36.860
+Maintain a written record of your entire
+
+00:02:36.880 --> 00:02:38.690
+accessibility program.
+
+00:02:38.720 --> 00:02:41.180
+Document what was tested, how it was
+
+00:02:41.200 --> 00:02:43.530
+tested, and exactly what failed.
+
+00:02:43.680 --> 00:02:46.380
+Record what was fixed, when it was fixed,
+
+00:02:46.400 --> 00:02:48.570
+and who owns the remaining issues.
+
+00:02:48.800 --> 00:02:50.540
+This keeps the work moving even when
+
+00:02:50.560 --> 00:02:52.010
+staff changes occur.
+
+00:02:52.160 --> 00:02:54.140
+This is a professional record of your
+
+00:02:54.160 --> 00:02:55.930
+commitment to access.
+
+00:02:56.250 --> 00:02:58.150
+Now let's check where a sample city
+
+00:02:58.170 --> 00:02:59.460
+stands, together.
+
+00:02:59.690 --> 00:03:02.510
+Its population is sixty-two thousand, so
+
+00:03:02.530 --> 00:03:05.830
+its date is April 26, 2027.
+
+00:03:05.850 --> 00:03:08.390
+Its inventory lists two websites, one
+
+00:03:08.410 --> 00:03:10.710
+app, and a vendor's payment portal, each
+
+00:03:10.730 --> 00:03:11.990
+with a named owner.
+
+00:03:12.010 --> 00:03:13.750
+The water bill payment was tested with a
+
+00:03:13.770 --> 00:03:16.470
+keyboard and NVDA, and the submit button
+
+00:03:16.490 --> 00:03:17.350
+failed.
+
+00:03:17.370 --> 00:03:19.990
+That failure has an owner and a fix date.
+
+00:03:20.010 --> 00:03:21.780
+That's a program that's moving.
+
+00:03:22.100 --> 00:03:24.120
+If you're the one who found the date,
+
+00:03:24.140 --> 00:03:26.150
+here's what I'd hand to leadership.
+
+00:03:26.180 --> 00:03:30.160
+Our date: April 26, 2027, based on a
+
+00:03:30.180 --> 00:03:32.680
+population of sixty-two thousand.
+
+00:03:32.700 --> 00:03:37.520
+The standard: WCAG 2.1 Level AA.
+
+00:03:37.540 --> 00:03:40.280
+What's covered: the websites, the app,
+
+00:03:40.300 --> 00:03:42.240
+the PDFs, and the vendor's payment
+
+00:03:42.260 --> 00:03:43.120
+portal.
+
+00:03:43.140 --> 00:03:46.080
+What gets fixed first: paying a bill,
+
+00:03:46.100 --> 00:03:48.400
+registering, and applying for permits.
+
+00:03:48.420 --> 00:03:51.280
+And the next check: retest those tasks
+
+00:03:51.300 --> 00:03:53.390
+every quarter until the date.
+
+00:03:53.710 --> 00:03:55.080
+Now it's your turn.
+
+00:03:55.230 --> 00:03:57.290
+The practice worksheet is on my website,
+
+00:03:57.310 --> 00:03:59.080
+and the link is in the description.
+
+00:03:59.310 --> 00:04:01.370
+It describes a sample county: its
+
+00:04:01.390 --> 00:04:04.010
+population, its websites, and its vendor
+
+00:04:04.030 --> 00:04:04.930
+platforms.
+
+00:04:05.150 --> 00:04:06.280
+Find its date.
+
+00:04:06.510 --> 00:04:08.490
+Build its inventory, and pick the first
+
+00:04:08.510 --> 00:04:10.120
+three tasks to fix.
+
+00:04:10.350 --> 00:04:12.170
+Write the memo to leadership.
+
+00:04:12.190 --> 00:04:14.010
+Then compare your work with the answer
+
+00:04:14.030 --> 00:04:15.930
+key, and tell me in the comments which
+
+00:04:15.950 --> 00:04:17.560
+date applies to you.
+
+00:04:18.530 --> 00:04:20.030
+The deadline moved.
+
+00:04:20.050 --> 00:04:21.790
+The obligation didn't.
+
+00:04:21.810 --> 00:04:23.330
+Start now.

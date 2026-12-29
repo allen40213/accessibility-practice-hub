@@ -1,0 +1,358 @@
+WEBVTT
+
+00:00:00.250 --> 00:00:03.070
+I have five PDFs open, and my screen
+
+00:00:03.090 --> 00:00:05.350
+reader announces them as file names:
+
+00:00:05.370 --> 00:00:07.750
+final underscore v three underscore
+
+00:00:07.770 --> 00:00:09.620
+revised dot pdf.
+
+00:00:09.770 --> 00:00:11.430
+Then a Spanish one is read with an
+
+00:00:11.450 --> 00:00:14.030
+English accent, and I can't follow it.
+
+00:00:14.050 --> 00:00:16.750
+In this lesson: why that happens, how I'd
+
+00:00:16.770 --> 00:00:18.950
+fix it, and what I'd hand off so someone
+
+00:00:18.970 --> 00:00:20.900
+else can verify the repair.
+
+00:00:21.220 --> 00:00:22.720
+Here's what's going on.
+
+00:00:22.740 --> 00:00:25.680
+When a PDF has no title, a screen reader
+
+00:00:25.700 --> 00:00:27.990
+announces the file name instead.
+
+00:00:28.020 --> 00:00:30.160
+When it has no language set, the screen
+
+00:00:30.180 --> 00:00:32.560
+reader guesses, and it often guesses
+
+00:00:32.580 --> 00:00:33.440
+wrong.
+
+00:00:33.460 --> 00:00:35.760
+People who use screen readers can't tell
+
+00:00:35.780 --> 00:00:37.680
+documents apart, and a document in
+
+00:00:37.700 --> 00:00:40.080
+another language becomes noise.
+
+00:00:40.100 --> 00:00:42.120
+These settings take about two minutes to
+
+00:00:42.140 --> 00:00:43.040
+fix.
+
+00:00:43.230 --> 00:00:46.840
+Two WCAG success criteria apply.
+
+00:00:47.070 --> 00:00:50.010
+Two point four point two, Page Titled:
+
+00:00:50.030 --> 00:00:52.090
+the document has a title that describes
+
+00:00:52.110 --> 00:00:52.650
+it.
+
+00:00:52.670 --> 00:00:55.250
+And three point one point one, Language
+
+00:00:55.270 --> 00:00:57.770
+of Page: the main language is set in the
+
+00:00:57.790 --> 00:00:58.760
+file.
+
+00:00:59.080 --> 00:01:00.610
+Here's how I find it.
+
+00:01:00.760 --> 00:01:03.540
+In Acrobat Pro, I open File, then
+
+00:01:03.560 --> 00:01:04.530
+Properties.
+
+00:01:04.760 --> 00:01:06.740
+On the Description tab, I check the
+
+00:01:06.760 --> 00:01:07.660
+Title.
+
+00:01:07.720 --> 00:01:10.100
+If it's empty or just the file name, it
+
+00:01:10.120 --> 00:01:11.020
+fails.
+
+00:01:11.240 --> 00:01:13.460
+On the Initial View tab, I check what the
+
+00:01:13.480 --> 00:01:14.610
+window shows.
+
+00:01:14.840 --> 00:01:16.740
+On the Advanced tab, under Reading
+
+00:01:16.760 --> 00:01:19.090
+Options, I check the Language.
+
+00:01:19.410 --> 00:01:21.710
+Give the document a real title to meet
+
+00:01:21.730 --> 00:01:24.540
+Success Criterion 2.4.2.
+
+00:01:24.770 --> 00:01:27.230
+Go to File, then Properties, then the
+
+00:01:27.250 --> 00:01:28.460
+Description tab.
+
+00:01:28.610 --> 00:01:30.510
+Replace the file name with a title a
+
+00:01:30.530 --> 00:01:32.910
+person would use to ask for the document.
+
+00:01:32.930 --> 00:01:36.190
+For example, use 2026 Annual Water
+
+00:01:36.210 --> 00:01:39.870
+Quality Report instead of WQR underscore
+
+00:01:39.890 --> 00:01:42.940
+final underscore v3 dot pdf.
+
+00:01:43.170 --> 00:01:45.030
+This ensures the screen reader announces
+
+00:01:45.050 --> 00:01:47.340
+the document's purpose immediately.
+
+00:01:47.660 --> 00:01:50.040
+A title you write stays hidden if you do
+
+00:01:50.060 --> 00:01:52.160
+not change the display settings.
+
+00:01:52.180 --> 00:01:54.880
+Go to File, then Properties, then the
+
+00:01:54.900 --> 00:01:56.360
+Initial View tab.
+
+00:01:56.380 --> 00:01:58.760
+Under Window Options, change the Show
+
+00:01:58.780 --> 00:02:00.800
+setting to Document Title.
+
+00:02:00.820 --> 00:02:03.240
+If it stays set to File Name, the title
+
+00:02:03.260 --> 00:02:05.320
+you wrote will not be displayed.
+
+00:02:05.340 --> 00:02:06.870
+This step is required for the
+
+00:02:06.980 --> 00:02:08.790
+Accessibility Check to pass.
+
+00:02:09.110 --> 00:02:10.930
+Set the language so the screen reader
+
+00:02:10.950 --> 00:02:12.960
+loads the correct pronunciation.
+
+00:02:13.190 --> 00:02:15.650
+Go to File, then Properties, then the
+
+00:02:15.670 --> 00:02:16.880
+Advanced tab.
+
+00:02:17.110 --> 00:02:19.250
+Under Reading Options, set the Language
+
+00:02:19.270 --> 00:02:21.760
+to English or the appropriate language.
+
+00:02:21.990 --> 00:02:25.600
+This fulfills Success Criterion 3.1.1.
+
+00:02:25.670 --> 00:02:27.090
+If you have a passage in another
+
+00:02:27.110 --> 00:02:29.330
+language, select its tag and use
+
+00:02:29.350 --> 00:02:31.200
+Properties to set its Language.
+
+00:02:31.510 --> 00:02:35.080
+That one is Success Criterion 3.1.2,
+
+00:02:35.110 --> 00:02:36.640
+Language of Parts.
+
+00:02:36.960 --> 00:02:39.340
+Ensure the Tab key follows the logical
+
+00:02:39.360 --> 00:02:40.890
+structure of your document.
+
+00:02:41.040 --> 00:02:43.340
+Open the Page Thumbnails panel and select
+
+00:02:43.360 --> 00:02:44.490
+all pages.
+
+00:02:44.720 --> 00:02:47.220
+Right-click and choose Page Properties,
+
+00:02:47.240 --> 00:02:48.970
+then select Tab Order.
+
+00:02:49.120 --> 00:02:51.500
+Select Use Document Structure to ensure
+
+00:02:51.520 --> 00:02:53.370
+links and fields are reachable.
+
+00:02:53.520 --> 00:02:55.610
+This fixes the Tab order error in the
+
+00:02:55.720 --> 00:02:56.970
+Accessibility Check.
+
+00:02:57.290 --> 00:02:59.220
+Now let's retest it together.
+
+00:02:59.450 --> 00:03:02.270
+I save the file, close it, and open it
+
+00:03:02.290 --> 00:03:02.950
+again.
+
+00:03:02.970 --> 00:03:06.310
+The title bar shows: 2026 Annual Water
+
+00:03:06.330 --> 00:03:07.540
+Quality Report.
+
+00:03:07.690 --> 00:03:09.910
+In Properties, the title and language are
+
+00:03:09.930 --> 00:03:13.300
+set, and it says Tagged PDF: Yes.
+
+00:03:13.530 --> 00:03:16.190
+Then I open it with NVDA, and I hear the
+
+00:03:16.210 --> 00:03:18.390
+title, with the right pronunciation.
+
+00:03:18.410 --> 00:03:19.380
+That's a pass.
+
+00:03:19.610 --> 00:03:22.550
+One warning: a title with Show still set
+
+00:03:22.570 --> 00:03:24.740
+to File Name doesn't count.
+
+00:03:25.060 --> 00:03:26.910
+If you're the tester and not the
+
+00:03:26.940 --> 00:03:29.150
+developer, here's what I'd hand off.
+
+00:03:29.380 --> 00:03:32.240
+The document: the water quality report,
+
+00:03:32.260 --> 00:03:35.550
+WQR final v3 dot pdf.
+
+00:03:35.700 --> 00:03:39.630
+The tools: Acrobat Pro, File, Properties.
+
+00:03:39.780 --> 00:03:41.920
+What happened: the screen reader reads
+
+00:03:41.940 --> 00:03:44.590
+the file name, and no language is set.
+
+00:03:44.740 --> 00:03:47.240
+What should happen: the title is shown,
+
+00:03:47.260 --> 00:03:49.360
+and the language is set to English.
+
+00:03:49.380 --> 00:03:51.840
+And when to close it: when the title bar
+
+00:03:51.860 --> 00:03:54.510
+and NVDA both give the title.
+
+00:03:54.830 --> 00:03:56.330
+Now it's your turn.
+
+00:03:56.350 --> 00:03:58.770
+The practice PDF is on my website, and
+
+00:03:58.790 --> 00:04:00.360
+the link is in the description.
+
+00:04:00.590 --> 00:04:02.250
+It's a report with three settings
+
+00:04:02.270 --> 00:04:04.440
+missing, like the ones in this lesson.
+
+00:04:04.750 --> 00:04:06.360
+Find them in Acrobat Pro.
+
+00:04:06.510 --> 00:04:07.410
+Fix them.
+
+00:04:07.470 --> 00:04:09.530
+Retest them the way we just did, and
+
+00:04:09.550 --> 00:04:11.290
+write your own handoff.
+
+00:04:11.310 --> 00:04:12.970
+Then compare your work with the fixed
+
+00:04:12.990 --> 00:04:14.810
+version, and tell me in the comments what
+
+00:04:14.830 --> 00:04:15.880
+you found.
+
+00:04:16.850 --> 00:04:18.620
+Two minutes of metadata.
+
+00:04:18.770 --> 00:04:20.940
+A lifetime of being found.
+
+00:04:21.170 --> 00:04:23.650
+Title it, and set the language.

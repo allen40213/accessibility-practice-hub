@@ -1,0 +1,355 @@
+WEBVTT
+
+00:00:00.250 --> 00:00:02.670
+I open a two-column newsletter PDF with
+
+00:00:02.690 --> 00:00:03.860
+my screen reader.
+
+00:00:04.010 --> 00:00:05.950
+It reads a line from the left column,
+
+00:00:05.970 --> 00:00:08.110
+then a line from the right, then a line
+
+00:00:08.130 --> 00:00:09.220
+from the sidebar.
+
+00:00:09.450 --> 00:00:11.510
+Sentences are cut in half and stitched
+
+00:00:11.530 --> 00:00:12.430
+together.
+
+00:00:12.570 --> 00:00:15.270
+In this lesson: why that happens, how I'd
+
+00:00:15.290 --> 00:00:17.750
+fix it, and what I'd hand off so someone
+
+00:00:17.770 --> 00:00:19.860
+else can verify the repair.
+
+00:00:20.180 --> 00:00:21.470
+Here's what's going on.
+
+00:00:21.620 --> 00:00:23.800
+A screen reader doesn't follow the page
+
+00:00:23.820 --> 00:00:24.720
+you see.
+
+00:00:24.740 --> 00:00:26.960
+It follows the Tags tree, from top to
+
+00:00:26.980 --> 00:00:27.920
+bottom.
+
+00:00:27.940 --> 00:00:30.080
+When the tags are out of order, or two
+
+00:00:30.100 --> 00:00:32.240
+columns were tagged as one block, the
+
+00:00:32.260 --> 00:00:34.000
+reading jumps around.
+
+00:00:34.020 --> 00:00:35.920
+Steps arrive out of sequence, and you
+
+00:00:35.940 --> 00:00:37.920
+can't tell if the document is broken or
+
+00:00:37.940 --> 00:00:39.520
+if you missed something.
+
+00:00:39.540 --> 00:00:41.960
+That's a tagging problem, and it can be
+
+00:00:41.980 --> 00:00:42.880
+fixed.
+
+00:00:42.990 --> 00:00:46.520
+One WCAG success criterion applies.
+
+00:00:46.910 --> 00:00:49.450
+One point three point two, Meaningful
+
+00:00:49.470 --> 00:00:52.170
+Sequence: when the order matters, the
+
+00:00:52.190 --> 00:00:54.330
+reading order in the code matches the
+
+00:00:54.350 --> 00:00:55.960
+order on the page.
+
+00:00:56.280 --> 00:00:57.730
+Here's how I find it.
+
+00:00:57.880 --> 00:01:00.660
+In Acrobat Pro, I open the Tags panel and
+
+00:01:00.680 --> 00:01:02.290
+expand the whole tree.
+
+00:01:02.520 --> 00:01:04.500
+I turn on Highlight Content from the
+
+00:01:04.520 --> 00:01:06.050
+panel's options menu.
+
+00:01:06.360 --> 00:01:08.420
+Then I walk down the tags with the arrow
+
+00:01:08.440 --> 00:01:10.210
+key and watch the highlight.
+
+00:01:10.360 --> 00:01:11.860
+If it jumps somewhere I wouldn't read
+
+00:01:11.880 --> 00:01:13.650
+next, I've found it.
+
+00:01:13.970 --> 00:01:16.630
+Use this fix when the tags exist but are
+
+00:01:16.650 --> 00:01:17.980
+in the wrong place.
+
+00:01:18.210 --> 00:01:20.310
+A screen reader follows the Tags tree
+
+00:01:20.330 --> 00:01:22.670
+from top to bottom, regardless of where
+
+00:01:22.690 --> 00:01:24.380
+the text sits on the page.
+
+00:01:24.690 --> 00:01:27.110
+Find the tag that is being read too early
+
+00:01:27.130 --> 00:01:29.350
+or too late in the Tags panel.
+
+00:01:29.370 --> 00:01:31.420
+Drag it up or down to its correct
+
+00:01:31.450 --> 00:01:32.270
+position.
+
+00:01:32.290 --> 00:01:34.390
+Keep a heading immediately before the
+
+00:01:34.410 --> 00:01:36.750
+content it introduces and finish one
+
+00:01:36.770 --> 00:01:38.590
+column completely before starting the
+
+00:01:38.610 --> 00:01:39.540
+next.
+
+00:01:39.570 --> 00:01:42.030
+Move the sidebar to follow the main text
+
+00:01:42.050 --> 00:01:44.060
+or the point where it is mentioned.
+
+00:01:44.380 --> 00:01:47.080
+Sometimes autotagging merges two columns
+
+00:01:47.100 --> 00:01:49.560
+into a single incorrect block.
+
+00:01:49.580 --> 00:01:52.040
+When this happens, dragging tags cannot
+
+00:01:52.060 --> 00:01:53.960
+fix the underlying structure.
+
+00:01:53.980 --> 00:01:56.640
+Open All tools, then Prepare for
+
+00:01:56.660 --> 00:01:59.750
+accessibility, then Fix reading order.
+
+00:01:59.900 --> 00:02:01.880
+In older versions of Acrobat, it's the
+
+00:02:01.900 --> 00:02:03.190
+Reading Order tool.
+
+00:02:03.420 --> 00:02:05.720
+Draw a rectangle around one column and
+
+00:02:05.740 --> 00:02:07.750
+choose Text or Paragraph.
+
+00:02:07.900 --> 00:02:09.840
+Repeat this for the next column to split
+
+00:02:09.860 --> 00:02:10.840
+the block.
+
+00:02:10.860 --> 00:02:12.680
+Always go back to the Tags tree to
+
+00:02:12.700 --> 00:02:14.950
+confirm the new order is correct.
+
+00:02:15.270 --> 00:02:17.650
+The Order panel controls Reflow and
+
+00:02:17.670 --> 00:02:19.280
+certain read-aloud tools.
+
+00:02:19.510 --> 00:02:21.410
+Open the Order panel and drag the
+
+00:02:21.430 --> 00:02:23.570
+numbered regions into the correct reading
+
+00:02:23.590 --> 00:02:24.210
+order.
+
+00:02:24.230 --> 00:02:26.530
+This ensures that every tool provides the
+
+00:02:26.550 --> 00:02:28.690
+same consistent experience.
+
+00:02:28.710 --> 00:02:30.770
+Note that changes in the Order panel can
+
+00:02:30.790 --> 00:02:32.610
+move tags in the tree.
+
+00:02:32.630 --> 00:02:34.690
+Always use the Tags tree as your final
+
+00:02:34.710 --> 00:02:36.610
+check because that is what the screen
+
+00:02:36.630 --> 00:02:37.920
+reader uses.
+
+00:02:38.240 --> 00:02:40.170
+Now let's retest it together.
+
+00:02:40.400 --> 00:02:42.820
+I walk the Tags tree one more time, and
+
+00:02:42.840 --> 00:02:44.460
+the highlight moves through the page in
+
+00:02:44.480 --> 00:02:46.540
+order: the heading, the whole left
+
+00:02:46.560 --> 00:02:49.050
+column, the whole right column, then the
+
+00:02:49.080 --> 00:02:49.900
+sidebar.
+
+00:02:49.920 --> 00:02:52.170
+Then I listen to the page with NVDA.
+
+00:02:52.480 --> 00:02:54.500
+Every sentence is whole, and the steps
+
+00:02:54.520 --> 00:02:55.420
+are in order.
+
+00:02:55.440 --> 00:02:56.490
+That's a pass.
+
+00:02:56.720 --> 00:02:59.900
+One warning: check every page, especially
+
+00:02:59.920 --> 00:03:02.300
+the ones with columns, tables or call-out
+
+00:03:02.320 --> 00:03:03.370
+boxes.
+
+00:03:03.690 --> 00:03:05.620
+If you're the tester and not the
+
+00:03:05.650 --> 00:03:07.780
+developer, here's what I'd hand off.
+
+00:03:08.010 --> 00:03:10.630
+The document: the spring newsletter, page
+
+00:03:10.650 --> 00:03:11.350
+one.
+
+00:03:11.370 --> 00:03:14.470
+The tools: the Acrobat Pro Tags panel,
+
+00:03:14.490 --> 00:03:16.100
+then NVDA.
+
+00:03:16.330 --> 00:03:18.630
+What happened: the two columns are read
+
+00:03:18.650 --> 00:03:20.740
+line by line, mixed together.
+
+00:03:20.970 --> 00:03:23.630
+What should happen: the left column, then
+
+00:03:23.650 --> 00:03:25.940
+the right column, then the sidebar.
+
+00:03:26.090 --> 00:03:28.870
+And when to close it: when NVDA reads
+
+00:03:28.890 --> 00:03:31.460
+every sentence whole and in order.
+
+00:03:31.780 --> 00:03:33.200
+Now it's your turn.
+
+00:03:33.220 --> 00:03:35.640
+The practice PDF is on my website, and
+
+00:03:35.660 --> 00:03:37.150
+the link is in the description.
+
+00:03:37.380 --> 00:03:39.280
+It's a two-column newsletter that reads
+
+00:03:39.300 --> 00:03:40.270
+out of order.
+
+00:03:40.500 --> 00:03:42.110
+Find where the order breaks.
+
+00:03:42.340 --> 00:03:43.390
+Fix the order.
+
+00:03:43.620 --> 00:03:45.680
+Retest them the way we just did, and
+
+00:03:45.700 --> 00:03:46.990
+write your own handoff.
+
+00:03:47.300 --> 00:03:48.960
+Then compare your work with the fixed
+
+00:03:48.980 --> 00:03:50.840
+version, and tell me in the comments what
+
+00:03:50.860 --> 00:03:51.870
+you found.
+
+00:03:52.840 --> 00:03:55.340
+Out of order is out of reach.
+
+00:03:55.360 --> 00:03:56.660
+Fix the order.
+
+00:03:56.680 --> 00:03:58.440
+Then read it back.

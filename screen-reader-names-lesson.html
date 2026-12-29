@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Draft: Why Does My Screen Reader Say &quot;Button, Button, Button&quot;? | Accessibility in Practice</title>
+<link rel="stylesheet" href="theme.css">
+</head>
+<body class="t-web">
+<header class="site-head"><div class="site-head-inner">
+<a class="brand" href="index.html"><b>Beyond the Visible</b><span>ALLEN HORN</span></a>
+<a class="back" href="index.html">All 14 lessons</a>
+</div></header>
+<div class="wrap">
+<p class="draft-banner" role="note"><strong>Draft preview, not published.</strong> The video stays hidden until you release this lesson.</p>
+<main id="screen-reader-names-lesson">
+<header class="lesson-hero">
+<p class="eyebrow">WEBSITES / LESSON / 4 MIN 28 SEC</p>
+<h1>Why Does My Screen Reader Say &quot;Button, Button, Button&quot;?</h1>
+<p class="summary">I open a page with a screen reader and pull up the list of headings. It&#x27;s empty. Then I tab into a form, and all I hear is: edit text, edit text, button.</p>
+<ul class="steps" aria-label="Lesson structure">
+<li><b>Teach one</b>: the barrier, the standard, how to find it, the fixes</li>
+<li><b>Learn one</b>: retest it together, then the handoff</li>
+<li><b>Do one</b>: your turn, with the practice files</li>
+</ul>
+</header>
+<div class="lesson-grid">
+<div>
+<section class="panel" aria-labelledby="screen-reader-names-lesson-watch">
+<h2 id="screen-reader-names-lesson-watch">Watch</h2>
+<!-- <div class="video-embed"><iframe src="https://www.youtube-nocookie.com/embed/h7vF5AUQYg8" title="Why Does My Screen Reader Say &quot;Button, Button, Button&quot;? (video, 4 min 28 sec, captions available)" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div> -->
+<div class="video-embed video-placeholder"><p>Video coming soon. In the meantime, you can read the descriptive transcript, listen to the narration, or try the practice files.</p></div>
+</section>
+<section class="panel" aria-labelledby="screen-reader-names-lesson-read">
+<h2 id="screen-reader-names-lesson-read">Read</h2>
+<details class="practice-details">
+<summary>Read the descriptive transcript for Why Does My Screen Reader Say &quot;Button, Button, Button&quot;?</summary>
+<div class="practice-transcript">
+<h3>0:00 · Opening</h3>
+<p><strong>Visual:</strong> Title card: Why Does My Screen Reader Say &quot;Button, Button, Button&quot;? Criteria: 1.3.1 Info and Relationships, 4.1.2 Name, Role, Value.</p>
+<p><strong>Allen:</strong> I open a page with a screen reader and pull up the list of headings. It&#x27;s empty. Then I tab into a form, and all I hear is: edit text, edit text, button. In this lesson: why that happens, how I&#x27;d fix it, and what I&#x27;d hand off so someone else can verify the repair.</p>
+<h3>0:18 · The barrier</h3>
+<p><strong>Visual:</strong> The heading &quot;The barrier&quot;, then these lines, one at a time: Headings are styled divs; Fields have no labels; Toggle has no role or state.</p>
+<p><strong>Allen:</strong> Here&#x27;s what&#x27;s going on. The headings look big, but in the code they&#x27;re divs, so they don&#x27;t count as headings. The form fields have placeholders but no labels, so a screen reader can&#x27;t name them. And a Show details toggle is a div, with no role and no state. If you use a screen reader, you have to listen to the whole page from the top and guess what each field wants. Those are coding choices, and they can be changed.</p>
+<h3>0:44 · What the standard requires</h3>
+<p><strong>Visual:</strong> A card for each success criterion: 1.3.1 Info and Relationships; 4.1.2 Name, Role, Value.</p>
+<p><strong>Allen:</strong> Two WCAG success criteria apply. One point three point one, Info and Relationships: structure you can see, like headings and labels, is also in the code. And four point one point two, Name, Role, Value: every control tells assistive technology what it&#x27;s called, what it is, and what state it&#x27;s in.</p>
+<h3>1:06 · How to find it</h3>
+<p><strong>Visual:</strong> The heading &quot;How to find it&quot;, then these lines, one at a time: Open the headings list; Tab through the form and listen; &quot;Edit text&quot; alone means no name; Check the accessibility pane.</p>
+<p><strong>Allen:</strong> Here&#x27;s how I find it. I turn on a screen reader and open the headings list: the rotor in VoiceOver, or Insert plus F seven in NVDA. Then I tab through the form and listen for each field&#x27;s name. Anything announced as just edit text or button has no name. The accessibility pane in the developer tools shows the same thing.</p>
+<h3>1:29 · Fix 1: Use real heading elements</h3>
+<p><strong>Visual:</strong> The heading &quot;Fix 1: Use real heading elements&quot;, then a code panel marked BEFORE, which changes to AFTER as the fix is described. Before: &lt;div class=&quot;title-large&quot;&gt;Billing address&lt;/div&gt; After: &lt;h2&gt;Billing address&lt;/h2&gt;</p>
+<p><strong>Allen:</strong> Use real heading elements to ensure the structure is programmatically available. The before code uses a div with a class to fake a heading, which provides no structural information. The after code replaces that div with an h2 element. This allows the heading to appear in the headings list and be announced correctly. Use one h1 for the page title, then follow with h2 and h3 in order without skipping levels. Use CSS to handle the visual size so the structure remains intact.</p>
+<h3>1:59 · Fix 2: Connect a label to every field</h3>
+<p><strong>Visual:</strong> The heading &quot;Fix 2: Connect a label to every field&quot;, then a code panel marked BEFORE, which changes to AFTER as the fix is described. Before: &lt;input type=&quot;text&quot; placeholder=&quot;Email&quot;&gt; After: &lt;label for=&quot;email&quot;&gt;Email&lt;/label&gt; &lt;input type=&quot;email&quot; id=&quot;email&quot; autocomplete=&quot;email&quot;&gt;</p>
+<p><strong>Allen:</strong> Every form field must be connected to a label. The before code relies on a placeholder, which does not provide a permanent name for the field. The after code adds a label element and uses the for attribute to tie it to the input&#x27;s id. This ensures the screen reader announces the label when the field is focused. It also allows users to click the label to focus the field. For radio buttons, use a fieldset and a legend to group related items.</p>
+<h3>2:28 · Fix 3: Give custom controls a name, a role and a state</h3>
+<p><strong>Visual:</strong> The heading &quot;Fix 3: Give custom controls a name, a role and a state&quot;, then a code panel marked BEFORE, which changes to AFTER as the fix is described. Before: &lt;div class=&quot;toggle&quot; onclick=&quot;toggleDetails()&quot;&gt; Show details &lt;/div&gt; After: &lt;button type=&quot;button&quot; aria-expanded=&quot;false&quot; aria-controls=&quot;details&quot; onclick=&quot;toggleDetails(this)&quot;&gt; Show details &lt;/button&gt; &lt;div id=&quot;details&quot; hidden&gt;...&lt;/div&gt; &lt;script&gt; function toggleDetails(btn) { const open = btn.getAttribute(&#x27;aria-expanded&#x27;) === &#x27;true&#x27;; btn.setAttribute(&#x27;aria-expanded&#x27;, String(!open)); document.getElementById(&#x27;details&#x27;).hidden = open; } &lt;/script&gt;</p>
+<p><strong>Allen:</strong> Custom controls must expose their identity and state to assistive technology. The before code uses a div as a toggle, which has no role and no way to communicate if it is open. The after code uses a button element and adds the aria-expanded attribute. This tells the user that the control is a button and whether the details are currently collapsed or expanded. The script must update the aria-expanded attribute every time the control is activated. If the state does not update, the screen reader will report the wrong information.</p>
+<h3>3:00 · Retest it together</h3>
+<p><strong>Visual:</strong> The heading &quot;Retest it together&quot;, then these lines, one at a time: Headings list: every section, right level; &quot;Email, edit text&quot;; &quot;Show details, button, collapsed&quot;; Enter: &quot;expanded&quot;.</p>
+<p><strong>Allen:</strong> Now let&#x27;s retest it together. I open the headings list again, and every section is there, at the right level. I tab to the email field and hear: Email, edit text. I tab to the toggle and hear: Show details, button, collapsed. I press Enter, and it changes to expanded. That&#x27;s a pass. One warning: pick the heading level for the structure, not the font size. CSS handles the size.</p>
+<h3>3:27 · What I&#x27;d hand off</h3>
+<p><strong>Visual:</strong> A card headed &quot;DEFECT · Headings, labels and toggle missing from the code · WCAG 1.3.1, 4.1.2&quot; fills in one line at a time: Page: Contact page, with NVDA or VoiceOver; Steps: Open the headings list; Tab through the form; What happened: No headings; fields read as edit text; Should happen: Real headings, named fields, a toggle with state; Close it when: The screen reader reads every name and state.</p>
+<p><strong>Allen:</strong> If you&#x27;re the tester and not the developer, here&#x27;s what I&#x27;d hand off. The page: the contact page, with NVDA or VoiceOver. The steps: open the headings list, then tab through the form. What happened: no headings are listed, and the fields are read as just edit text. What should happen: real headings, named fields, and a toggle that says its state. And when to close it: when the screen reader reads every name and state correctly.</p>
+<h3>3:57 · Try it yourself</h3>
+<p><strong>Visual:</strong> A &quot;Your turn&quot; card: a yellow button reading &quot;Practice files: link in the description&quot;, then the steps: Screen reader on: find the 3 barriers; Fix them; Retest, then write your handoff.</p>
+<p><strong>Allen:</strong> Now it&#x27;s your turn. The practice page is on my website, and the link is in the description. It&#x27;s a contact page with three structure barriers like the ones in this lesson. Find them with a screen reader. Fix them. Retest them the way we just did, and write your own handoff. Then compare your work with the fixed version, and tell me in the comments what you found.</p>
+<h3>4:18 · Closing</h3>
+<p><strong>Visual:</strong> The closing line in large type, with the signature &quot;Accessibility in Practice with Allen Horn&quot;.</p>
+<p><strong>Allen:</strong> A screen reader can only say what you wrote down. Name it. Label it. Mean it.</p>
+</div>
+</details>
+</section>
+<section class="panel" aria-labelledby="screen-reader-names-lesson-handoff">
+<h2 id="screen-reader-names-lesson-handoff">What I&#x27;d hand off</h2>
+<p class="handoff-title">DEFECT · Headings, labels and toggle missing from the code · WCAG 1.3.1, 4.1.2</p>
+<dl class="handoff">
+<dt>Page</dt><dd>Contact page, with NVDA or VoiceOver</dd>
+<dt>Steps</dt><dd>Open the headings list; Tab through the form</dd>
+<dt>What happened</dt><dd>No headings; fields read as edit text</dd>
+<dt>Should happen</dt><dd>Real headings, named fields, a toggle with state</dd>
+<dt>Close it when</dt><dd>The screen reader reads every name and state</dd>
+</dl>
+</section>
+</div>
+<div>
+<section class="panel" aria-labelledby="screen-reader-names-lesson-listen">
+<h2 id="screen-reader-names-lesson-listen">Listen</h2>
+<audio controls preload="none" src="media/accessibility-in-practice/screen-reader-names-lesson.mp3"><a href="media/accessibility-in-practice/screen-reader-names-lesson.mp3">Listen to the narration (MP3)</a></audio>
+<ul class="practice-links"><li><a href="media/accessibility-in-practice/screen-reader-names-lesson.mp3" download>Download the narration (MP3)</a></li></ul>
+</section>
+<section class="panel" aria-labelledby="screen-reader-names-lesson-try">
+<h2 id="screen-reader-names-lesson-try">Try it</h2>
+<p>Your turn: Screen reader on: find the 3 barriers; Fix them; Retest, then write your handoff.</p>
+<ul class="practice-links">
+<li><a href="media/accessibility-in-practice/screen-reader-names-lesson-before.html">Open the practice page (before)</a></li>
+<li><a href="media/accessibility-in-practice/screen-reader-names-lesson-before.html" download>Download the practice page (before, HTML)</a></li>
+<li><a href="media/accessibility-in-practice/screen-reader-names-lesson-after.html">Open the fixed page (after)</a></li>
+<li><a href="media/accessibility-in-practice/screen-reader-names-lesson-after.html" download>Download the fixed page (after, HTML)</a></li>
+<li><a href="media/accessibility-in-practice/screen-reader-names-lesson-practice-and-handoff.txt" download>Download the practice instructions, answer key and sample handoff (TXT)</a></li>
+<li><a href="media/accessibility-in-practice/screen-reader-names-lesson-en.vtt" download>Download the captions (VTT)</a></li>
+</ul>
+</section>
+<section class="panel" aria-labelledby="screen-reader-names-lesson-sources">
+<h2 id="screen-reader-names-lesson-sources">Sources</h2>
+<ul class="practice-links sources">
+<li><a href="https://www.w3.org/WAI/WCAG21/Understanding/info-and-relationships.html">WCAG 2.1: Understanding 1.3.1 Info and Relationships</a></li>
+<li><a href="https://www.w3.org/WAI/WCAG21/Understanding/name-role-value.html">WCAG 2.1: Understanding 4.1.2 Name, Role, Value</a></li>
+</ul>
+</section>
+</div>
+</div>
+</main>
+</div>
+</body>
+</html>

@@ -1,0 +1,25 @@
+Why Does This PDF Read Out of Order?
+Practice instructions and answer key
+
+YOUR TURN
+1. Open before.pdf in Acrobat Pro. It's tagged, but the tags are in the wrong order.
+2. Open the Tags panel, expand the tree, and turn on Highlight Content.
+3. Arrow down through the tags and watch where the highlight goes.
+4. Fix the order in the Tags panel.
+5. Listen to the page with a screen reader, then write your handoff.
+6. Compare with after-reference.pdf.
+
+WHAT'S WRONG (answer key)
+The tags run across the rows: Step 1, Step 4, "Did you know?", Step 2, Step 5, and so on.
+A screen reader hears the steps as 1, 4, 2, 5, 3, 6, mixed with the sidebar.
+Correct order: the heading; Steps 1 to 3 (left column); Steps 4 to 6 (right column);
+then the sidebar ("Did you know?" and its two lines).
+Fix: drag the tags in the Tags panel into that order, then check the Order panel too.
+
+HANDOFF EXAMPLE
+Document:       Spring newsletter, page 1
+Tools:          Acrobat Pro Tags panel, then NVDA
+What happened:  Steps read 1, 4, 2, 5, 3, 6, mixed with the sidebar
+Should happen:  Heading, Steps 1 to 6 in order, then the sidebar
+Close it when:  NVDA reads every step in order and every sentence whole
+WCAG:           1.3.2 Meaningful Sequence

@@ -1,0 +1,25 @@
+Can I Still Use This Page at 400% Zoom?
+Practice instructions and answer key
+
+YOUR TURN
+1. Open before.html. Set the browser window to 1280 pixels wide.
+2. Zoom to 400 percent and scroll down the whole page.
+3. On a phone, try to pinch zoom.
+4. Find the three barriers, fix the CSS and the viewport tag, and retest.
+5. Write your handoff, then compare your work with after.html.
+
+THE THREE BARRIERS (answer key)
+1. The main container is width: 1200px. Fix: width: 100%; max-width: 1200px. WCAG 1.4.10.
+2. The columns are floated at 580px and the image is 560px wide, so nothing stacks or shrinks.
+   Fix: display: flex; flex-wrap: wrap on the row, flex: 1 1 280px on each column,
+   and max-width: 100% on images. WCAG 1.4.10.
+3. The viewport tag has maximum-scale=1, user-scalable=no, which blocks pinch zoom.
+   Fix: content="width=device-width, initial-scale=1". WCAG 1.4.4.
+
+HANDOFF EXAMPLE
+Page:           Planning a trip article, window 1280 pixels wide
+Steps:          Zoom to 400 percent, scroll down; on a phone, pinch to zoom
+What happened:  Text runs off the right edge; columns stay side by side; pinch zoom blocked
+Should happen:  One column, vertical scrolling only; pinch zoom works
+Close it when:  No sideways scrolling at 400%, nothing cut off at 200%, pinch zoom works
+WCAG:           1.4.10 Reflow, 1.4.4 Resize Text

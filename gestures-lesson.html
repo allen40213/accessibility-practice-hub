@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Draft: Can I Use This Carousel Without Swiping? | Accessibility in Practice</title>
+<link rel="stylesheet" href="theme.css">
+</head>
+<body class="t-web">
+<header class="site-head"><div class="site-head-inner">
+<a class="brand" href="index.html"><b>Beyond the Visible</b><span>ALLEN HORN</span></a>
+<a class="back" href="index.html">All 14 lessons</a>
+</div></header>
+<div class="wrap">
+<p class="draft-banner" role="note"><strong>Draft preview, not published.</strong> The video stays hidden until you release this lesson.</p>
+<main id="gestures-lesson">
+<header class="lesson-hero">
+<p class="eyebrow">WEBSITES / LESSON / 3 MIN 50 SEC</p>
+<h1>Can I Use This Carousel Without Swiping?</h1>
+<p class="summary">I open a product page on my phone. The photos are in a carousel, and the only way to see the next one is to swipe. If you can&#x27;t swipe, you see one photo, and that&#x27;s it.</p>
+<ul class="steps" aria-label="Lesson structure">
+<li><b>Teach one</b>: the barrier, the standard, how to find it, the fixes</li>
+<li><b>Learn one</b>: retest it together, then the handoff</li>
+<li><b>Do one</b>: your turn, with the practice files</li>
+</ul>
+</header>
+<div class="lesson-grid">
+<div>
+<section class="panel" aria-labelledby="gestures-lesson-watch">
+<h2 id="gestures-lesson-watch">Watch</h2>
+<!-- <div class="video-embed"><iframe src="https://www.youtube-nocookie.com/embed/rY_zLtfNNhA" title="Can I Use This Carousel Without Swiping? (video, 3 min 50 sec, captions available)" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div> -->
+<div class="video-embed video-placeholder"><p>Video coming soon. In the meantime, you can read the descriptive transcript, listen to the narration, or try the practice files.</p></div>
+</section>
+<section class="panel" aria-labelledby="gestures-lesson-read">
+<h2 id="gestures-lesson-read">Read</h2>
+<details class="practice-details">
+<summary>Read the descriptive transcript for Can I Use This Carousel Without Swiping?</summary>
+<div class="practice-transcript">
+<h3>0:00 · Opening</h3>
+<p><strong>Visual:</strong> Title card: Can I Use This Carousel Without Swiping? Criteria: 2.5.1 Pointer Gestures, 2.5.2 Pointer Cancellation.</p>
+<p><strong>Allen:</strong> I open a product page on my phone. The photos are in a carousel, and the only way to see the next one is to swipe. If you can&#x27;t swipe, you see one photo, and that&#x27;s it. In this lesson: why that happens, how I&#x27;d fix it, and what I&#x27;d hand off so someone else can verify the repair.</p>
+<h3>0:18 · The barrier</h3>
+<p><strong>Visual:</strong> The heading &quot;The barrier&quot;, then these lines, one at a time: Next photo: swipe only; Screen reader swipes move focus instead; Add to cart fires on touch-down.</p>
+<p><strong>Allen:</strong> Here&#x27;s what&#x27;s going on. The carousel only listens for a swipe. People with tremor, limited hand movement, a mouth stick or a switch can&#x27;t make that gesture. Screen reader users swipe to move between items, so their swipe never reaches the carousel at all. And the Add to cart button fires the moment a finger lands, so a slip adds the wrong thing. Those are design choices, and they can be changed.</p>
+<h3>0:44 · What the standard requires</h3>
+<p><strong>Visual:</strong> A card for each success criterion: 2.5.1 Pointer Gestures; 2.5.2 Pointer Cancellation.</p>
+<p><strong>Allen:</strong> Two WCAG success criteria apply. Two point five point one, Pointer Gestures: anything done with a swipe or a pinch can also be done with a single tap. And two point five point two, Pointer Cancellation: an action fires when you lift your finger, so you can slide off to cancel.</p>
+<h3>1:04 · How to find it</h3>
+<p><strong>Visual:</strong> The heading &quot;How to find it&quot;, then these lines, one at a time: Single taps only: no swipe or pinch; Note anything you can&#x27;t reach; Press, slide off, lift: nothing should happen.</p>
+<p><strong>Allen:</strong> Here&#x27;s how I find it. I use the page with single taps only: no swipes and no pinches. Anything I can&#x27;t reach that way fails. Then I press a button, slide my finger off it, and lift. If the action already happened, it fails too.</p>
+<h3>1:21 · Fix 1: Add buttons that do what the swipe does</h3>
+<p><strong>Visual:</strong> The heading &quot;Fix 1: Add buttons that do what the swipe does&quot;, then a code panel marked BEFORE, which changes to AFTER as the fix is described. Before: &lt;div class=&quot;carousel&quot; id=&quot;photos&quot;&gt; &lt;!-- slides: swipe only --&gt; &lt;/div&gt; After: &lt;div class=&quot;carousel&quot; id=&quot;photos&quot;&gt; &lt;!-- slides --&gt; &lt;/div&gt; &lt;button type=&quot;button&quot; aria-label=&quot;Previous photo&quot; onclick=&quot;showSlide(current - 1)&quot;&gt;&amp;lsaquo;&lt;/button&gt; &lt;button type=&quot;button&quot; aria-label=&quot;Next photo&quot; onclick=&quot;showSlide(current + 1)&quot;&gt;&amp;rsaquo;&lt;/button&gt;</p>
+<p><strong>Allen:</strong> Use this fix whenever a gesture like a swipe is required to navigate content. The before code contains a carousel div that relies entirely on swipe gestures. The after code adds two buttons with the type button attribute and clear aria-labels for Previous photo and Next photo. These buttons trigger the show slide function to move the content with a single tap. This provides a necessary alternative for anyone who cannot perform a swipe. Ensure these buttons have a generous touch area so they are easy to hit.</p>
+<h3>1:53 · Fix 2: Act when the finger lifts, not when it lands</h3>
+<p><strong>Visual:</strong> The heading &quot;Fix 2: Act when the finger lifts, not when it lands&quot;, then a code panel marked BEFORE, which changes to AFTER as the fix is described. Before: button.addEventListener(&#x27;touchstart&#x27;, addToCart); After: button.addEventListener(&#x27;click&#x27;, addToCart);</p>
+<p><strong>Allen:</strong> Apply this fix when an action triggers the moment a user touches a control. The before code uses a touchstart event listener to fire the add to cart function. This is a failure because it prevents a person from cancelling an accidental touch. The after code replaces that with a click event listener. The click event only fires when the finger is released, allowing the user to slide away. This change also ensures the control works for keyboard and assistive technology users.</p>
+<h3>2:22 · Retest it together</h3>
+<p><strong>Visual:</strong> The heading &quot;Retest it together&quot;, then these lines, one at a time: Tap Next photo: the carousel moves; Screen reader: &quot;Next photo, button&quot;; Press, slide off, lift: nothing added.</p>
+<p><strong>Allen:</strong> Now let&#x27;s retest it together. Single taps only. I tap Next photo, and the carousel moves. I tap Previous, and it moves back. With VoiceOver or TalkBack on, I hear: Next photo, button. Then I press Add to cart, slide my finger off, and lift. Nothing is added. That&#x27;s a pass. One warning: an arrow icon with no name is announced as just button, so give it a label.</p>
+<h3>2:49 · What I&#x27;d hand off</h3>
+<p><strong>Visual:</strong> A card headed &quot;DEFECT · Carousel needs a swipe; action fires on touch-down · WCAG 2.5.1, 2.5.2&quot; fills in one line at a time: Page: Product page photo carousel, on a phone; Steps: Single taps only; press Add to cart, slide off, lift; What happened: No way to change photos; item added on touch; Should happen: Previous and Next buttons; actions fire on release; Close it when: Every photo reachable by tapping; slide off cancels.</p>
+<p><strong>Allen:</strong> If you&#x27;re the tester and not the developer, here&#x27;s what I&#x27;d hand off. The page: the product page photo carousel, on a phone. The steps: single taps only, then press Add to cart, slide off, and lift. What happened: there&#x27;s no way to change photos without swiping, and the item is added on touch. What should happen: Previous and Next buttons, and actions that fire on release. And when to close it: when every photo is reachable by tapping, and sliding off cancels.</p>
+<h3>3:21 · Try it yourself</h3>
+<p><strong>Visual:</strong> A &quot;Your turn&quot; card: a yellow button reading &quot;Practice files: link in the description&quot;, then the steps: Single taps only: find the 3 barriers; Fix them; Retest, then write your handoff.</p>
+<p><strong>Allen:</strong> Now it&#x27;s your turn. The practice page is on my website, and the link is in the description. It&#x27;s a photo gallery with three gesture barriers like the ones in this lesson. Find them using single taps only. Fix them. Retest them the way we just did, and write your own handoff. Then compare your work with the fixed version, and tell me in the comments what you found.</p>
+<h3>3:43 · Closing</h3>
+<p><strong>Visual:</strong> The closing line in large type, with the signature &quot;Accessibility in Practice with Allen Horn&quot;.</p>
+<p><strong>Allen:</strong> Not every hand can swipe or pinch. Give us a button.</p>
+</div>
+</details>
+</section>
+<section class="panel" aria-labelledby="gestures-lesson-handoff">
+<h2 id="gestures-lesson-handoff">What I&#x27;d hand off</h2>
+<p class="handoff-title">DEFECT · Carousel needs a swipe; action fires on touch-down · WCAG 2.5.1, 2.5.2</p>
+<dl class="handoff">
+<dt>Page</dt><dd>Product page photo carousel, on a phone</dd>
+<dt>Steps</dt><dd>Single taps only; press Add to cart, slide off, lift</dd>
+<dt>What happened</dt><dd>No way to change photos; item added on touch</dd>
+<dt>Should happen</dt><dd>Previous and Next buttons; actions fire on release</dd>
+<dt>Close it when</dt><dd>Every photo reachable by tapping; slide off cancels</dd>
+</dl>
+</section>
+</div>
+<div>
+<section class="panel" aria-labelledby="gestures-lesson-listen">
+<h2 id="gestures-lesson-listen">Listen</h2>
+<audio controls preload="none" src="media/accessibility-in-practice/gestures-lesson.mp3"><a href="media/accessibility-in-practice/gestures-lesson.mp3">Listen to the narration (MP3)</a></audio>
+<ul class="practice-links"><li><a href="media/accessibility-in-practice/gestures-lesson.mp3" download>Download the narration (MP3)</a></li></ul>
+</section>
+<section class="panel" aria-labelledby="gestures-lesson-try">
+<h2 id="gestures-lesson-try">Try it</h2>
+<p>Your turn: Single taps only: find the 3 barriers; Fix them; Retest, then write your handoff.</p>
+<ul class="practice-links">
+<li><a href="media/accessibility-in-practice/gestures-lesson-before.html">Open the practice page (before)</a></li>
+<li><a href="media/accessibility-in-practice/gestures-lesson-before.html" download>Download the practice page (before, HTML)</a></li>
+<li><a href="media/accessibility-in-practice/gestures-lesson-after.html">Open the fixed page (after)</a></li>
+<li><a href="media/accessibility-in-practice/gestures-lesson-after.html" download>Download the fixed page (after, HTML)</a></li>
+<li><a href="media/accessibility-in-practice/gestures-lesson-practice-and-handoff.txt" download>Download the practice instructions, answer key and sample handoff (TXT)</a></li>
+<li><a href="media/accessibility-in-practice/gestures-lesson-en.vtt" download>Download the captions (VTT)</a></li>
+</ul>
+</section>
+<section class="panel" aria-labelledby="gestures-lesson-sources">
+<h2 id="gestures-lesson-sources">Sources</h2>
+<ul class="practice-links sources">
+<li><a href="https://www.w3.org/WAI/WCAG21/Understanding/pointer-gestures.html">WCAG 2.1: Understanding 2.5.1 Pointer Gestures</a></li>
+<li><a href="https://www.w3.org/WAI/WCAG21/Understanding/pointer-cancellation.html">WCAG 2.1: Understanding 2.5.2 Pointer Cancellation</a></li>
+</ul>
+</section>
+</div>
+</div>
+</main>
+</div>
+</body>
+</html>

@@ -1,0 +1,367 @@
+WEBVTT
+
+00:00:00.250 --> 00:00:02.670
+An agency buys a permit system because
+
+00:00:02.690 --> 00:00:05.670
+the vendor's VPAT says Supports on every
+
+00:00:05.690 --> 00:00:06.630
+line.
+
+00:00:06.650 --> 00:00:09.150
+On launch day, a resident using a screen
+
+00:00:09.170 --> 00:00:11.470
+reader can't submit an application.
+
+00:00:11.490 --> 00:00:14.310
+In this lesson: how to read a VPAT like a
+
+00:00:14.330 --> 00:00:16.990
+tester, what to check, and what I'd send
+
+00:00:17.010 --> 00:00:18.260
+back to the vendor.
+
+00:00:18.580 --> 00:00:20.030
+Here's what's at stake.
+
+00:00:20.260 --> 00:00:23.320
+A VPAT is the vendor's own claim about
+
+00:00:23.340 --> 00:00:24.350
+accessibility.
+
+00:00:24.500 --> 00:00:26.150
+It isn't proof.
+
+00:00:26.180 --> 00:00:28.720
+When an agency buys on the claim alone,
+
+00:00:28.740 --> 00:00:30.960
+residents and employees who use assistive
+
+00:00:30.980 --> 00:00:33.600
+technology inherit the barriers, and the
+
+00:00:33.620 --> 00:00:35.630
+agency is the one responsible.
+
+00:00:35.860 --> 00:00:38.000
+That's a purchasing decision, and it can
+
+00:00:38.020 --> 00:00:39.470
+be made differently.
+
+00:00:39.870 --> 00:00:41.400
+Here's what to ask for.
+
+00:00:41.710 --> 00:00:44.250
+Not a blank VPAT template, but a
+
+00:00:44.270 --> 00:00:46.330
+completed Accessibility Conformance
+
+00:00:46.350 --> 00:00:48.290
+Report for the exact product you're
+
+00:00:48.310 --> 00:00:52.730
+buying, covering every WCAG 2.1 Level A
+
+00:00:52.750 --> 00:00:55.160
+and Level AA criterion.
+
+00:00:55.480 --> 00:00:57.250
+Here's what I ask the vendor.
+
+00:00:57.480 --> 00:00:59.410
+Who tested it, and when.
+
+00:00:59.640 --> 00:01:00.690
+Which version.
+
+00:01:00.840 --> 00:01:02.660
+And which screen readers and browsers
+
+00:01:02.680 --> 00:01:03.580
+they used.
+
+00:01:03.720 --> 00:01:06.020
+A vendor that knows the answers usually
+
+00:01:06.040 --> 00:01:06.940
+tested.
+
+00:01:07.000 --> 00:01:09.810
+A vendor that doesn't usually didn't.
+
+00:01:10.130 --> 00:01:11.950
+Check the report date and the product
+
+00:01:11.970 --> 00:01:13.580
+version immediately.
+
+00:01:13.810 --> 00:01:15.870
+I'd want a report less than twelve months
+
+00:01:15.890 --> 00:01:16.590
+old.
+
+00:01:16.610 --> 00:01:18.750
+No rule sets that number, but it's a
+
+00:01:18.770 --> 00:01:20.220
+common buyer's standard.
+
+00:01:20.450 --> 00:01:22.670
+The product and version listed must match
+
+00:01:22.690 --> 00:01:24.300
+your quote exactly.
+
+00:01:24.530 --> 00:01:26.860
+Software changes with every release.
+
+00:01:27.010 --> 00:01:29.430
+A report on an older version says nothing
+
+00:01:29.450 --> 00:01:31.740
+about the code you are actually buying.
+
+00:01:32.060 --> 00:01:35.160
+Verify that the report covers both WCAG
+
+00:01:35.180 --> 00:01:38.470
+2.1 Level A and Level AA.
+
+00:01:38.780 --> 00:01:41.960
+Look for Table 1 for Level A and Table 2
+
+00:01:41.980 --> 00:01:43.550
+for Level AA.
+
+00:01:43.580 --> 00:01:46.200
+Every single success criterion must have
+
+00:01:46.220 --> 00:01:47.120
+a row.
+
+00:01:47.180 --> 00:01:49.400
+Each row should state if it Supports,
+
+00:01:49.420 --> 00:01:52.200
+Partially Supports, Does Not Support, or
+
+00:01:52.220 --> 00:01:53.630
+is Not Applicable.
+
+00:01:53.660 --> 00:01:55.960
+Be suspicious if you see too many Not
+
+00:01:55.980 --> 00:01:57.510
+Applicable entries.
+
+00:01:57.830 --> 00:01:59.650
+Read the section describing how the
+
+00:01:59.670 --> 00:02:01.330
+software was tested.
+
+00:02:01.350 --> 00:02:03.570
+A good report describes manual testing
+
+00:02:03.590 --> 00:02:05.730
+with a keyboard and screen readers like
+
+00:02:05.750 --> 00:02:08.480
+NVDA, JAWS, or VoiceOver.
+
+00:02:08.710 --> 00:02:11.040
+It should also name the browsers used.
+
+00:02:11.190 --> 00:02:13.490
+Avoid any report that only mentions
+
+00:02:13.510 --> 00:02:14.960
+automated scans.
+
+00:02:15.110 --> 00:02:17.410
+A stronger report is one tested by an
+
+00:02:17.430 --> 00:02:19.280
+independent third party.
+
+00:02:19.600 --> 00:02:21.820
+Read the remarks on every row that does
+
+00:02:21.840 --> 00:02:23.580
+not say Supports.
+
+00:02:23.600 --> 00:02:25.740
+This is where the truth lives.
+
+00:02:25.760 --> 00:02:27.980
+Useful remarks explain exactly what
+
+00:02:28.000 --> 00:02:30.300
+fails, such as saying a date picker
+
+00:02:30.320 --> 00:02:32.530
+cannot be operated by keyboard.
+
+00:02:32.560 --> 00:02:34.940
+Useless remarks say things like some
+
+00:02:34.960 --> 00:02:36.780
+issues may exist.
+
+00:02:36.800 --> 00:02:38.780
+If every row says Supports with no
+
+00:02:38.800 --> 00:02:41.690
+remarks, treat it as a warning sign.
+
+00:02:42.010 --> 00:02:44.390
+Test the software yourself before you
+
+00:02:44.410 --> 00:02:45.620
+sign the contract.
+
+00:02:45.850 --> 00:02:48.230
+Ask for a demo account and complete one
+
+00:02:48.250 --> 00:02:50.820
+core task using only the keyboard.
+
+00:02:51.050 --> 00:02:53.510
+Then, repeat that task using a screen
+
+00:02:53.530 --> 00:02:54.390
+reader.
+
+00:02:54.410 --> 00:02:56.310
+Compare your findings to what the report
+
+00:02:56.330 --> 00:02:57.230
+claims.
+
+00:02:57.290 --> 00:02:59.590
+If your test contradicts the report, put
+
+00:02:59.610 --> 00:03:02.100
+the failures to the vendor in writing.
+
+00:03:02.420 --> 00:03:04.670
+Now let's check a sample report together.
+
+00:03:04.820 --> 00:03:07.040
+It's dated fourteen months ago, for
+
+00:03:07.060 --> 00:03:09.280
+version three, and we're buying version
+
+00:03:09.300 --> 00:03:10.160
+four.
+
+00:03:10.180 --> 00:03:11.630
+That's a problem already.
+
+00:03:11.860 --> 00:03:15.070
+Every row says Supports, with no remarks.
+
+00:03:15.220 --> 00:03:18.000
+The testing method is an automated scan.
+
+00:03:18.020 --> 00:03:19.880
+Then I take the demo account and try to
+
+00:03:19.900 --> 00:03:21.960
+submit a permit with the keyboard only,
+
+00:03:21.980 --> 00:03:23.790
+and the date picker traps me.
+
+00:03:23.940 --> 00:03:25.710
+The report says Supports.
+
+00:03:25.780 --> 00:03:26.990
+It doesn't.
+
+00:03:27.310 --> 00:03:29.410
+If you're the one reviewing, here's what
+
+00:03:29.430 --> 00:03:31.000
+I'd send back to the vendor.
+
+00:03:31.230 --> 00:03:33.930
+The product: the permit system, version
+
+00:03:33.950 --> 00:03:34.810
+four.
+
+00:03:34.830 --> 00:03:36.890
+The problems with the report: it's
+
+00:03:36.910 --> 00:03:39.570
+fourteen months old, for version three,
+
+00:03:39.590 --> 00:03:41.480
+and based on a scan only.
+
+00:03:41.710 --> 00:03:44.250
+Our own test: the date picker can't be
+
+00:03:44.270 --> 00:03:45.560
+used with the keyboard.
+
+00:03:45.790 --> 00:03:48.330
+What we need: a current report, and a
+
+00:03:48.350 --> 00:03:50.570
+dated plan to fix what fails.
+
+00:03:50.590 --> 00:03:53.370
+And when we'll decide: once we have both,
+
+00:03:53.390 --> 00:03:55.320
+before anyone signs.
+
+00:03:55.640 --> 00:03:57.140
+Now it's your turn.
+
+00:03:57.160 --> 00:03:59.260
+The practice worksheet is on my website,
+
+00:03:59.280 --> 00:04:01.010
+and the link is in the description.
+
+00:04:01.240 --> 00:04:03.140
+It's a sample conformance report with
+
+00:04:03.160 --> 00:04:04.850
+five problems hidden in it.
+
+00:04:05.080 --> 00:04:06.610
+Find the five problems.
+
+00:04:06.840 --> 00:04:09.140
+Note one test you'd run yourself.
+
+00:04:09.160 --> 00:04:10.930
+Write your findings to the vendor.
+
+00:04:11.160 --> 00:04:12.980
+Then compare your work with the answer
+
+00:04:13.000 --> 00:04:14.980
+key, and tell me in the comments which
+
+00:04:15.000 --> 00:04:16.850
+problem you spotted first.
+
+00:04:17.820 --> 00:04:21.560
+A VPAT is a promise, not proof.
+
+00:04:21.580 --> 00:04:23.660
+Test it before you buy it.

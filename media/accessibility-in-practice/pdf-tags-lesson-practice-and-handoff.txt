@@ -1,0 +1,26 @@
+Is This PDF Silent to a Screen Reader?
+Practice instructions and answer key
+
+YOUR TURN
+1. Open before.pdf in Acrobat Pro.
+2. Check File, Properties, Description: Tagged PDF. Open the Tags panel.
+3. Run the Accessibility Check.
+4. Tag the document: autotag it, then correct every tag in the Tags panel.
+5. Retest with the Accessibility Check and a screen reader, and write your handoff.
+6. Compare with after-reference.pdf.
+
+WHAT'S MISSING (answer key)
+The PDF has no tags at all. After tagging, it should have:
+- H1 for the report title, H2 for each of the four section headings.
+- L, LI, Lbl, LBody for the three-item list.
+- Table, TR, TH (scope Column) for "Park", "2025 visits", "2026 visits", and TD for the data.
+- P for each paragraph.
+Also set the title (File, Properties) and the language (English) if your tool removed them.
+
+HANDOFF EXAMPLE
+Document:       2026 annual report, all pages
+Tools:          Acrobat Pro, then NVDA
+What happened:  No tags; headings, list and table not exposed
+Should happen:  Headings, list structure and table headers in the tags
+Close it when:  NVDA moves by heading (H) and reads each number with its column header
+WCAG:           1.3.1 Info and Relationships, 1.1.1 Non-text Content

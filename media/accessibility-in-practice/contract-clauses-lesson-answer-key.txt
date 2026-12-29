@@ -1,0 +1,20 @@
+6 Accessibility Clauses to Put in Every Vendor Contract
+Answer key (an outline for your requirements; have counsel write the final language)
+
+1. Warranty: WEAK. 14.2 covers only the Effective Date. It should cover the whole term,
+   including updates.
+2. Remediation timeline: MISSING. 14.1 and 14.4 promise "reasonable efforts" and
+   "a future release", which promise nothing. Ask for fixes within 30 days, at no charge.
+3. Updated reports: WEAK. 14.3 is "upon request". Ask for an updated ACR with each major
+   release and at least once a year.
+4. Right to test: MISSING. 14.5 only allows reviewing documentation. Ask for the right to test,
+   yourself or through a third party, before acceptance and at any time.
+5. Roadmap for known gaps: MISSING. Ask for a dated plan for every known non-conformance.
+6. Remedies: MISSING. Ask for material breach and termination rights, and indemnification.
+
+SAMPLE REVIEW NOTE
+Contract:   Sample Service agreement, Section 14
+Present:    A warranty (weak: Effective Date only)
+Missing:    Remediation timeline, right to test, roadmap, remedies
+Rewrite:    14.1 and 14.4 ("reasonable efforts", "future release"); 14.3 ("upon request")
+Sign when:  All six clauses are in
